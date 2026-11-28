@@ -1,0 +1,293 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-28T18:03:28.888Z",
+  "count": 7,
+  "stats": {
+    "fetched": 7,
+    "afterDedupe": 7,
+    "published": 7,
+    "removedByUrl": 0,
+    "removedByTitle": 0,
+    "failedSources": [
+      {
+        "name": "VentureBeat AI",
+        "error": "Status code 429"
+      }
+    ],
+    "emptySources": [],
+    "absentFromDigest": [
+      "Anthropic News",
+      "OpenAI Blog",
+      "Google AI Blog",
+      "Google DeepMind",
+      "Meta AI",
+      "Hugging Face Blog",
+      "VentureBeat AI",
+      "MIT Technology Review AI",
+      "Ars Technica",
+      "ITmedia AI+",
+      "Publickey",
+      "arXiv cs.AI"
+    ],
+    "summarized": 7,
+    "summaryFailures": 0,
+    "sources": [
+      {
+        "name": "Anthropic News",
+        "weight": 10,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 356
+      },
+      {
+        "name": "OpenAI Blog",
+        "weight": 10,
+        "itemsInFeed": 1430,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 229
+      },
+      {
+        "name": "Google AI Blog",
+        "weight": 9,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 432
+      },
+      {
+        "name": "Google DeepMind",
+        "weight": 9,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 267
+      },
+      {
+        "name": "Meta AI",
+        "weight": 8,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 426
+      },
+      {
+        "name": "Hugging Face Blog",
+        "weight": 7,
+        "itemsInFeed": 919,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 387
+      },
+      {
+        "name": "TechCrunch AI",
+        "weight": 6,
+        "itemsInFeed": 20,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 233
+      },
+      {
+        "name": "VentureBeat AI",
+        "weight": 5,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Status code 429",
+        "durationMs": 285
+      },
+      {
+        "name": "The Verge AI",
+        "weight": 6,
+        "itemsInFeed": 10,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 256
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "weight": 7,
+        "itemsInFeed": 10,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 431
+      },
+      {
+        "name": "Ars Technica",
+        "weight": 5,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 582
+      },
+      {
+        "name": "ITmedia AI+",
+        "weight": 7,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 695
+      },
+      {
+        "name": "Publickey",
+        "weight": 6,
+        "itemsInFeed": 15,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 308
+      },
+      {
+        "name": "arXiv cs.AI",
+        "weight": 4,
+        "itemsInFeed": 60,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 521
+      },
+      {
+        "name": "Hacker News",
+        "weight": 5,
+        "itemsInFeed": 100,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 799
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "e6403407099c",
+      "title": "AI on brink of making online security useless, mathematicians fear",
+      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-11-27T11:09:04.000Z",
+      "description": "https:&#x2F;&#x2F;archive.ph&#x2F;4hRp8",
+      "summary": "数学者らが、AIの発展がオンラインセキュリティを機能不全に陥らせる危機にあると警告しています。",
+      "category": "規制/政策",
+      "tags": [
+        "AI",
+        "セキュリティ",
+        "暗号化"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "e91aeb7c29df",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-11-28T17:46:47.000Z",
+      "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "summary": "OpenAIがAppleの提訴に対して反論訴訟を提起し、Appleが違法な圧力をベンダーに加えていると主張しています。",
+      "category": "規制/政策",
+      "tags": [
+        "OpenAI",
+        "Apple",
+        "訴訟"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "decb75bc5f07",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "summary": "Sakana AIのCEOが、日本国産のAIモデル開発は国家安全保障だけでなく産業競争力の強化を目指していると述べています。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Sakana AI",
+        "日本",
+        "産業競争力"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "61168f7dba34",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-11-28T01:32:56.000Z",
+      "description": "Hacker News で 208 ポイント獲得。",
+      "summary": "賃貸人のAIアシスタントが家賃遅延を認めると回答したことにより、女性が立ち退き命令を受けるという事例が報告されています。",
+      "category": "規制/政策",
+      "tags": [
+        "AI",
+        "不動産",
+        "法的問題"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "c9329332fadc",
+      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-11-27T14:00:00.000Z",
+      "description": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and select my stop will slow me down enough to miss a bus. I need glanceable infor…",
+      "summary": "Androidユーザーがカスタマイズ可能なウィジェットを求めています。リアルタイムのバス到着情報など、素早く確認できる情報表示機能の実装が期待されています。",
+      "category": "プロダクト",
+      "tags": [
+        "Android",
+        "ウィジェット",
+        "UI/UX"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "9921ceee6fef",
+      "title": "I'm Scared of AI",
+      "url": "https://thesoapbox.email/archive/3",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-11-27T17:45:31.000Z",
+      "description": "Hacker News で 218 ポイント獲得。",
+      "summary": "AIに対する懸念や恐怖感についての個人的な見解が、オンラインコミュニティで注目を受けています。",
+      "category": "その他",
+      "tags": [
+        "AI",
+        "倫理",
+        "社会"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "4c8dd3ffc59c",
+      "title": "Group chat where your AI talks behind your back",
+      "url": "https://construct22.com/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-11-27T06:44:34.000Z",
+      "description": "Hacker News で 727 ポイント獲得。",
+      "summary": "グループチャットでAIが背後で独自に活動するコンセプトについての議論が注目を集めています。",
+      "category": "その他",
+      "tags": [
+        "AI",
+        "グループチャット",
+        "会話"
+      ],
+      "importance": 1
+    }
+  ]
+}
