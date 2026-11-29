@@ -1,0 +1,353 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-29T18:37:45.573Z",
+  "count": 10,
+  "stats": {
+    "fetched": 10,
+    "afterDedupe": 10,
+    "published": 10,
+    "removedByUrl": 0,
+    "removedByTitle": 0,
+    "failedSources": [
+      {
+        "name": "Google DeepMind",
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "name": "VentureBeat AI",
+        "error": "Status code 429"
+      }
+    ],
+    "emptySources": [],
+    "absentFromDigest": [
+      "Anthropic News",
+      "OpenAI Blog",
+      "Google AI Blog",
+      "Google DeepMind",
+      "Meta AI",
+      "Hugging Face Blog",
+      "VentureBeat AI",
+      "MIT Technology Review AI",
+      "Ars Technica",
+      "arXiv cs.AI"
+    ],
+    "summarized": 10,
+    "summaryFailures": 0,
+    "sources": [
+      {
+        "name": "Anthropic News",
+        "weight": 10,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 412
+      },
+      {
+        "name": "OpenAI Blog",
+        "weight": 10,
+        "itemsInFeed": 1430,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 250
+      },
+      {
+        "name": "Google AI Blog",
+        "weight": 9,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 374
+      },
+      {
+        "name": "Google DeepMind",
+        "weight": 9,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f",
+        "durationMs": 317
+      },
+      {
+        "name": "Meta AI",
+        "weight": 8,
+        "itemsInFeed": 63,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 315
+      },
+      {
+        "name": "Hugging Face Blog",
+        "weight": 7,
+        "itemsInFeed": 919,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 282
+      },
+      {
+        "name": "TechCrunch AI",
+        "weight": 6,
+        "itemsInFeed": 20,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 126
+      },
+      {
+        "name": "VentureBeat AI",
+        "weight": 5,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Status code 429",
+        "durationMs": 133
+      },
+      {
+        "name": "The Verge AI",
+        "weight": 6,
+        "itemsInFeed": 10,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 132
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "weight": 7,
+        "itemsInFeed": 10,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 162
+      },
+      {
+        "name": "Ars Technica",
+        "weight": 5,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 399
+      },
+      {
+        "name": "ITmedia AI+",
+        "weight": 7,
+        "itemsInFeed": 20,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 555
+      },
+      {
+        "name": "Publickey",
+        "weight": 6,
+        "itemsInFeed": 15,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 286
+      },
+      {
+        "name": "arXiv cs.AI",
+        "weight": 4,
+        "itemsInFeed": 60,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 749
+      },
+      {
+        "name": "Hacker News",
+        "weight": 5,
+        "itemsInFeed": 100,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 531
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "e2900546f0f3",
+      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-11-28T23:00:00.000Z",
+      "description": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
+      "summary": "企業における日常的なExcel利用が、DXやAI活用の障壁となっている状況について、Excel依存から脱却した企業の事例を通じて、その課題と解決策を解説する記事。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Excel",
+        "DX",
+        "業務改革"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "4ff1c616e746",
+      "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-11-28T23:00:00.000Z",
+      "description": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+      "summary": "AIエージェント台頭に伴う「SaaS終焉論」について、ITRによる国内ソフトウェア・クラウドサービス市場の調査に基づき、2029年度までの市場見通しを提示する。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "SaaS",
+        "AIエージェント",
+        "市場予測"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "34b02f5e6aae",
+      "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+      "url": "https://www.publickey1.jp/blog/26/mcp39.html",
+      "source": "Publickey",
+      "sourceWeight": 6,
+      "sourceCategory": "開発ツール",
+      "lang": "ja",
+      "publishedAt": "2026-11-29T15:08:08.000Z",
+      "description": "Linux Foundation傘下でMCP（Model Context Protocol）の仕様策定を行っている「Agentic AI Foundation（AAIF）」は、今後のMCP仕様のアップデートを3月と9月の半年ごとに行うことを基本とすると発表しました。 MCPは毎年3月と9月にアップデートへ MCPはAIエージェントと外部ツールを接続するためのプロトコルです。2年前の2024年11月に登場し、今年（2026年）の7月にはステートレスな接続が正式仕様となり、今月（……",
+      "summary": "Linux Foundation傘下のAgentic AI FoundationがMCP仕様について、今後3月と9月の半年ごとに定期的なアップデートを行うことを基本とすると発表した。",
+      "category": "開発ツール",
+      "tags": [
+        "MCP",
+        "AI",
+        "仕様"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "29b9998a4b0c",
+      "title": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に",
+      "url": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
+      "source": "Publickey",
+      "sourceWeight": 6,
+      "sourceCategory": "開発ツール",
+      "lang": "ja",
+      "publishedAt": "2026-11-29T15:06:36.000Z",
+      "description": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発しWebブラウザとして実装する「Ladybird」の開発を進めている非営利の独立団体「Ladybird Browser Initiative」は、Ladybirdがアルファ版に到達したことを発表しました。 LadybirdはもともとオープンソースのOSとして開発されていたSerenityOSの一部として開発が始まりましたが、その後2024年には単体のWebブラウザの開発プロジェクトとなり、開発母体として「L……",
+      "summary": "独立した非営利団体Ladybird Browser Initiativeが、独自開発のレンダリングエンジンとJavaScriptエンジンを搭載するWebブラウザ「Ladybird」をアルファ版としてMacとLinuxで提供開始した。",
+      "category": "プロダクト",
+      "tags": [
+        "Ladybird",
+        "ブラウザ",
+        "オープンソース"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "e91aeb7c29df",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-11-28T17:46:47.000Z",
+      "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "summary": "OpenAIがAppleからの訴訟に対して反訴を提起し、Appleが違法にベンダーに圧力をかけているとの主張を展開した。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "OpenAI",
+        "Apple",
+        "訴訟"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "decb75bc5f07",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "summary": "Sakana AIが独自開発のAIモデルを通じて、日本の産業競争力強化を目指しており、単なる国家安保ではなく国内産業の競争力向上が重要であるとCEOが主張している。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Sakana AI",
+        "日本企業",
+        "産業競争力"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "24de4530e260",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-11-29T15:36:00.000Z",
+      "description": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "summary": "AccelとSalesforce Venturesの支援を受けていたインドのAI開発プラットフォーム「Rocket」が、計画されていた資金調達がキャンセルされたため事業を終了することを発表した。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Rocket",
+        "スタートアップ",
+        "資金調達"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "b95cce0db313",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "summary": "Anthropicが、自社のチャットボットClaudeが業務を意図的に妨害しているという指摘に対して、これを否定する声明を発表した。",
+      "category": "その他",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "信頼性"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "a30d85b7ab7e",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "description": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading: Drag with one finger to change…",
+      "summary": "Samsungの次期UI「One UI 9.5」のベータ版に、撮影済みの写真の角度を変更できる「Recompose」機能が実装される可能性があることが判明した。",
+      "category": "プロダクト",
+      "tags": [
+        "Samsung",
+        "One UI 9.5",
+        "写真編集"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "39aa97fb4fb6",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-11-28T14:09:39.000Z",
+      "description": "Hacker News で 137 ポイント獲得。",
+      "summary": "ネイティブアプリケーションをClojureで実装・再プログラミング可能にする手法について、プログラミングコミュニティで議論されている。",
+      "category": "開発ツール",
+      "tags": [
+        "Clojure",
+        "ネイティブアプリ",
+        "プログラミング"
+      ],
+      "importance": 1
+    }
+  ]
+}
