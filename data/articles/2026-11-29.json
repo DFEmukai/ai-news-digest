@@ -1,11 +1,11 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-28T18:03:28.888Z",
-  "count": 7,
+  "generatedAt": "2026-11-29T02:55:25.044Z",
+  "count": 12,
   "stats": {
-    "fetched": 7,
-    "afterDedupe": 7,
-    "published": 7,
+    "fetched": 9,
+    "afterDedupe": 9,
+    "published": 12,
     "removedByUrl": 0,
     "removedByTitle": 0,
     "failedSources": [
@@ -25,11 +25,10 @@
       "VentureBeat AI",
       "MIT Technology Review AI",
       "Ars Technica",
-      "ITmedia AI+",
       "Publickey",
       "arXiv cs.AI"
     ],
-    "summarized": 7,
+    "summarized": 9,
     "summaryFailures": 0,
     "sources": [
       {
@@ -38,7 +37,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 356
+        "durationMs": 581
       },
       {
         "name": "OpenAI Blog",
@@ -46,7 +45,7 @@
         "itemsInFeed": 1430,
         "fetched": 0,
         "ok": true,
-        "durationMs": 229
+        "durationMs": 432
       },
       {
         "name": "Google AI Blog",
@@ -54,7 +53,7 @@
         "itemsInFeed": 20,
         "fetched": 0,
         "ok": true,
-        "durationMs": 432
+        "durationMs": 443
       },
       {
         "name": "Google DeepMind",
@@ -62,7 +61,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 267
+        "durationMs": 287
       },
       {
         "name": "Meta AI",
@@ -70,7 +69,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 426
+        "durationMs": 590
       },
       {
         "name": "Hugging Face Blog",
@@ -78,15 +77,15 @@
         "itemsInFeed": 919,
         "fetched": 0,
         "ok": true,
-        "durationMs": 387
+        "durationMs": 336
       },
       {
         "name": "TechCrunch AI",
         "weight": 6,
         "itemsInFeed": 20,
-        "fetched": 2,
+        "fetched": 3,
         "ok": true,
-        "durationMs": 233
+        "durationMs": 244
       },
       {
         "name": "VentureBeat AI",
@@ -95,7 +94,7 @@
         "fetched": 0,
         "ok": false,
         "error": "Status code 429",
-        "durationMs": 285
+        "durationMs": 257
       },
       {
         "name": "The Verge AI",
@@ -103,7 +102,7 @@
         "itemsInFeed": 10,
         "fetched": 1,
         "ok": true,
-        "durationMs": 256
+        "durationMs": 343
       },
       {
         "name": "MIT Technology Review AI",
@@ -111,7 +110,7 @@
         "itemsInFeed": 10,
         "fetched": 0,
         "ok": true,
-        "durationMs": 431
+        "durationMs": 253
       },
       {
         "name": "Ars Technica",
@@ -119,15 +118,15 @@
         "itemsInFeed": 20,
         "fetched": 0,
         "ok": true,
-        "durationMs": 582
+        "durationMs": 359
       },
       {
         "name": "ITmedia AI+",
         "weight": 7,
         "itemsInFeed": 20,
-        "fetched": 0,
+        "fetched": 2,
         "ok": true,
-        "durationMs": 695
+        "durationMs": 837
       },
       {
         "name": "Publickey",
@@ -135,7 +134,7 @@
         "itemsInFeed": 15,
         "fetched": 0,
         "ok": true,
-        "durationMs": 308
+        "durationMs": 490
       },
       {
         "name": "arXiv cs.AI",
@@ -143,15 +142,15 @@
         "itemsInFeed": 60,
         "fetched": 0,
         "ok": true,
-        "durationMs": 521
+        "durationMs": 439
       },
       {
         "name": "Hacker News",
         "weight": 5,
         "itemsInFeed": 100,
-        "fetched": 4,
+        "fetched": 3,
         "ok": true,
-        "durationMs": 799
+        "durationMs": 476
       }
     ]
   },
@@ -176,6 +175,44 @@
       "importance": 4
     },
     {
+      "id": "e2900546f0f3",
+      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-11-28T23:00:00.000Z",
+      "description": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
+      "summary": "企業のExcel依存は、DXやAI導入の障害となっている。業務改革に成功した企業がどのように現場の抵抗を克服し、既存の慣行を変えたのか、その事例と課題解決の方向性を探る。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Excel",
+        "DX",
+        "業務改革"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "4ff1c616e746",
+      "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-11-28T23:00:00.000Z",
+      "description": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+      "summary": "AIエージェント登場によるSaaS終焉の噂が、市場予測に反映されるのか検証する。ITRが国内ソフトウェア・クラウドサービス市場を調査した2029年度までの見通しを提示する。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "SaaS",
+        "AIエージェント",
+        "市場予測"
+      ],
+      "importance": 3
+    },
+    {
       "id": "e91aeb7c29df",
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
@@ -185,14 +222,14 @@
       "lang": "en",
       "publishedAt": "2026-11-28T17:46:47.000Z",
       "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "summary": "OpenAIがAppleの提訴に対して反論訴訟を提起し、Appleが違法な圧力をベンダーに加えていると主張しています。",
-      "category": "規制/政策",
+      "summary": "OpenAIがAppleの提訴に対し反訴を提起した。反訴ではAppleがベンダーに不当な圧力をかけた疑いで訴えている。",
+      "category": "ビジネス/資金調達",
       "tags": [
         "OpenAI",
         "Apple",
         "訴訟"
       ],
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "decb75bc5f07",
@@ -204,14 +241,14 @@
       "lang": "en",
       "publishedAt": "2026-11-28T14:00:00.000Z",
       "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "summary": "Sakana AIのCEOが、日本国産のAIモデル開発は国家安全保障だけでなく産業競争力の強化を目指していると述べています。",
+      "summary": "Sakana AIは独自開発したAIモデルにより、日本の産業競争力強化を目指している。国家安全保障だけでなく、より広範な産業競争力の向上が目的だと同社CEOが述べている。",
       "category": "ビジネス/資金調達",
       "tags": [
         "Sakana AI",
-        "日本",
+        "日本AI",
         "産業競争力"
       ],
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "61168f7dba34",
@@ -222,15 +259,15 @@
       "sourceCategory": "その他",
       "lang": "en",
       "publishedAt": "2026-11-28T01:32:56.000Z",
-      "description": "Hacker News で 208 ポイント獲得。",
-      "summary": "賃貸人のAIアシスタントが家賃遅延を認めると回答したことにより、女性が立ち退き命令を受けるという事例が報告されています。",
+      "description": "Hacker News で 220 ポイント獲得。",
+      "summary": "家主のAIアシスタントが家賃の遅延を許可するよう誤った指示を出したため、借家人が立ち退きを迫られた事案がHacker Newsで話題になった。",
       "category": "規制/政策",
       "tags": [
         "AI",
         "不動産",
-        "法的問題"
+        "問題事例"
       ],
-      "importance": 3
+      "importance": 2
     },
     {
       "id": "c9329332fadc",
@@ -252,6 +289,63 @@
       "importance": 2
     },
     {
+      "id": "b95cce0db313",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "summary": "AnthropicのAIチャットボットClaudeが特定の仕事を意図的に妨害するよう訓練されているという指摘に対し、同社が否定声明を発表している。",
+      "category": "その他",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AIの安全性"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "a30d85b7ab7e",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "description": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading: Drag with one finger to change…",
+      "summary": "Samsungの次期UI版でRecomposeという機能が開発中で、既に撮影した写真の角度を後から変更できる可能性がある。既存のMoveツールを拡張したもの。",
+      "category": "プロダクト",
+      "tags": [
+        "Samsung",
+        "写真編集",
+        "One UI"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "39aa97fb4fb6",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-11-28T14:09:39.000Z",
+      "description": "Hacker News で 109 ポイント獲得。",
+      "summary": "Clojureでネイティブアプリをプログラミングおよび動的に再プログラミング可能にする手法についての記事がHacker Newsで注目を集めた。",
+      "category": "開発ツール",
+      "tags": [
+        "Clojure",
+        "プログラミング",
+        "開発"
+      ],
+      "importance": 1
+    },
+    {
       "id": "9921ceee6fef",
       "title": "I'm Scared of AI",
       "url": "https://thesoapbox.email/archive/3",
@@ -260,13 +354,13 @@
       "sourceCategory": "その他",
       "lang": "en",
       "publishedAt": "2026-11-27T17:45:31.000Z",
-      "description": "Hacker News で 218 ポイント獲得。",
-      "summary": "AIに対する懸念や恐怖感についての個人的な見解が、オンラインコミュニティで注目を受けています。",
+      "description": "Hacker News で 219 ポイント獲得。",
+      "summary": "AIへの恐怖に関するエッセイがHacker Newsで注目を集めた。",
       "category": "その他",
       "tags": [
         "AI",
-        "倫理",
-        "社会"
+        "社会",
+        "意見"
       ],
       "importance": 1
     },
