@@ -1,0 +1,646 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T18:42:45.361Z",
+  "count": 26,
+  "stats": {
+    "fetched": 27,
+    "afterDedupe": 26,
+    "published": 26,
+    "removedByUrl": 0,
+    "removedByTitle": 1,
+    "failedSources": [
+      {
+        "name": "VentureBeat AI",
+        "error": "Status code 429"
+      }
+    ],
+    "emptySources": [],
+    "absentFromDigest": [
+      "Google AI Blog",
+      "Google DeepMind",
+      "Meta AI",
+      "VentureBeat AI",
+      "MIT Technology Review AI",
+      "Publickey",
+      "arXiv cs.AI"
+    ],
+    "summarized": 26,
+    "summaryFailures": 0,
+    "sources": [
+      {
+        "name": "Anthropic News",
+        "weight": 10,
+        "itemsInFeed": 100,
+        "fetched": 3,
+        "ok": true,
+        "durationMs": 403
+      },
+      {
+        "name": "OpenAI Blog",
+        "weight": 10,
+        "itemsInFeed": 1447,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 310
+      },
+      {
+        "name": "Google AI Blog",
+        "weight": 9,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 464
+      },
+      {
+        "name": "Google DeepMind",
+        "weight": 9,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 333
+      },
+      {
+        "name": "Meta AI",
+        "weight": 8,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 700
+      },
+      {
+        "name": "Hugging Face Blog",
+        "weight": 7,
+        "itemsInFeed": 928,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 382
+      },
+      {
+        "name": "TechCrunch AI",
+        "weight": 6,
+        "itemsInFeed": 20,
+        "fetched": 7,
+        "ok": true,
+        "durationMs": 337
+      },
+      {
+        "name": "VentureBeat AI",
+        "weight": 5,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Status code 429",
+        "durationMs": 392
+      },
+      {
+        "name": "The Verge AI",
+        "weight": 6,
+        "itemsInFeed": 10,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 404
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "weight": 7,
+        "itemsInFeed": 10,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 355
+      },
+      {
+        "name": "Ars Technica",
+        "weight": 5,
+        "itemsInFeed": 20,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 469
+      },
+      {
+        "name": "ITmedia AI+",
+        "weight": 7,
+        "itemsInFeed": 20,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 804
+      },
+      {
+        "name": "Publickey",
+        "weight": 6,
+        "itemsInFeed": 15,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 414
+      },
+      {
+        "name": "arXiv cs.AI",
+        "weight": 4,
+        "itemsInFeed": 60,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 2519
+      },
+      {
+        "name": "Hacker News",
+        "weight": 5,
+        "itemsInFeed": 100,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 731
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "cada4ab86845",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-04T22:07:35.000Z",
+      "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "summary": "TSMCがアリゾナの新チップ工場に追加で100億ドルを投資する。チップ需要の増加に対応するための拡大投資である。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "TSMC",
+        "半導体",
+        "設備投資"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "a8e188288676",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:52:15.000Z",
+      "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "summary": "ジェンセン・フアンが議会で証言し、チップ密輸疑惑の払拭を試みたが、結果としてNvidiaの問題がさらに深刻化した。",
+      "category": "規制/政策",
+      "tags": [
+        "Nvidia",
+        "チップ規制",
+        "公聴会"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "a25d8414268e",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-04T16:00:11.000Z",
+      "description": "Hacker News で 969 ポイント獲得。",
+      "summary": "AIが発見した暗号攻撃がNSAが2015年から認知していた既知の脆弱性だったかについての議論。AI研究と情報セキュリティの関連性を指摘。",
+      "category": "その他",
+      "tags": [
+        "AI",
+        "暗号",
+        "セキュリティ"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "1ebdbac1ef71",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-04T13:57:34.000Z",
+      "description": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted varied, but the vast majority was contact informat…",
+      "summary": "フードデリバリー企業DoorDashが11月にサイバー攻撃を受け、利用者の住所と連絡先情報が漏洩した。攻撃者は自動化されたAIツールを使用してシステムにアクセスしたとされている。",
+      "category": "規制/政策",
+      "tags": [
+        "データ漏洩",
+        "AI悪用",
+        "サイバー攻撃"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "367d6d4d0a35",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-04T13:35:38.000Z",
+      "description": "Hacker News で 610 ポイント獲得。",
+      "summary": "Google Cloud Platform で設定されたAIアラートが遅延し、ユーザーが7万6000ドルの請求を受ける問題が発生。クラウドサービスの予期しない高額費用発生の事例。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "GCP",
+        "コスト管理",
+        "AI"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "74678e70c31a",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "description": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can u…",
+      "summary": "最新のAI動画生成技術が実在映像と偽のカメラアングルを組み合わせることで、現実と虚実の判別をより困難に。2026年までに実用化が進む見込み。",
+      "category": "その他",
+      "tags": [
+        "動画生成",
+        "ディープフェイク",
+        "メディア"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "6d0965afc4da",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI Blog",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "summary": "OpenAIとAnthropicが共同声明を発表し、現在利用されている暗号化方式の弱点を報告。NISTの耐量子暗号標準の採用加速を支持。",
+      "category": "規制/政策",
+      "tags": [
+        "暗号化",
+        "セキュリティ",
+        "NIST"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "e9ff3a72cd98",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-05T01:29:08.000Z",
+      "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "summary": "Nvidiaが四半期報告書の遅延について、経営陣の監督体制に問題があったと説明した。フアンCEOへの調査が継続中である。",
+      "category": "規制/政策",
+      "tags": [
+        "Nvidia",
+        "SEC",
+        "内部統制"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "2e6e093cbd85",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-05T00:14:47.000Z",
+      "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "summary": "OpenAIの年間売上は約50億ドルに達している。四半期の売上は停滞していたが、新型モデルの請求問題と広告収入の改善が影響している。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "OpenAI",
+        "収益",
+        "経営"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "769b2336b28f",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
+      "source": "Anthropic News",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-04T19:45:35.000Z",
+      "description": "Measuring model capabilities for pacing the frontier Anthropic",
+      "summary": "Anthropicがモデル性能の測定方法について発表。AI開発の前線における能力評価の重要性を論じている。",
+      "category": "その他",
+      "tags": [
+        "モデル評価",
+        "Anthropic",
+        "AIセーフティ"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "c0bd7ac6fab2",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-04T13:00:00.000Z",
+      "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "summary": "AI技術の無制御な拡散を防ぐ要因として、計算力の確保とその費用負担が重要な障壁になっている。AIエージェントの活動継続には莫大な計算リソースが必要であり、経済的制約がその拡大を抑制する可能性がある。",
+      "category": "その他",
+      "tags": [
+        "AI安全",
+        "計算コスト",
+        "リソース"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "9ccf520e2754",
+      "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-04T07:36:58.000Z",
+      "description": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。",
+      "summary": "Alibaba Cloudが軽量AIモデル「Qwen4-35B-A3B」を発表。先行モデルの約3分の1のサイズで同等性能を実現し、オープンライセンスで公開。",
+      "category": "モデル/研究",
+      "tags": [
+        "Qwen",
+        "軽量モデル",
+        "Alibaba"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "9f9a3c8ca2cb",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-04T07:24:44.000Z",
+      "description": "Hacker News で 659 ポイント獲得。",
+      "summary": "生成AIの導入に伴う知識債務（intellectual debt）についての議論。AIシステム利用時に蓄積される技術的負債やその影響について考察されている。",
+      "category": "その他",
+      "tags": [
+        "生成AI",
+        "技術債務"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "f70bfc3b4d3d",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-05T16:45:11.000Z",
+      "description": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "summary": "Nvidiaのジェンセン・フアンCEOが議会の非公開証言で、「覚えていない」と138回、「知らない」と122回答えた。",
+      "category": "規制/政策",
+      "tags": [
+        "Nvidia",
+        "証言",
+        "追及"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "145d633ece01",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-05T15:38:36.000Z",
+      "description": "Hacker News で 120 ポイント獲得。",
+      "summary": "Mistral社が大規模コードベース向けのコーディングエージェント「Mistral Vibe」をリリース。開発者向けのAIツール。",
+      "category": "開発ツール",
+      "tags": [
+        "Mistral",
+        "コーディング",
+        "エージェント"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "957dc09d88bd",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the s…",
+      "summary": "Odysseyのオリバー・キャメロンCEOが、ロボットを制御する世界モデルの構築について語った。自動運転車の開発経験から異なるアプローチを提唱している。",
+      "category": "プロダクト",
+      "tags": [
+        "ロボット",
+        "世界モデル",
+        "AI"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "56a7abb4c033",
+      "title": "Helpful, Honest, and Harmless Robots",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
+      "source": "Anthropic News",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-04T22:09:26.000Z",
+      "description": "Helpful, Honest, and Harmless Robots Anthropic Alignment Science Blog",
+      "summary": "Anthropicが有用性、正直性、無害性を備えたロボットの開発に関する研究を発表。アライメント科学ブログでの論考。",
+      "category": "その他",
+      "tags": [
+        "ロボット",
+        "AI安全性",
+        "アライメント"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "4425f9eb11fc",
+      "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-04T22:00:00.000Z",
+      "description": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。",
+      "summary": "AnthropicのClaudeがApple Watchの音声対話に対応。無料プランを含む全プランで利用可能となった。",
+      "category": "プロダクト",
+      "tags": [
+        "Claude",
+        "Apple Watch",
+        "音声対話"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "8f4a8d12dde0",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-04T21:02:42.000Z",
+      "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "summary": "OpenAIが独立した評価者をラボで受け入れるパイロットプログラムを実施しているが、既に苦情が寄せられている。",
+      "category": "規制/政策",
+      "tags": [
+        "OpenAI",
+        "評価",
+        "透明性"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "37859d37622b",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-04T20:37:49.000Z",
+      "description": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "summary": "ロボット兵士開発スタートアップが経営危機に陥り、共同創業者の解雇と給与未払いが発生。CEOが詐欺疑惑で提訴されている状況。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "ロボット",
+        "スタートアップ"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "453a7a0c9425",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-04T19:48:39.000Z",
+      "description": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "summary": "AIの社会への利益をテーマにしたArs Technicaのライブイベント。AI権利章典の策定に携わったAlondra Nelsonがゲストスピーカー。",
+      "category": "規制/政策",
+      "tags": [
+        "AI権利",
+        "社会的影響"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "91bf94858c8f",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:45:03.000Z",
+      "description": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing crimina…",
+      "summary": "トランプ大統領は、上院銀行委員会での証言後もNvidiaのジェンセン・フアンCEOを支持する姿勢を示した。フアン氏への公式な非難はなかったと述べている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Nvidia",
+        "政治",
+        "CEO"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "446bf7c5ff79",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI Blog",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "summary": "OpenAIがカリフォルニア州の公的機関を対象に、ChatGPT Enterpriseを月額利用料無料かつ利用量50%割引で提供開始。州および地方の対象機関が申請可能。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "ChatGPT",
+        "公共機関",
+        "カリフォルニア"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "f59a5ae1cd02",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face Blog",
+      "sourceWeight": 7,
+      "sourceCategory": "開発ツール",
+      "lang": "en",
+      "publishedAt": "2026-12-04T15:30:06.000Z",
+      "description": "",
+      "summary": "Hugging Face Blogがエッジ向けに最適化された物理AI「Ash」を紹介。エッジデバイスでの実行を想定した設計。",
+      "category": "モデル/研究",
+      "tags": [
+        "PhysicalAI",
+        "エッジAI",
+        "Ash"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "5d240627b57b",
+      "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-04T07:00:00.000Z",
+      "description": "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。",
+      "summary": "横河電機が生産スケジューラ開発のフレクシェを子会社化。20年以上の協業実績を活かし、グローバル展開やAI活用を推進。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "M&A",
+        "製造業",
+        "AI活用"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "4498a314e60b",
+      "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-04T23:00:00.000Z",
+      "description": "ローソンはロボットを使用して調理したラーメンを販売する。",
+      "summary": "ローソンがロボット調理したラーメンを販売開始。スマートフォン注文対応で、3店舗限定での実験的展開。",
+      "category": "プロダクト",
+      "tags": [
+        "ロボット",
+        "飲食業",
+        "自動化"
+      ],
+      "importance": 1
+    }
+  ]
+}
