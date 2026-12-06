@@ -1,14 +1,18 @@
 {
   "date": "2026-12-06",
-  "generatedAt": "2026-12-05T18:42:45.361Z",
-  "count": 26,
+  "generatedAt": "2026-12-06T03:07:05.066Z",
+  "count": 30,
   "stats": {
     "fetched": 27,
-    "afterDedupe": 26,
-    "published": 26,
+    "afterDedupe": 25,
+    "published": 30,
     "removedByUrl": 0,
-    "removedByTitle": 1,
+    "removedByTitle": 2,
     "failedSources": [
+      {
+        "name": "Google DeepMind",
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
       {
         "name": "VentureBeat AI",
         "error": "Status code 429"
@@ -24,7 +28,7 @@
       "Publickey",
       "arXiv cs.AI"
     ],
-    "summarized": 26,
+    "summarized": 25,
     "summaryFailures": 0,
     "sources": [
       {
@@ -33,7 +37,7 @@
         "itemsInFeed": 100,
         "fetched": 3,
         "ok": true,
-        "durationMs": 403
+        "durationMs": 427
       },
       {
         "name": "OpenAI Blog",
@@ -41,7 +45,7 @@
         "itemsInFeed": 1447,
         "fetched": 2,
         "ok": true,
-        "durationMs": 310
+        "durationMs": 285
       },
       {
         "name": "Google AI Blog",
@@ -49,15 +53,16 @@
         "itemsInFeed": 20,
         "fetched": 0,
         "ok": true,
-        "durationMs": 464
+        "durationMs": 482
       },
       {
         "name": "Google DeepMind",
         "weight": 9,
-        "itemsInFeed": 100,
+        "itemsInFeed": 0,
         "fetched": 0,
-        "ok": true,
-        "durationMs": 333
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f",
+        "durationMs": 315
       },
       {
         "name": "Meta AI",
@@ -65,7 +70,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 700
+        "durationMs": 600
       },
       {
         "name": "Hugging Face Blog",
@@ -73,15 +78,15 @@
         "itemsInFeed": 928,
         "fetched": 1,
         "ok": true,
-        "durationMs": 382
+        "durationMs": 401
       },
       {
         "name": "TechCrunch AI",
         "weight": 6,
         "itemsInFeed": 20,
-        "fetched": 7,
+        "fetched": 8,
         "ok": true,
-        "durationMs": 337
+        "durationMs": 328
       },
       {
         "name": "VentureBeat AI",
@@ -90,7 +95,7 @@
         "fetched": 0,
         "ok": false,
         "error": "Status code 429",
-        "durationMs": 392
+        "durationMs": 404
       },
       {
         "name": "The Verge AI",
@@ -98,7 +103,7 @@
         "itemsInFeed": 10,
         "fetched": 4,
         "ok": true,
-        "durationMs": 404
+        "durationMs": 656
       },
       {
         "name": "MIT Technology Review AI",
@@ -106,7 +111,7 @@
         "itemsInFeed": 10,
         "fetched": 0,
         "ok": true,
-        "durationMs": 355
+        "durationMs": 344
       },
       {
         "name": "Ars Technica",
@@ -114,15 +119,15 @@
         "itemsInFeed": 20,
         "fetched": 2,
         "ok": true,
-        "durationMs": 469
+        "durationMs": 460
       },
       {
         "name": "ITmedia AI+",
         "weight": 7,
         "itemsInFeed": 20,
-        "fetched": 4,
+        "fetched": 3,
         "ok": true,
-        "durationMs": 804
+        "durationMs": 934
       },
       {
         "name": "Publickey",
@@ -130,7 +135,7 @@
         "itemsInFeed": 15,
         "fetched": 0,
         "ok": true,
-        "durationMs": 414
+        "durationMs": 357
       },
       {
         "name": "arXiv cs.AI",
@@ -138,7 +143,7 @@
         "itemsInFeed": 60,
         "fetched": 0,
         "ok": true,
-        "durationMs": 2519
+        "durationMs": 483
       },
       {
         "name": "Hacker News",
@@ -146,11 +151,68 @@
         "itemsInFeed": 100,
         "fetched": 4,
         "ok": true,
-        "durationMs": 731
+        "durationMs": 762
       }
     ]
   },
   "articles": [
+    {
+      "id": "9a0bc76fb987",
+      "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-05T22:42:25.000Z",
+      "description": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
+      "summary": "AnthropicとOpenAIが暗号技術の脆弱性発見について共同声明を発表。NIST耐量子暗号標準は影響を受けないとしつつ、両社とも2027年上半期までの移行前倒しを宣言。",
+      "category": "規制/政策",
+      "tags": [
+        "暗号化",
+        "PQC",
+        "セキュリティ"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "351e78428f2b",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-05T19:49:32.000Z",
+      "description": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the Decemb…",
+      "summary": "OpenAIとAnthropicがインターネット暗号化に弱点を発見したと発表した。両社は米政府に即座に報告し、業界の最前線企業として対応している。",
+      "category": "規制/政策",
+      "tags": [
+        "暗号化",
+        "セキュリティ",
+        "OpenAI"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "6d0965afc4da",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI Blog",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "summary": "OpenAIとAnthropicが共同で、現在使用されている暗号技術の弱点を報告し、NIST標準の耐量子暗号への移行を支持する声明を発表。",
+      "category": "規制/政策",
+      "tags": [
+        "暗号化",
+        "量子耐性",
+        "サイバーセキュリティ"
+      ],
+      "importance": 4
+    },
     {
       "id": "cada4ab86845",
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -161,50 +223,12 @@
       "lang": "en",
       "publishedAt": "2026-12-04T22:07:35.000Z",
       "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "summary": "TSMCがアリゾナの新チップ工場に追加で100億ドルを投資する。チップ需要の増加に対応するための拡大投資である。",
+      "summary": "TSMCがアリゾナの半導体工場に追加で1000億ドルを投資する。チップ需要の急増に対応するため、製造能力を大幅に拡張する。",
       "category": "ビジネス/資金調達",
       "tags": [
         "TSMC",
         "半導体",
-        "設備投資"
-      ],
-      "importance": 4
-    },
-    {
-      "id": "a8e188288676",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "source": "TechCrunch AI",
-      "sourceWeight": 6,
-      "sourceCategory": "ビジネス/資金調達",
-      "lang": "en",
-      "publishedAt": "2026-12-04T18:52:15.000Z",
-      "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "summary": "ジェンセン・フアンが議会で証言し、チップ密輸疑惑の払拭を試みたが、結果としてNvidiaの問題がさらに深刻化した。",
-      "category": "規制/政策",
-      "tags": [
-        "Nvidia",
-        "チップ規制",
-        "公聴会"
-      ],
-      "importance": 4
-    },
-    {
-      "id": "a25d8414268e",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "source": "Hacker News",
-      "sourceWeight": 5,
-      "sourceCategory": "その他",
-      "lang": "en",
-      "publishedAt": "2026-12-04T16:00:11.000Z",
-      "description": "Hacker News で 969 ポイント獲得。",
-      "summary": "AIが発見した暗号攻撃がNSAが2015年から認知していた既知の脆弱性だったかについての議論。AI研究と情報セキュリティの関連性を指摘。",
-      "category": "その他",
-      "tags": [
-        "AI",
-        "暗号",
-        "セキュリティ"
+        "投資"
       ],
       "importance": 4
     },
@@ -266,21 +290,59 @@
       "importance": 4
     },
     {
-      "id": "6d0965afc4da",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI Blog",
-      "sourceWeight": 10,
-      "sourceCategory": "モデル/研究",
+      "id": "3bc9383ec5e0",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
       "lang": "en",
-      "publishedAt": "2026-12-05T09:00:00.000Z",
-      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "summary": "OpenAIとAnthropicが共同声明を発表し、現在利用されている暗号化方式の弱点を報告。NISTの耐量子暗号標準の採用加速を支持。",
+      "publishedAt": "2026-12-05T21:20:56.000Z",
+      "description": "Hacker News で 169 ポイント獲得。",
+      "summary": "ブラジルがYouTube上の偽のAI医師に関連して、Googleに請求書を送付。プラットフォームの責任問題が浮上している。",
       "category": "規制/政策",
       "tags": [
-        "暗号化",
-        "セキュリティ",
-        "NIST"
+        "AI規制",
+        "プラットフォーム責任",
+        "ブラジル"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "f70bfc3b4d3d",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-05T16:45:11.000Z",
+      "description": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "summary": "Nvidia CEO Jensen Huangが議会での非公開証言で、「覚えていない」と138回、「知らない」と122回述べた。同社への捜査に関連した重要な証言となっている。",
+      "category": "規制/政策",
+      "tags": [
+        "Nvidia",
+        "議会証言",
+        "Huang"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "4c5526fcf3d0",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-05T14:23:49.000Z",
+      "description": "Hacker News で 121 ポイント獲得。",
+      "summary": "AI技術を悪用した詐欺経済の増加について、消費者の脆弱性と対抗知識に焦点を当てた研究。",
+      "category": "その他",
+      "tags": [
+        "AI詐欺",
+        "消費者保護",
+        "セキュリティ"
       ],
       "importance": 3
     },
@@ -294,12 +356,12 @@
       "lang": "en",
       "publishedAt": "2026-12-05T01:29:08.000Z",
       "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "summary": "Nvidiaが四半期報告書の遅延について、経営陣の監督体制に問題があったと説明した。フアンCEOへの調査が継続中である。",
+      "summary": "Nvidiaは四半期報告書の遅延について、経営陣の問題を指摘した。同社のHuang CEOへの捜査が継続する中、コンプライアンス上の懸念が浮上している。",
       "category": "規制/政策",
       "tags": [
         "Nvidia",
         "SEC",
-        "内部統制"
+        "調査"
       ],
       "importance": 3
     },
@@ -313,12 +375,31 @@
       "lang": "en",
       "publishedAt": "2026-12-05T00:14:47.000Z",
       "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "summary": "OpenAIの年間売上は約50億ドルに達している。四半期の売上は停滞していたが、新型モデルの請求問題と広告収入の改善が影響している。",
+      "summary": "OpenAIの年間売上は約50億ドルとされている。四半期売上は停滞しているが、新型モデルの請求問題と広告収入の改善が影響している。",
       "category": "ビジネス/資金調達",
       "tags": [
         "OpenAI",
-        "収益",
-        "経営"
+        "売上",
+        "収益"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "8f4a8d12dde0",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-04T21:02:42.000Z",
+      "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "summary": "OpenAIが独立評価者を受け入れるパイロットプログラムで、すでに苦情が寄せられている。同社の評価プロセスに対する透明性と自由度の問題が浮上している。",
+      "category": "規制/政策",
+      "tags": [
+        "OpenAI",
+        "評価",
+        "透明性"
       ],
       "importance": 3
     },
@@ -332,12 +413,50 @@
       "lang": "en",
       "publishedAt": "2026-12-04T19:45:35.000Z",
       "description": "Measuring model capabilities for pacing the frontier Anthropic",
-      "summary": "Anthropicがモデル性能の測定方法について発表。AI開発の前線における能力評価の重要性を論じている。",
+      "summary": "Anthropicがモデルの能力測定とその急速な発展への対応方法について発表。AIの開発速度に合わせた評価方法論を提示している。",
       "category": "その他",
       "tags": [
-        "モデル評価",
-        "Anthropic",
-        "AIセーフティ"
+        "AI能力評価",
+        "モデル測定",
+        "Anthropic"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "a8e188288676",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:52:15.000Z",
+      "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "summary": "ジェンセン・フアンの議会証言がNvidiaの問題をより深刻化させた。チップ密輸問題の沈静化を目的とした議会出席が逆効果になった。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Nvidia",
+        "チップ密輸",
+        "規制"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "f59a5ae1cd02",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face Blog",
+      "sourceWeight": 7,
+      "sourceCategory": "開発ツール",
+      "lang": "en",
+      "publishedAt": "2026-12-04T15:30:06.000Z",
+      "description": "",
+      "summary": "Hugging Faceが、エッジデバイス向けの物理AI技術に特化したAshモデルを発表。端末上での実行に最適化されたモデル。",
+      "category": "その他",
+      "tags": [
+        "物理AI",
+        "エッジAI",
+        "Hugging Face"
       ],
       "importance": 3
     },
@@ -398,21 +517,21 @@
       "importance": 3
     },
     {
-      "id": "f70bfc3b4d3d",
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "id": "7aee41183fa3",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "source": "TechCrunch AI",
       "sourceWeight": 6,
       "sourceCategory": "ビジネス/資金調達",
       "lang": "en",
-      "publishedAt": "2026-12-05T16:45:11.000Z",
-      "description": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "summary": "Nvidiaのジェンセン・フアンCEOが議会の非公開証言で、「覚えていない」と138回、「知らない」と122回答えた。",
+      "publishedAt": "2026-12-05T18:51:03.000Z",
+      "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "summary": "YouTubeが完全AI生成の楽曲をサブスクリプション支払いから除外すると発表した。AI音楽の収益化について、削除ではなく制限する方針を取っている。",
       "category": "規制/政策",
       "tags": [
-        "Nvidia",
-        "証言",
-        "追及"
+        "YouTube",
+        "AI音楽",
+        "収益化"
       ],
       "importance": 2
     },
@@ -425,13 +544,13 @@
       "sourceCategory": "その他",
       "lang": "en",
       "publishedAt": "2026-12-05T15:38:36.000Z",
-      "description": "Hacker News で 120 ポイント獲得。",
-      "summary": "Mistral社が大規模コードベース向けのコーディングエージェント「Mistral Vibe」をリリース。開発者向けのAIツール。",
+      "description": "Hacker News で 342 ポイント獲得。",
+      "summary": "大規模コードベース向けのAI駆動コーディングエージェント「Mistral Vibe」が開発された。",
       "category": "開発ツール",
       "tags": [
-        "Mistral",
-        "コーディング",
-        "エージェント"
+        "コーディングツール",
+        "AI",
+        "生産性"
       ],
       "importance": 2
     },
@@ -445,181 +564,12 @@
       "lang": "en",
       "publishedAt": "2026-12-05T15:00:00.000Z",
       "description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the s…",
-      "summary": "Odysseyのオリバー・キャメロンCEOが、ロボットを制御する世界モデルの構築について語った。自動運転車の開発経験から異なるアプローチを提唱している。",
+      "summary": "OdysseyのCEO Oliver Cameronが、ロボットを制御する世界モデルの開発について語った。自動運転車業界の経験から、AIロボット制御の新しいアプローチを提案している。",
       "category": "プロダクト",
       "tags": [
         "ロボット",
         "世界モデル",
         "AI"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "56a7abb4c033",
-      "title": "Helpful, Honest, and Harmless Robots",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
-      "source": "Anthropic News",
-      "sourceWeight": 10,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-04T22:09:26.000Z",
-      "description": "Helpful, Honest, and Harmless Robots Anthropic Alignment Science Blog",
-      "summary": "Anthropicが有用性、正直性、無害性を備えたロボットの開発に関する研究を発表。アライメント科学ブログでの論考。",
-      "category": "その他",
-      "tags": [
-        "ロボット",
-        "AI安全性",
-        "アライメント"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "4425f9eb11fc",
-      "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-04T22:00:00.000Z",
-      "description": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。",
-      "summary": "AnthropicのClaudeがApple Watchの音声対話に対応。無料プランを含む全プランで利用可能となった。",
-      "category": "プロダクト",
-      "tags": [
-        "Claude",
-        "Apple Watch",
-        "音声対話"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "8f4a8d12dde0",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch AI",
-      "sourceWeight": 6,
-      "sourceCategory": "ビジネス/資金調達",
-      "lang": "en",
-      "publishedAt": "2026-12-04T21:02:42.000Z",
-      "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "summary": "OpenAIが独立した評価者をラボで受け入れるパイロットプログラムを実施しているが、既に苦情が寄せられている。",
-      "category": "規制/政策",
-      "tags": [
-        "OpenAI",
-        "評価",
-        "透明性"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "37859d37622b",
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "source": "Ars Technica",
-      "sourceWeight": 5,
-      "sourceCategory": "その他",
-      "lang": "en",
-      "publishedAt": "2026-12-04T20:37:49.000Z",
-      "description": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-      "summary": "ロボット兵士開発スタートアップが経営危機に陥り、共同創業者の解雇と給与未払いが発生。CEOが詐欺疑惑で提訴されている状況。",
-      "category": "ビジネス/資金調達",
-      "tags": [
-        "ロボット",
-        "スタートアップ"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "453a7a0c9425",
-      "title": "Ars Live: How to make sure AI benefits society",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica",
-      "sourceWeight": 5,
-      "sourceCategory": "その他",
-      "lang": "en",
-      "publishedAt": "2026-12-04T19:48:39.000Z",
-      "description": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "summary": "AIの社会への利益をテーマにしたArs Technicaのライブイベント。AI権利章典の策定に携わったAlondra Nelsonがゲストスピーカー。",
-      "category": "規制/政策",
-      "tags": [
-        "AI権利",
-        "社会的影響"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "91bf94858c8f",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "source": "The Verge AI",
-      "sourceWeight": 6,
-      "sourceCategory": "プロダクト",
-      "lang": "en",
-      "publishedAt": "2026-12-04T18:45:03.000Z",
-      "description": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing crimina…",
-      "summary": "トランプ大統領は、上院銀行委員会での証言後もNvidiaのジェンセン・フアンCEOを支持する姿勢を示した。フアン氏への公式な非難はなかったと述べている。",
-      "category": "ビジネス/資金調達",
-      "tags": [
-        "Nvidia",
-        "政治",
-        "CEO"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "446bf7c5ff79",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI Blog",
-      "sourceWeight": 10,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-04T16:00:00.000Z",
-      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "summary": "OpenAIがカリフォルニア州の公的機関を対象に、ChatGPT Enterpriseを月額利用料無料かつ利用量50%割引で提供開始。州および地方の対象機関が申請可能。",
-      "category": "ビジネス/資金調達",
-      "tags": [
-        "ChatGPT",
-        "公共機関",
-        "カリフォルニア"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "f59a5ae1cd02",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face Blog",
-      "sourceWeight": 7,
-      "sourceCategory": "開発ツール",
-      "lang": "en",
-      "publishedAt": "2026-12-04T15:30:06.000Z",
-      "description": "",
-      "summary": "Hugging Face Blogがエッジ向けに最適化された物理AI「Ash」を紹介。エッジデバイスでの実行を想定した設計。",
-      "category": "モデル/研究",
-      "tags": [
-        "PhysicalAI",
-        "エッジAI",
-        "Ash"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "5d240627b57b",
-      "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-04T07:00:00.000Z",
-      "description": "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。",
-      "summary": "横河電機が生産スケジューラ開発のフレクシェを子会社化。20年以上の協業実績を活かし、グローバル展開やAI活用を推進。",
-      "category": "ビジネス/資金調達",
-      "tags": [
-        "M&A",
-        "製造業",
-        "AI活用"
       ],
       "importance": 2
     },
@@ -633,14 +583,147 @@
       "lang": "ja",
       "publishedAt": "2026-12-04T23:00:00.000Z",
       "description": "ローソンはロボットを使用して調理したラーメンを販売する。",
-      "summary": "ローソンがロボット調理したラーメンを販売開始。スマートフォン注文対応で、3店舗限定での実験的展開。",
+      "summary": "ローソンがロボットで調理したラーメンを販売。スマートフォン注文で店内調理され、3店舗限定での提供。",
       "category": "プロダクト",
       "tags": [
         "ロボット",
         "飲食業",
         "自動化"
       ],
-      "importance": 1
+      "importance": 2
+    },
+    {
+      "id": "56a7abb4c033",
+      "title": "Helpful, Honest, and Harmless Robots",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
+      "source": "Anthropic News",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-04T22:09:26.000Z",
+      "description": "Helpful, Honest, and Harmless Robots Anthropic Alignment Science Blog",
+      "summary": "Anthropicがロボットの有用性、正直性、安全性の向上に関する研究成果を発表。AIロボットの倫理的な開発に焦点を当てた取り組みを紹介。",
+      "category": "その他",
+      "tags": [
+        "ロボット",
+        "AI安全性",
+        "Anthropic"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "4425f9eb11fc",
+      "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-04T22:00:00.000Z",
+      "description": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。",
+      "summary": "AnthropicのClaudeがApple Watchでの音声対話に対応。無料プランを含む全プランで利用可能になった。",
+      "category": "プロダクト",
+      "tags": [
+        "Claude",
+        "Apple Watch",
+        "音声対話"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "37859d37622b",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-04T20:37:49.000Z",
+      "description": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "summary": "ロボット兵士開発スタートアップが経営危機に陥った。共同創業者がCEOを詐欺師として告訴し、給与支払い遅延が発生している。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "スタートアップ",
+        "経営危機",
+        "訴訟"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "453a7a0c9425",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-04T19:48:39.000Z",
+      "description": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "summary": "AI Bill of Rightsの開発に携わったAlondra Nelsonとの対談イベント。AIが社会に利益をもたらすためのあり方について議論する。",
+      "category": "規制/政策",
+      "tags": [
+        "AI倫理",
+        "AI Bill of Rights",
+        "社会的責任"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "91bf94858c8f",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:45:03.000Z",
+      "description": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing crimina…",
+      "summary": "トランプ大統領がNvidia CEOのジェンセン・フアンを支持する姿勢を示している。上院銀行委員会での証言を経ても大統領の態度は変わっていない。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Nvidia",
+        "政治",
+        "CEO"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "a25d8414268e",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-04T16:00:11.000Z",
+      "description": "Hacker News で 983 ポイント獲得。",
+      "summary": "AIが2015年にNSAが知っていた暗号攻撃を再発見したのかについての議論。AIが既知のセキュリティ脆弱性を再び発見する可能性が指摘されている。",
+      "category": "その他",
+      "tags": [
+        "暗号",
+        "セキュリティ",
+        "AI"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "446bf7c5ff79",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI Blog",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "summary": "OpenAIがカリフォルニア州の公的機関を対象に、ChatGPT Enterpriseを月額無料かつ利用料50%割引で提供する。州および地方の対象機関が申請可能。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "ChatGPT",
+        "公共機関",
+        "カリフォルニア"
+      ],
+      "importance": 2
     }
   ]
 }
