@@ -1,0 +1,725 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-07T23:42:30.272Z",
+  "count": 30,
+  "stats": {
+    "fetched": 53,
+    "afterDedupe": 53,
+    "published": 30,
+    "removedByUrl": 0,
+    "removedByTitle": 0,
+    "failedSources": [
+      {
+        "name": "VentureBeat AI",
+        "error": "Status code 429"
+      }
+    ],
+    "emptySources": [],
+    "absentFromDigest": [
+      "OpenAI Blog",
+      "Google AI Blog",
+      "Google DeepMind",
+      "Meta AI",
+      "Hugging Face Blog",
+      "VentureBeat AI",
+      "arXiv cs.AI"
+    ],
+    "summarized": 53,
+    "summaryFailures": 0,
+    "sources": [
+      {
+        "name": "Anthropic News",
+        "weight": 10,
+        "itemsInFeed": 100,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 487
+      },
+      {
+        "name": "OpenAI Blog",
+        "weight": 10,
+        "itemsInFeed": 1447,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 260
+      },
+      {
+        "name": "Google AI Blog",
+        "weight": 9,
+        "itemsInFeed": 20,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 484
+      },
+      {
+        "name": "Google DeepMind",
+        "weight": 9,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 280
+      },
+      {
+        "name": "Meta AI",
+        "weight": 8,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 640
+      },
+      {
+        "name": "Hugging Face Blog",
+        "weight": 7,
+        "itemsInFeed": 929,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 316
+      },
+      {
+        "name": "TechCrunch AI",
+        "weight": 6,
+        "itemsInFeed": 20,
+        "fetched": 11,
+        "ok": true,
+        "durationMs": 320
+      },
+      {
+        "name": "VentureBeat AI",
+        "weight": 5,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Status code 429",
+        "durationMs": 351
+      },
+      {
+        "name": "The Verge AI",
+        "weight": 6,
+        "itemsInFeed": 10,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 339
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "weight": 7,
+        "itemsInFeed": 10,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 358
+      },
+      {
+        "name": "Ars Technica",
+        "weight": 5,
+        "itemsInFeed": 20,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 391
+      },
+      {
+        "name": "ITmedia AI+",
+        "weight": 7,
+        "itemsInFeed": 20,
+        "fetched": 20,
+        "ok": true,
+        "durationMs": 823
+      },
+      {
+        "name": "Publickey",
+        "weight": 6,
+        "itemsInFeed": 15,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 555
+      },
+      {
+        "name": "arXiv cs.AI",
+        "weight": 4,
+        "itemsInFeed": 60,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 452
+      },
+      {
+        "name": "Hacker News",
+        "weight": 5,
+        "itemsInFeed": 100,
+        "fetched": 5,
+        "ok": true,
+        "durationMs": 724
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "91817ebf66da",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Technology Review AI",
+      "sourceWeight": 7,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-07T11:21:08.000Z",
+      "description": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "summary": "OpenAIの最高科学責任者が、AI開発の加速による軍拡競争化と無制限の開発がもたらす危機への懸念を表明した。業界全体の発展方向性について警告を発している。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全",
+        "OpenAI",
+        "規制"
+      ],
+      "importance": 5
+    },
+    {
+      "id": "44abffc0d6f3",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-07T21:23:35.000Z",
+      "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "summary": "DeepSeekが、Nvidiaと中国政府間の秘密契約に基づく技術を使用して2024年にLLMの訓練を行ったと公表した。この契約により中国のAI研究機関が先端技術にアクセス可能になっていたという。",
+      "category": "規制/政策",
+      "tags": [
+        "Nvidia",
+        "中国",
+        "規制"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "ad24c7b9f4e6",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-07T18:26:12.000Z",
+      "description": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, we, the companies building …",
+      "summary": "OpenAI、Nvidia、Microsoft、Notionが協力し、異なるプラットフォーム間でAIエージェントを連携させるための相互運用性標準の採用を発表した。これにより、AIエージェント間でスキルやプラグイン、指示を共有できるようになる。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AI連携",
+        "相互運用性",
+        "エージェント"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "0ffd43f839e6",
+      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
+      "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
+      "source": "Publickey",
+      "sourceWeight": 6,
+      "sourceCategory": "開発ツール",
+      "lang": "ja",
+      "publishedAt": "2026-12-07T15:16:33.000Z",
+      "description": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIのAIエージェントに対してSalesforceがリアルタイムな顧客コンテキストの情報を提供し、ビジネスワークフローの実行を可能にするなど、人間がSalesforceの画面を開かずにAIエージェントから顧客の動向を聞いたり、見積もり作成などの作……",
+      "summary": "SalesforceとOpenAIが統合プロダクト「ChatGPTforce」を発表。ChatGPTが直接Salesforceを操作でき、営業担当者が画面を開かずAIと対話して顧客対応できる。",
+      "category": "プロダクト",
+      "tags": [
+        "ChatGPT",
+        "Salesforce",
+        "AI統合"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "f1fa095d3ec0",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-07T14:09:15.000Z",
+      "description": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "summary": "TeslaとSpaceXが評価額をめぐって意見が対立し、合併協議を中止した。両社は統合に向けて設置された特別委員会を解散した。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "M&A",
+        "Tesla",
+        "SpaceX"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "bfa8b8d2f7eb",
+      "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
+      "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-07T03:00:00.000Z",
+      "description": "韓国銀行に所属する研究者らが2月に発表した論文「Generative AI and the Reallocation of Time: Productivity, Leisure, and Fulfilling Work」は、生成AIによる業務時間の短縮が、なぜ実際の生産性向上に結びつかないのかを韓国の労働者調査から分析した研究報告だ。",
+      "summary": "韓国銀行の研究チームが1.6万人の労働者を調査し、生成AIによる業務時間の短縮が実際の生産性向上につながらない理由を分析した論文を発表した。AIツール活用と成果増加の乖離が明らかになった。",
+      "category": "その他",
+      "tags": [
+        "生成AI",
+        "生産性",
+        "調査研究"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "5b3f62404211",
+      "title": "「AIの自己監視、制限を一切信じない」 “形式手法”で変更を検証するOSS「OpenShell」の仕組み",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "description": "CNCFは、セキュアなAIエージェント基盤を構築するオープンソースプロジェクト「OpenShell」の詳細を公開した。エージェントを分離されたサンドボックスで実行し、認証情報を隠匿しつつ形式手法で権限変更を検証する仕組みを解説している。",
+      "summary": "CNCFがセキュアなAIエージェント基盤のオープンソースプロジェクト「OpenShell」を公開した。エージェントをサンドボックスで実行し、形式手法で権限変更を検証する方式でAIのセキュリティを確保している。",
+      "category": "開発ツール",
+      "tags": [
+        "AIエージェント",
+        "セキュリティ",
+        "OpenShell"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "02ed0f3572a5",
+      "title": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news021.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-07T22:00:00.000Z",
+      "description": "米ナスダック上場を果たした生成AI大手Anthropicで、日本と韓国の広報を1人で担う寒田美緒氏。ZoomやSlackでも1人広報を立ち上げた経験を持つ同氏に、少人数チームでのClaude実践術を聞いた。3時間かかっていた日程調整を1時間以内に短縮した自動化ノウハウや、「アイデア出しの拡張より苦手業務の自動化から始めるべき」という鉄則、AI時代でも人間が担うべき判断の境界線に迫る。",
+      "summary": "Anthropicの日韓地域を担当する広報担当者が、少人数チームでClaudeを活用する実践的なノウハウを共有。日程調整時間を3時間から1時間以内に短縮した自動化事例を紹介した。",
+      "category": "プロダクト",
+      "tags": [
+        "Claude",
+        "業務効率化",
+        "実践例"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "4825f2969037",
+      "title": "仕事まみれで超多忙な徳島県庁 「Gemini、Pythonの野放し開発」が現場を救ったワケ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/08/2000003789/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-07T22:00:00.000Z",
+      "description": "GeminiやPythonによる内製開発が広がる徳島県庁。この動きはトップダウンで号令をかけたわけではなく、現場から自然発生的に生じたという。細かなルールで現場を縛らずに、リスクをシステム側で制御して職員が自由に試行錯誤できる環境をどのように構築したのか。",
+      "summary": "徳島県庁がGeminiとPythonによる内製開発を推奨し、現場職員に試行錯誤を促す環境を構築。トップダウンではなく現場発の自発的な取り組みが広がった。",
+      "category": "プロダクト",
+      "tags": [
+        "公共機関",
+        "内製開発",
+        "業務効率化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "85fa4903b3aa",
+      "title": "Can coding agents accelerate social science?",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
+      "source": "Anthropic News",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-07T20:15:35.000Z",
+      "description": "Can coding agents accelerate social science? Anthropic",
+      "summary": "Anthropicが、コーディングエージェントが社会科学分野の研究を加速できるかについて検討しています。AIツールが学術研究の効率化に貢献する可能性を探っています。",
+      "category": "その他",
+      "tags": [
+        "AIエージェント",
+        "社会科学",
+        "研究"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "8fc430a8ecdf",
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-07T18:47:02.000Z",
+      "description": "Hacker News で 111 ポイント獲得。",
+      "summary": "ニューヨークの学校がGoogleの検索機能内のAI機能を無効化しました。AIの利用に対する懸念から、学校が積極的な対応を取っています。",
+      "category": "規制/政策",
+      "tags": [
+        "AI規制",
+        "教育",
+        "Google"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "2eecb1d4d21e",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-07T17:52:54.000Z",
+      "description": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "summary": "ゲーム開発会社Paradoxが、クルセイダーキングス3でAI支援による執筆を使用していたことを認めました。ファンの疑惑がきっかけで明らかになり、Steamの開示ルールの不十分さが浮き彫りになっています。",
+      "category": "規制/政策",
+      "tags": [
+        "AI開示",
+        "ゲーム開発",
+        "Steam"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "f71d0e21cc63",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-07T15:47:33.000Z",
+      "description": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "summary": "OpenAIがスクールシューティング関連の訴訟却下を求めている。裁判官がChatGPT会話内容の秘匿請求を認めなかった直後の動きである。",
+      "category": "規制/政策",
+      "tags": [
+        "訴訟",
+        "ChatGPT",
+        "法的責任"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "de2f4269c061",
+      "title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続",
+      "url": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
+      "source": "Publickey",
+      "sourceWeight": 6,
+      "sourceCategory": "開発ツール",
+      "lang": "ja",
+      "publishedAt": "2026-12-07T15:14:26.000Z",
+      "description": "Cloud Native Computing Foundation（CNCF）は、Kubernetes上でコンテナと同じように仮想マシンを扱える「KubeVirt」が十分成熟した段階に入ったとして、卒業プロジェクトになったことを発表しました。 @KubeVirt has officially graduated from CNCF. Ten years after bridging virtual machines and containers, the project no……",
+      "summary": "KubernetesでVM管理を可能にするKubeVirtがCNCFの卒業プロジェクトに認定された。十分な成熟度に達したとみなされ、今後GPUとセキュリティ強化が進められる。",
+      "category": "開発ツール",
+      "tags": [
+        "Kubernetes",
+        "CNCF",
+        "仮想化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "2691aac48763",
+      "title": "AIエージェントの「マルチベンダー連携」、何が足りない？ ERP最大手SAPの答えは",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-07T06:30:00.000Z",
+      "description": "マルチベンダーの業務ソフトウェアを利用する企業にとっては、AIエージェントもマルチベンダーに対応していないと全社の業務に適用できない。その障壁は何か。業務ソフトウェア市場で影響力の大きいSAPに聞いた。",
+      "summary": "企業が複数のベンダーの業務ソフトウェアを導入している場合、AIエージェントもマルチベンダー対応が必要だという課題について、ERP大手SAPの見解を取材した。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AIエージェント",
+        "ERP",
+        "マルチベンダー"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "6bef8ce82b8f",
+      "title": "富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」 開発者が説明",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-07T04:15:08.000Z",
+      "description": "「3B規模のモデルを用いて学習データを徹底的に選別することで、この精度を実現した」",
+      "summary": "富士通が開発した国産モデルは、蒸留プロセスを使わず、30億パラメータ規模のモデルで学習データを厳選することで高精度を実現したと開発者が説明した。",
+      "category": "モデル/研究",
+      "tags": [
+        "国産AI",
+        "富士通",
+        "言語モデル"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "576e0fb9f943",
+      "title": "“自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-07T00:45:00.000Z",
+      "description": "ソブリンAIを選ぶ際、ベンダーがうたうソブリン性をどこまで信頼できるのか。データの保管場所だけではなく、契約やネットワークにも目を向ける必要があるのはなぜか。Omdiaの調査から探る。",
+      "summary": "企業が標榜するソブリンAIについて、Omdiaの調査でその実態に問題があることが判明しました。3割のベンダーがソブリン性の証拠を提示せず、透明性の欠如が指摘されています。",
+      "category": "規制/政策",
+      "tags": [
+        "ソブリンAI",
+        "透明性",
+        "検証"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "d5ce22b4496c",
+      "title": "「書ける言語」はもう武器にならない？ 元ニコ動のエンジニアが語るAI時代の生存戦略",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-06T22:00:00.000Z",
+      "description": "生成AIがコーディングを担うようになり、使える言語やツールだけではエンジニアの強みを語りにくくなった。研究開発から事業づくりまで経験してきた元ニコニコ動画のエンジニアが、AI時代にこそ価値が上がるスキルの正体を語る。",
+      "summary": "生成AIがコーディング作業を担うようになる中で、単なるプログラミング言語のスキルだけでは差別化が難しくなっています。元ニコニコ動画のエンジニアが、AI時代に真の価値を持つスキルについて論じています。",
+      "category": "その他",
+      "tags": [
+        "生成AI",
+        "エンジニアスキル",
+        "AI時代の適応"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "c1c9d077a5d8",
+      "title": "AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-06T22:00:00.000Z",
+      "description": "AWSが「AWS re:Invent」で行った63件の発表を分析したIDCのアナリストは、AIエージェントに欠けているのは能力ではないと指摘する。新しい半導体やAIモデルの発表が並ぶ中で、アナリストが繰り返し注目したものとは何か。",
+      "summary": "IDCがAWS re:Inventの発表を分析し、AIエージェントの成功を決める要因はモデル性能ではなく別の要素にあると指摘しています。新しいハードウェアやモデルではなく、実装面の工夫が重要であることが示唆されています。",
+      "category": "その他",
+      "tags": [
+        "AIエージェント",
+        "分析",
+        "実装"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "4d8ca221ec0c",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "description": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "summary": "バイブコーディング企業Anythingは評価額1億ドル達成後、AI開発プラットフォーム事業を1年で閉鎖した。ユーザーはライバル企業Replitへの移行を勧められている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "スタートアップ",
+        "事業終了",
+        "AI開発"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "e437693f8665",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-06T20:29:13.000Z",
+      "description": "Hacker News で 471 ポイント獲得。",
+      "summary": "NSAがAI駆動型の暗号技術に関する制限を検討している。AIと暗号化技術の組み合わせに対する規制の可能性が浮上している。",
+      "category": "規制/政策",
+      "tags": [
+        "暗号技術",
+        "NSA",
+        "AI規制"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "a5365601f843",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-06T19:11:59.000Z",
+      "description": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into. This w…",
+      "summary": "Appleが汎用AIエージェント化するSiriと連携するAIエージェント用のApp Storeセクション構想を検討している。サードパーティのAIエージェントをSiriから統合利用できる仕組みの実装が予想されている。",
+      "category": "プロダクト",
+      "tags": [
+        "Siri",
+        "AIエージェント",
+        "Apple"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "b8b878a55b5d",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-06T16:21:15.000Z",
+      "description": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, but now it will cover s…",
+      "summary": "YouTubeがAI生成音楽の収益化を廃止した。Tidalやdeezerなど他のストリーミングプラットフォームも同様の措置を講じており、アーティストの声を盗用するAIの検出ツールも新たに導入された。",
+      "category": "規制/政策",
+      "tags": [
+        "AI音楽",
+        "著作権",
+        "YouTube"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fc8243b2a778",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-07T23:21:34.000Z",
+      "description": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "summary": "InstinctとDoorDashが提携し、AIが食事注文を代行する新サービスをもたらす。配送業界における自動化の新段階を実現する取り組み。",
+      "category": "プロダクト",
+      "tags": [
+        "AI自動化",
+        "配送",
+        "DoorDash"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "5150e36e3e5c",
+      "title": "AIの費用を成果に連動、予算枠で支出も制御 Zendeskが新料金",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news058.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "description": "AIを導入しても、費用に見合う成果が出ているのかどうかは分かりにくく、支出の見通しも立てにくい。Zendeskがこうした課題の解消に向けて打ち出した新料金プランとは。",
+      "summary": "Zendeskが新しい料金プランを導入し、AI導入の費用を成果に連動させることで、投資対効果の見える化と予算管理の効率化を実現する仕組みを提供している。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AI料金",
+        "コスト管理",
+        "Zendesk"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "0f45cbafaca3",
+      "title": "ガーナチョコレート担当「業務に追われる日々」 目視やExcel作業→AI導入でどう変えた？ 成果は「社員50人分」",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news051.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-07T22:00:00.000Z",
+      "description": "チョコレートの値上げを受け、付加価値の創出に挑むロッテ。しかし現場はアナログ作業に疲弊していた。作業をAIで代替できないか――ガーナチョコレート担当者が、ICT部門らとともにAIアプリ開発に挑んだ。",
+      "summary": "ロッテのガーナチョコレート担当者がAIアプリを導入し、目視やExcel作業から自動化への転換を実現。50人分相当の業務効率化を達成した。",
+      "category": "プロダクト",
+      "tags": [
+        "AI導入",
+        "業務効率化",
+        "事例"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "63b76fe729bc",
+      "title": "昔からのシステムが“足かせ“に マクロミル「システム刷新」、途中で“方針大転換“もうまくいったワケ",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news052.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-07T22:00:00.000Z",
+      "description": "アンケート大手のマクロミルが、中核システムの刷新に取り組んでいる。当初は「全面刷新」を予定していたが、途中で方針を変更した。20年分に及ぶという「技術負債」をどう返そうとしているのか。",
+      "summary": "マクロミルが中核システムの刷新に取り組んでおり、当初の全面刷新方針から途中で転換した。20年分の技術負債を段階的に解消する戦略に切り替えることで、実装を成功させている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "システム刷新",
+        "技術負債",
+        "マクロミル"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "f736a5b7698b",
+      "title": "数百ページの調査資料を「数分でパワポ化」 矢野経済が「レポート1400冊をAI化」したワケ",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news036.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-07T22:00:00.000Z",
+      "description": "数百ページに及ぶ市場調査レポートを読み込み、要点を抜き出してPowerPoint（パワーポイント）にまとめるだけで数日が消える──。経営企画や新規事業開発の現場で繰り返されてきた「調査の苦役」を、生成AIが一変させようとしている。",
+      "summary": "矢野経済が1400冊の市場調査レポートをAI化し、数百ページの資料をわずか数分でパワーポイント化できるようにした。生成AIにより調査業務の効率化が実現している。",
+      "category": "プロダクト",
+      "tags": [
+        "生成AI",
+        "業務効率化",
+        "市場調査"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "b0b9a39532fd",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-07T20:00:00.000Z",
+      "description": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "summary": "音楽生成企業Sunoが、AI生成音楽の表示方法を再定義する新たなラベル制度を導入した。このラベルはAI使用の有無や程度を明示するものではない。",
+      "category": "プロダクト",
+      "tags": [
+        "AI生成音楽",
+        "ラベル制度",
+        "透明性"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "2562d068d41f",
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-07T19:02:43.000Z",
+      "description": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+      "summary": "イランが米軍の無人ボート(サロニック・コルセア)を捕捉したと主張し、F-16パイロット救出作戦との関連で写真と動画を公開しました。ホルムズ海峡周辺での事案です。",
+      "category": "その他",
+      "tags": [
+        "イラン",
+        "米軍",
+        "無人機"
+      ],
+      "importance": 2
+    }
+  ]
+}
