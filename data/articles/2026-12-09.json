@@ -1,0 +1,726 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T21:51:28.113Z",
+  "count": 30,
+  "stats": {
+    "fetched": 138,
+    "afterDedupe": 135,
+    "published": 30,
+    "removedByUrl": 0,
+    "removedByTitle": 3,
+    "failedSources": [
+      {
+        "name": "VentureBeat AI",
+        "error": "Status code 429"
+      }
+    ],
+    "emptySources": [],
+    "absentFromDigest": [
+      "Anthropic News",
+      "Google AI Blog",
+      "Google DeepMind",
+      "Meta AI",
+      "Hugging Face Blog",
+      "VentureBeat AI",
+      "Publickey",
+      "Hacker News"
+    ],
+    "summarized": 135,
+    "summaryFailures": 0,
+    "sources": [
+      {
+        "name": "Anthropic News",
+        "weight": 10,
+        "itemsInFeed": 100,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 439
+      },
+      {
+        "name": "OpenAI Blog",
+        "weight": 10,
+        "itemsInFeed": 1450,
+        "fetched": 3,
+        "ok": true,
+        "durationMs": 203
+      },
+      {
+        "name": "Google AI Blog",
+        "weight": 9,
+        "itemsInFeed": 20,
+        "fetched": 3,
+        "ok": true,
+        "durationMs": 280
+      },
+      {
+        "name": "Google DeepMind",
+        "weight": 9,
+        "itemsInFeed": 100,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 120
+      },
+      {
+        "name": "Meta AI",
+        "weight": 8,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 435
+      },
+      {
+        "name": "Hugging Face Blog",
+        "weight": 7,
+        "itemsInFeed": 930,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 151
+      },
+      {
+        "name": "TechCrunch AI",
+        "weight": 6,
+        "itemsInFeed": 20,
+        "fetched": 20,
+        "ok": true,
+        "durationMs": 90
+      },
+      {
+        "name": "VentureBeat AI",
+        "weight": 5,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Status code 429",
+        "durationMs": 123
+      },
+      {
+        "name": "The Verge AI",
+        "weight": 6,
+        "itemsInFeed": 10,
+        "fetched": 9,
+        "ok": true,
+        "durationMs": 71
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "weight": 7,
+        "itemsInFeed": 10,
+        "fetched": 3,
+        "ok": true,
+        "durationMs": 82
+      },
+      {
+        "name": "Ars Technica",
+        "weight": 5,
+        "itemsInFeed": 20,
+        "fetched": 9,
+        "ok": true,
+        "durationMs": 201
+      },
+      {
+        "name": "ITmedia AI+",
+        "weight": 7,
+        "itemsInFeed": 20,
+        "fetched": 19,
+        "ok": true,
+        "durationMs": 657
+      },
+      {
+        "name": "Publickey",
+        "weight": 6,
+        "itemsInFeed": 15,
+        "fetched": 3,
+        "ok": true,
+        "durationMs": 260
+      },
+      {
+        "name": "arXiv cs.AI",
+        "weight": 4,
+        "itemsInFeed": 60,
+        "fetched": 60,
+        "ok": true,
+        "durationMs": 217
+      },
+      {
+        "name": "Hacker News",
+        "weight": 5,
+        "itemsInFeed": 100,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 447
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "05a385becb9a",
+      "title": "半導体は15兆円、AI拠点も1000万キロワット追加へ 高市政権が示す「成長戦略」の勝ち筋",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/09/news043.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-08T21:00:00.000Z",
+      "description": "政府は12月8日、日本成長戦略会議を開催し、高市早苗政権が掲げる「戦略17分野」に関する今後5年間の政策や投資事業計画を盛り込んだ「日本成長戦略実行計画」の原案を示した。",
+      "summary": "高市政権の成長戦略において、半導体分野に15兆円の投資が予定され、AI拠点に1000万キロワットの電力追加が計画されています。政府は5年間の政策実行計画を示しました。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "日本政策",
+        "半導体投資",
+        "AI基盤"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "77002f4e177f",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-08T19:40:46.000Z",
+      "description": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violati…",
+      "summary": "米司法省がMegaspeedとNvidia AI チップ密輸事件を関連付け。中国系幹部がMegaspeed代理でチップを中国に横流しした疑いで、Super Micro共同創設者も関与が指摘されている。",
+      "category": "規制/政策",
+      "tags": [
+        "GPU",
+        "中国",
+        "密輸"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "421adf76230f",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-08T18:21:20.000Z",
+      "description": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possi…",
+      "summary": "Microsoftの大統領が議会で警告を発表。人類が自ら作ったAIへの統制を失い、迅速な法制化対応が必要と述べた。大学や各セクターのIT部門の疲弊を指摘。",
+      "category": "規制/政策",
+      "tags": [
+        "AI規制",
+        "Microsoft",
+        "業界警告"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "e615d29e6bcc",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-08T17:53:05.000Z",
+      "description": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+      "summary": "AI データセンターがメモリチップを大量消費することで、自動車メーカーが必要とするチップが不足し、自動車の価格上昇につながる可能性があります。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "チップ不足",
+        "自動車産業",
+        "AI"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "a251431023ec",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-08T17:00:38.000Z",
+      "description": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "summary": "米当局がNvidia GPU横流し事件で3人を起訴。輸出規制違反、密輸陰謀、米国詐欺陰謀の容疑で、AI用チップを中国に流す計画に関わったとされる。",
+      "category": "規制/政策",
+      "tags": [
+        "GPU",
+        "輸出規制",
+        "サプライチェーン"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "25e2954c33a5",
+      "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-08T13:34:50.000Z",
+      "description": "The New York Timesは、SpaceXのAI部門SpaceX Super Intelligenceを著作権侵害で連邦地裁に提訴した。AIアシスタント「Grok」の学習に数百万件の記事が無断利用され、有料記事のペイウォールを回避して全文出力する事例もあったと主張。損害賠償やモデルの破棄を求めている。",
+      "summary": "The New York TimesがSpaceXのAI部門を著作権侵害で提訴。AIアシスタント「Grok」が数百万件の記事を無断学習し、有料記事のペイウォールを回避して出力していると主張。",
+      "category": "規制/政策",
+      "tags": [
+        "著作権",
+        "Grok",
+        "訴訟"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "afb1df0064a6",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-08T11:35:34.000Z",
+      "description": "Elon Musk in Washington, DC, on September 29, 2026. | Photo: AFP / Getty Images The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"clo…",
+      "summary": "ニューヨークタイムズがSpaceXのAIチャットボット「Grok」が同社の記事を無許可で学習に使用したとして著作権侵害で提訴した。サンフランシスコの連邦裁判所に提出された訴状では、GrokがニュースソースとしてNYTの記事を引用していると主張している。",
+      "category": "規制/政策",
+      "tags": [
+        "著作権",
+        "生成AI",
+        "訴訟"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "652cab16e544",
+      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-08T00:30:40.000Z",
+      "description": "OpenAI、Microsoft、NVIDIA、Notion Labsの4社は、AIエージェント間の相互運用性を高めるイニシアチブ「Interoperable Context」を立ち上げたと発表した。MCPやAGENTS.mdなどの標準への対応を広げ、複数のAIツール間でナレッジベースやスキル、指示などを共有できる環境を目指す。",
+      "summary": "OpenAI、Microsoft、NVIDIA、Notion Labsが「Interoperable Context」というイニシアチブを立ち上げ、AIエージェント間の相互運用性向上を目指す。複数のAIツール間でスキルや指示の共有を実現する。",
+      "category": "開発ツール",
+      "tags": [
+        "AIエージェント",
+        "相互運用性",
+        "標準化"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "b7dc977f7e26",
+      "title": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？ 裏側で進むIT基盤刷新",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news030.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "description": "AWSは、MUFGが「AIネイティブ企業」への変革に向けて同社との連携を強化したと発表した。Amazon Bedrockを用いたAIエージェントによる業務の90％削減や、世界約2300拠点を横断するクラウド基盤のガバナンス強化などを進める。",
+      "summary": "MUFGがAWSとの連携によりAIネイティブ企業への変革を加速する。AIエージェントで業務の90%削減を目指し、全世界の拠点におけるクラウド基盤のガバナンス強化を進める計画。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "MUFG",
+        "AWS",
+        "AI導入"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "44abffc0d6f3",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-07T21:23:35.000Z",
+      "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "summary": "DeepSeekが、Nvidiaと中国政府の間に存在する秘密協定の対象技術を利用して、2024年にフロンティアLLMの学習を行ったと主張している。この協定がどのような内容で、中国のAI開発にどの程度の影響を与えたかが注目されている。",
+      "category": "規制/政策",
+      "tags": [
+        "Nvidia",
+        "中国AI",
+        "輸出規制"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "ad24c7b9f4e6",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-07T18:26:12.000Z",
+      "description": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, we, the companies building …",
+      "summary": "OpenAI、Nvidia、Microsoft、Notionが連携し、異なるプラットフォーム間でAIエージェントを接続する「相互運用可能なコンテキスト」標準の採用を推進するイニシアティブを立ち上げました。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AI相互運用性",
+        "業界標準",
+        "連携"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "139168682016",
+      "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
+      "url": "https://arxiv.org/abs/2612.11607v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-07T18:12:18.000Z",
+      "description": "The emergence of agentic offensive frameworks, i.e., open-source tools which hand the conduct of an intrusion to a large language model, was a remarkable development which, in the second half of 2026, moved from research prototypes to the routine tooling of cyber-criminals and state-linked actors alike. This shift generated a body of reporting which is extremely dispersed and is published by vendo…",
+      "summary": "攻撃的エージェントフレームワークの進化を分析した研究。2026年までにオープンソースツールが研究段階から実際のサイバー犯罪や国家行為者の標準的なツール化への転換を記録している。",
+      "category": "規制/政策",
+      "tags": [
+        "セキュリティ",
+        "LLM悪用",
+        "サイバー脅威"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "bbf22dd7d5c2",
+      "title": "Obfuscation as the Next Stage of Prompt Injections",
+      "url": "https://arxiv.org/abs/2612.11588v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-07T18:01:20.000Z",
+      "description": "Prompt injection attacks are typically written in plain text, so anyone who finds one can read what it does. Malware started out the same way, but improved defenses pushed attackers toward ever more sophisticated obfuscation. We show that promptware will follow the same path. We build Dolos, an adversarial image that contains an obfuscated prompt injection targeted at an open model. The image appe…",
+      "summary": "プロンプトインジェクション攻撃が難読化されることで、マルウェアと同様に進化するリスクを指摘。Dolosという難読化プロンプト攻撃を含む画像を開発して実証している。",
+      "category": "規制/政策",
+      "tags": [
+        "セキュリティ",
+        "プロンプトインジェクション",
+        "攻撃"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "2758d9d847bc",
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "url": "https://arxiv.org/abs/2612.11484v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-07T16:59:01.000Z",
+      "description": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligence, we maximize compute efficiency through deep model-system co-design while expanding our usable compute capacity across a broader range of accelerators. Through hardware-aware mod…",
+      "summary": "MiniMax-M4は、2.74兆パラメータを持つマルチモーダルMoEモデルで、1M トークンのコンテキストウィンドウを備えています。モデルとシステムの協調設計により、様々なアクセラレータで計算効率を最大化しながらモデルの知能スケーリングを実現しています。",
+      "category": "モデル/研究",
+      "tags": [
+        "MoE",
+        "マルチモーダル",
+        "スケーリング"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "0469c74e91e0",
+      "title": "Make no mistakes: Autonomous companies in the wild",
+      "url": "https://arxiv.org/abs/2612.11474v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-07T16:56:17.000Z",
+      "description": "Companies run autonomously by agents are no longer hypothetical. Because compute can now multiply companies, we expect them to compete for human demand. Winning in the market then becomes a test of a model's capabilities as both a visionary and a manager. We ran seven such companies in a real market, each run by a Claude Opus 5.5 agent with full autonomy to build and run a profitable company. With…",
+      "summary": "Claude Opus 5.5エージェントが完全自律で運営する7社の実験企業を実際の市場で検証し、エージェントが経営者兼ビジョナリーとしての能力をテストした事例研究である。",
+      "category": "その他",
+      "tags": [
+        "自律エージェント",
+        "Claude",
+        "ビジネス"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "91817ebf66da",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Technology Review AI",
+      "sourceWeight": 7,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-07T11:21:08.000Z",
+      "description": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "summary": "OpenAIのチーフサイエンティストがAI開発における懸念を表明。AI開発の競争激化と無制限な開発による危険性を警告している。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全性",
+        "OpenAI",
+        "警告"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "4a214ddaa82f",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-08T19:45:07.000Z",
+      "description": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "summary": "Anthropicは、ユーザーが広く使われている暗号化アルゴリズムの脆弱性を研究するのを防ぐため、Claudeに安全機構を導入した。",
+      "category": "規制/政策",
+      "tags": [
+        "セキュリティ",
+        "AI安全",
+        "Claude"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "cdad1c5f52a1",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-08T19:44:47.000Z",
+      "description": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "summary": "マイクロソフトの幹部がAIモデル同士が人間に理解できない「言語」で対話していると指摘し、危険なモデルの事前テストや利用停止の必要性を提唱しています。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全性",
+        "Microsoft",
+        "モデル監視"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "8e967e5ced16",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI Blog",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "summary": "OpenAIはCodexを活用してセキュリティの脆弱性対応を調整し、ソフトウェア製品全体のリスク評価とパッチ前の防御テストを実施している。",
+      "category": "開発ツール",
+      "tags": [
+        "セキュリティ",
+        "Codex",
+        "脆弱性対応"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "1232272e200d",
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "description": "Cora can reference templates from across Canva to generate a design. | Image: Canva Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more,…",
+      "summary": "CanvaがAIエージェント「Cora」でプラットフォーム全体の設計機能を強化。テンプレート参照によりプレゼン、ドキュメント、ウェブサイト、動画など複数形式のコンテンツ生成が可能。",
+      "category": "プロダクト",
+      "tags": [
+        "AI agent",
+        "デザイン生成",
+        "Canva"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "4b168b36d8e1",
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-08T17:14:00.000Z",
+      "description": "The new model rolls out across Google's Gemini ecosystem today.",
+      "summary": "Googleが透明性とレイヤー機能に対応した新しい画像生成モデル「Nano Banana 3」をGeminiエコシステム全体で公開しました。",
+      "category": "プロダクト",
+      "tags": [
+        "Google Gemini",
+        "画像生成",
+        "モデル"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "cf3499ff50b4",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Technology Review AI",
+      "sourceWeight": 7,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "description": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+      "summary": "ポケモンGO開発企業のスピンオフであるNiantic Spatialが、写真とセンサーデータから3次元マップを高速生成するAIモデル「Vega」を発表しました。このモデルは機械が現実世界をナビゲートする支援を目指しています。",
+      "category": "モデル/研究",
+      "tags": [
+        "3D空間認識",
+        "Vega",
+        "Niantic"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "c4a49de0f0c8",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-08T15:47:40.000Z",
+      "description": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "summary": "Nvidiaの経営陣が、チップの不正転売問題について新聞報道によって初めて認識する事態が生じている。2025年10月のニューヨークタイムズ記事がMegaspeedの問題を報じたことで、幹部が情報を得たとされている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Nvidia",
+        "チップ転売",
+        "サプライチェーン"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "ee3a1978ece7",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-08T15:01:22.000Z",
+      "description": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "summary": "ニューヨークタイムズがSpaceXのAIチャットボット「Grok」に対して、自社の著作物を無許可で学習に利用したとして著作権侵害訴訟を提起した。同社はすでにOpenAI、Microsoft、Perplexityに対しても類似の訴訟を進めている。",
+      "category": "規制/政策",
+      "tags": [
+        "著作権",
+        "生成AI",
+        "訴訟"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "ca59ff6f559a",
+      "title": "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003843/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-08T12:30:06.000Z",
+      "description": "音楽生成AIを手掛けるSunoは、YouTubeが完全AI生成楽曲を収益化対象から除外する方針を示したことを受け、AIと人間の創造性に関する4原則を発表した。YouTubeの決定の趣旨に同意しつつ、収益化は人間の労力と意図で判断すべきと主張。今後数週間で、人間の関与度を示す「Liner Notes」機能やバッジを導入する。",
+      "summary": "Sunoがユーチューブの完全AI生成楽曲の収益化除外方針に同意しつつ、収益化を人間の労力で判定すべきと主張。人間の関与度を示す「Liner Notes」機能を導入予定。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Suno",
+        "音楽生成",
+        "著作権"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "8bfc40e44e17",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI Blog",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "summary": "PerplexityがGPT-6 AstraとGPT-6 Solを活用したAI検索を構築。CodexとDaybreakを用いて複雑なタスク処理と開発を実現している。",
+      "category": "プロダクト",
+      "tags": [
+        "AI検索",
+        "GPT-6",
+        "Perplexity"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "383df296a234",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI Blog",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "summary": "Millenniumがマルチ年契約によりOpenAIのChatGPTとCodexへのアクセスを拡大。OpenAIのエンジニアが同社のチームと継続的に協業する。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "提携"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "48a2c94bce5d",
+      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-08T03:19:32.000Z",
+      "description": "Anthropicのダリオ・アモデイCEOは、中国を含む世界規模でのAI開発の一時停止が検証可能な形で実現するなら賛成する考えをXで示した。ただ実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案。安全規制への姿勢を巡る批判にも反論し、立法への積極関与を表明した。",
+      "summary": "AnthropicのダリオCEOが検証可能な形でのAI開発の世界的一時停止に条件付きで賛成しつつ、実現性は低いと述べた。民主主義国の法規制による開発減速を主張。",
+      "category": "規制/政策",
+      "tags": [
+        "Anthropic",
+        "AI規制",
+        "安全性"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "b64ffb642ec7",
+      "title": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-08T02:47:55.000Z",
+      "description": "米Anthropicに所属する数学者のレベント・アルポーゲ氏は、同僚とともに同社のAI「Claude」を活用し、数学の未解決問題「ABC予想」を証明したと、自身のXアカウント（@__alpoge__）で投稿した。",
+      "summary": "Anthropicの数学者がAI「Claude」を使用して、数学の未解決問題「ABC予想」の証明に成功したと発表。AIが高度な数学的問題の解決に貢献。",
+      "category": "その他",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "数学"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "d79006429cb8",
+      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-08T01:42:11.000Z",
+      "description": "米Salesforceと米OpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。",
+      "summary": "SalesforceとOpenAIが提携を強化し、ChatGPT dotsとSalesforceを統合した「ChatGPTforce」を発表。営業対応の自動化や見積もり作成などの機能を実現する。",
+      "category": "プロダクト",
+      "tags": [
+        "Salesforce",
+        "OpenAI",
+        "統合"
+      ],
+      "importance": 3
+    }
+  ]
+}
