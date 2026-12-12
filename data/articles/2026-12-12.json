@@ -1,0 +1,723 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T03:08:29.748Z",
+  "count": 30,
+  "stats": {
+    "fetched": 140,
+    "afterDedupe": 136,
+    "published": 30,
+    "removedByUrl": 0,
+    "removedByTitle": 4,
+    "failedSources": [
+      {
+        "name": "VentureBeat AI",
+        "error": "Status code 429"
+      }
+    ],
+    "emptySources": [],
+    "absentFromDigest": [
+      "Google AI Blog",
+      "Meta AI",
+      "Hugging Face Blog",
+      "VentureBeat AI",
+      "MIT Technology Review AI",
+      "Ars Technica",
+      "Publickey"
+    ],
+    "summarized": 136,
+    "summaryFailures": 0,
+    "sources": [
+      {
+        "name": "Anthropic News",
+        "weight": 10,
+        "itemsInFeed": 100,
+        "fetched": 13,
+        "ok": true,
+        "durationMs": 371
+      },
+      {
+        "name": "OpenAI Blog",
+        "weight": 10,
+        "itemsInFeed": 1459,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 205
+      },
+      {
+        "name": "Google AI Blog",
+        "weight": 9,
+        "itemsInFeed": 20,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 473
+      },
+      {
+        "name": "Google DeepMind",
+        "weight": 9,
+        "itemsInFeed": 100,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 280
+      },
+      {
+        "name": "Meta AI",
+        "weight": 8,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 551
+      },
+      {
+        "name": "Hugging Face Blog",
+        "weight": 7,
+        "itemsInFeed": 937,
+        "fetched": 3,
+        "ok": true,
+        "durationMs": 741
+      },
+      {
+        "name": "TechCrunch AI",
+        "weight": 6,
+        "itemsInFeed": 20,
+        "fetched": 13,
+        "ok": true,
+        "durationMs": 247
+      },
+      {
+        "name": "VentureBeat AI",
+        "weight": 5,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Status code 429",
+        "durationMs": 286
+      },
+      {
+        "name": "The Verge AI",
+        "weight": 6,
+        "itemsInFeed": 10,
+        "fetched": 10,
+        "ok": true,
+        "durationMs": 296
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "weight": 7,
+        "itemsInFeed": 10,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 445
+      },
+      {
+        "name": "Ars Technica",
+        "weight": 5,
+        "itemsInFeed": 20,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 586
+      },
+      {
+        "name": "ITmedia AI+",
+        "weight": 7,
+        "itemsInFeed": 20,
+        "fetched": 17,
+        "ok": true,
+        "durationMs": 741
+      },
+      {
+        "name": "Publickey",
+        "weight": 6,
+        "itemsInFeed": 15,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 491
+      },
+      {
+        "name": "arXiv cs.AI",
+        "weight": 4,
+        "itemsInFeed": 60,
+        "fetched": 60,
+        "ok": true,
+        "durationMs": 677
+      },
+      {
+        "name": "Hacker News",
+        "weight": 5,
+        "itemsInFeed": 100,
+        "fetched": 13,
+        "ok": true,
+        "durationMs": 757
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "bd20114a7a7a",
+      "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-12T00:26:31.000Z",
+      "description": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。",
+      "summary": "OpenAIが「GPT-6.3 Astra」をリリースし、動画・音声の直接理解と自律稼働機能に対応、前世代比約3倍の利用が可能になった。",
+      "category": "モデル/研究",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3",
+        "マルチモーダル"
+      ],
+      "importance": 5
+    },
+    {
+      "id": "794fe3a92423",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI Blog",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "summary": "OpenAIが旗艦モデル「GPT-6.3 Astra」を発表した。複雑な業務への対応を想定した新モデルである。",
+      "category": "モデル/研究",
+      "tags": [
+        "GPT-6.3",
+        "OpenAI",
+        "言語モデル"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "efc24e4bd41a",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "description": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to …",
+      "summary": "OpenAIが動画と音声をネイティブに理解するGPT-6.3 Astraを発表。従来のツールの変換プロセスを経ずに直接処理でき、クリエイティブタスクの性能が向上する。",
+      "category": "モデル/研究",
+      "tags": [
+        "GPT-6.3 Astra",
+        "マルチモーダル",
+        "OpenAI"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "5f99e11a1390",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-11T13:00:00.000Z",
+      "description": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at the Council on Foreign Relations on Wednesday. \"The executives who set loose …",
+      "summary": "上院銀行委員会の新委員長となるElizabeth Warrenはエグゼクティブの投獄も視野にAI業界の規制強化に向けて動く。AI企業の責任追及を強調している。",
+      "category": "規制/政策",
+      "tags": [
+        "AI規制",
+        "議員",
+        "責任追及"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "a90c386a9ae2",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-11T12:28:05.000Z",
+      "description": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856",
+      "summary": "TRACE法案がオープンウェイトAIモデルに与える影響について議論。規制がオープンソースAIの発展に及ぼす懸念を指摘。",
+      "category": "規制/政策",
+      "tags": [
+        "TRACE法案",
+        "規制",
+        "オープンソース"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "6877ff4abdfb",
+      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-11T09:00:00.000Z",
+      "description": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
+      "summary": "Google Cloudが「Geminiエージェント」のグローバル提供を開始し、ガバナンス機能を強化した新型AIが業務実行を担うようになってきている。",
+      "category": "プロダクト",
+      "tags": [
+        "AIエージェント",
+        "Google Cloud",
+        "業務自動化"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "b7aedfd6648d",
+      "title": "AI活用で浮いた時間、休憩・余暇に回らず 85％が別の仕事に デンマーク2.5万人対象、2025年の調査",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-11T03:00:00.000Z",
+      "description": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与える影響を検証した研究報告だ。",
+      "summary": "デンマーク大学による調査で、生成AIにより削減された労働時間が休息ではなく85%が追加業務に充てられていることが判明した。",
+      "category": "その他",
+      "tags": [
+        "労働市場",
+        "生成AI",
+        "調査"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "74ab480e6024",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-11T02:39:54.000Z",
+      "description": "Hacker News で 931 ポイント獲得。",
+      "summary": "米政府とフロンティアAIラボがオープンウェイトAIモデルの排除を計画しているという報道。規制強化の動きが示唆されている。",
+      "category": "規制/政策",
+      "tags": [
+        "規制",
+        "オープンウェイト",
+        "政府"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "8b687a019266",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "url": "https://arxiv.org/abs/2612.17333v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-10T18:59:30.000Z",
+      "description": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark …",
+      "summary": "フロンティアモデルの開発ループをエミュレートする新しいベンチマークMini-Frontier-Labを導入しました。AIシステムが後継システムを構築する能力を測定し、再帰的自己改善の実現可能性を評価します。",
+      "category": "その他",
+      "tags": [
+        "AI研究自動化",
+        "自己改善",
+        "ベンチマーク"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "33f90d85947d",
+      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-10T18:59:11.000Z",
+      "description": "Hacker News で 212 ポイント獲得。",
+      "summary": "米下院が本格的なAIモデルに対して、本人確認チェックと重みリリース禁止を含む2つの法案を提出した。",
+      "category": "規制/政策",
+      "tags": [
+        "規制",
+        "オープンウェイト",
+        "KYC"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "9508c853e3dc",
+      "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+      "url": "https://arxiv.org/abs/2612.17241v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-10T18:21:41.000Z",
+      "description": "We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the equivalent of an IMO medal under expert human assessment. Our model exists first and foremost as a research artifact: It enables the community, for the …",
+      "summary": "32億パラメータの完全オープンな言語モデル「FM-Pochi-32B」が、国際数学オリンピック相当の成績を達成しました。重みだけでなく学習データやコード、中間チェックポイントも公開する初のモデルで、数学推論の研究に活用できます。",
+      "category": "モデル/研究",
+      "tags": [
+        "言語モデル",
+        "数学推論",
+        "オープンAI"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "b0ee6fa0fc70",
+      "title": "Cryptography for normies",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-10T17:37:01.000Z",
+      "description": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking encryption. And it's even harder …",
+      "summary": "米連邦政府がAI企業による暗号化技術の脆弱性発見を報告した。AIが暗号化を破る可能性についての情報が不明確で、パブリックな説明が求められている。",
+      "category": "規制/政策",
+      "tags": [
+        "暗号化",
+        "セキュリティ",
+        "AI規制"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "7abbedc557c8",
+      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+      "url": "https://arxiv.org/abs/2612.17071v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-10T16:48:38.000Z",
+      "description": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-…",
+      "summary": "自動運転シミュレーション向けの世界モデル「DriveVerse」を提案する。従来は外部から与えられていた交通イベントと参加者行動を、エージェントが自律的に生成することで、より現実的な運転シーン合成を実現する。",
+      "category": "モデル/研究",
+      "tags": [
+        "自動運転",
+        "世界モデル",
+        "シミュレーション"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "34e401e12a22",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-11T23:13:05.000Z",
+      "description": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple. C2PA content credentia…",
+      "summary": "GoogleのSynthID検出器がC2PAコンテンツ認証情報に対応し、AI生成・編集メディアをより多く識別できるようになった。SynthIDはAI利用の有無を示すウォーターマーク技術で、OpenAIなど限定企業が対応している。",
+      "category": "プロダクト",
+      "tags": [
+        "SynthID",
+        "C2PA",
+        "AI検出"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "44bc093467b0",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-11T21:12:51.000Z",
+      "description": "Hacker News で 264 ポイント獲得。",
+      "summary": "GPT-6.3 Astraが大幅にコスト効率的な性能を達成。Claude Fable 5.2と比較して4倍低コストながら競争力のある結果。",
+      "category": "プロダクト",
+      "tags": [
+        "LLM",
+        "コスト効率",
+        "GPT"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "efb8e19c8189",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-11T16:05:06.000Z",
+      "description": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "summary": "米国がAIのソフト国有化を探索する中、外国籍やセキュリティクリアランスの問題がシリコンバレーの最先端AI研究者の採用を複雑にする可能性がある。",
+      "category": "規制/政策",
+      "tags": [
+        "AI国有化",
+        "セキュリティ",
+        "人材"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "39dc40aaa47b",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-11T15:59:27.000Z",
+      "description": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "summary": "NVIDIA CEOのJensen Huangが議会で再び厳しい指摘を受けた。議員からは犯罪活動か著しい過失かと批判されている。",
+      "category": "規制/政策",
+      "tags": [
+        "Jensen Huang",
+        "NVIDIA",
+        "議会"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "bfb1a22ce8cf",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "sourceWeight": 9,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-11T14:59:34.000Z",
+      "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "summary": "CANOS-PSTとCANOS-Switchは電力網の混雑を数ミリ秒単位で緩和する技術である。グリッドオペレーターの運用支援が実現する。",
+      "category": "モデル/研究",
+      "tags": [
+        "電力網",
+        "最適化",
+        "DeepMind"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "9495f0a81dde",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-11T09:07:13.000Z",
+      "description": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. It edited the document today to remove a lot - but not all - of the wor…",
+      "summary": "ガレージドアオープナー大手のChamberlainは、ユーザー反発を受けて新規利用規約から問題のある条項を削除した。AI学習を含むデータ利用に関する過度な権限を放棄している。",
+      "category": "規制/政策",
+      "tags": [
+        "データ利用",
+        "利用規約",
+        "AI学習"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "e11251256435",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-11T08:57:01.000Z",
+      "description": "Hacker News で 913 ポイント獲得。",
+      "summary": "オープンソースAIモデルの永続的アーカイブプロジェクト。モデルの保存と管理基盤を提供する。",
+      "category": "プロダクト",
+      "tags": [
+        "オープンソース",
+        "アーカイブ",
+        "モデル管理"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "801f4e46e051",
+      "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-11T07:00:03.000Z",
+      "description": "",
+      "summary": "日立とSakana AIが国産AIの産業応用に向けてセキュリティとソブリンAI領域で協業することを発表した。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "国産AI",
+        "日立",
+        "協業"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "53badd2838f6",
+      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-11T03:32:56.000Z",
+      "description": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。",
+      "summary": "Googleが音声文字起こし特化型モデル「Gemini Transcribe 1」を発表し、YouTubeの字幕精度向上とAPI料金引き下げを実現した。",
+      "category": "プロダクト",
+      "tags": [
+        "Google",
+        "音声認識",
+        "API"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "0c6e39cf90db",
+      "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-11T00:38:05.000Z",
+      "description": "Artificial Analysisは、MicrosoftのAIモデル「MAI Code 2.1」のコーディング性能が、OpenAIの「GPT-6.2 Astra」並みだと報告した。",
+      "summary": "MicrosoftのLLMモデル「MAI Code 2.1」がコーディング性能でOpenAIの「GPT-6.2 Astra」と同等の水準に達しながら、コストは約10分の1に抑えられていることが報告された。",
+      "category": "モデル/研究",
+      "tags": [
+        "コーディング",
+        "LLM性能",
+        "コスト効率"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "bf167b703ab5",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI Blog",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "summary": "MozillaがGPT-6 Cyberを用いて3週間でFirefoxの146個のバグを発見し、エンジニアが検証と修正に当たっています。",
+      "category": "プロダクト",
+      "tags": [
+        "GPT-6",
+        "バグ発見",
+        "Firefox"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "adb153a854cb",
+      "title": "現場は「もうクタクタ」 サイバー防御、AI時代にどう見直す？ OpenAIと国内IT大手が示す対策",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003933/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "description": "AI時代、サイバーセキュリティをどのように見直すべきか。OpenAIと国内IT大手が語った。",
+      "summary": "AI時代におけるサイバーセキュリティの見直しについて、OpenAIと国内IT大手による対策方針が示された。セキュリティ現場の疲弊が課題として浮かび上がっている。",
+      "category": "規制/政策",
+      "tags": [
+        "サイバーセキュリティ",
+        "AI時代",
+        "防御対策"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "9a68ae9aa242",
+      "title": "Recursive Self-Improvement and the Pace of AI Progress",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVWF0cTZXOWViN2dSTUs5MVlnMkw0OFc1ZFpFN1dfOWJRQU1pbFJUVWI2MFo2cFVjM3p2d3YtbE5Jdmkzd0V6aFZoLWwzS3NyYURPanZXVGVTZUVhMU9GTUFqeURtbXFx?oc=5",
+      "source": "Anthropic News",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-10T22:13:54.000Z",
+      "description": "Recursive Self-Improvement and the Pace of AI Progress Anthropic",
+      "summary": "自己改善のプロセスがAI進化のペースにどのような影響を与えているのかについての研究が発表されました。",
+      "category": "その他",
+      "tags": [
+        "自己改善",
+        "AI進化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "e003e1032257",
+      "title": "Understanding the acceleration in AI capabilities",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QTRxWnJTTHRGM29tMWU3Q3BGX1p6S0JUNzVfSmRZa19WcTJqMjZ2U2Y0UnkybkExQk5CbVRNTHdUQWx0RC1qYlp0TFk5MU16b1lRUTdzT3pJeTlIeDQtekd6RWN6X09iaU1adUtLNHU0STFR?oc=5",
+      "source": "Anthropic News",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-10T22:05:24.000Z",
+      "description": "Understanding the acceleration in AI capabilities Anthropic",
+      "summary": "Anthropicが人工知能の能力向上が加速している現象の理解について論じています。",
+      "category": "その他",
+      "tags": [
+        "AI能力",
+        "加速"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "ae8ff298f5f6",
+      "title": "部下が「AIで作った文章や資料」をそのまま送付→顧客が激怒 上司はどう対応すべき？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/11/news056.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-10T22:00:00.000Z",
+      "description": "新人が、生成AIによるメール文面をそのまま顧客に送信し、クレームが届いた……。本人は「AIがそう言ったので」の一点張り。AIを禁止すべきなのか。",
+      "summary": "新入社員がAIで作成したメール文面をそのまま顧客に送信してクレームが発生した事例が報告されている。企業におけるAI利用の適切なガイダンスの必要性が浮かび上がった。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "生成AI",
+        "ビジネス利用",
+        "組織課題"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "c7c9c401a943",
+      "title": "なぜ、リスクを把握していても生データを入力するのか？ 生成AI利用に関する実態調査",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news023.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-10T22:00:00.000Z",
+      "description": "インターグの調査によると、業務で生成AIを使う人の58％が、会社の許可を得ずに外部の生成AIを使う「シャドーAI」を経験していた。伏せ字にしても情報漏えいのリスクは残ると答えた人も、63％は社内情報を加工せずに入力していた。無許可で使う最多の理由は何か。",
+      "summary": "企業の調査から、業務で生成AIを利用する人の58％が無許可で外部サービスを使用していることが判明した。情報漏洩リスクを認識していても、63％が社内情報を加工せずに入力しているという実態が明らかになった。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "生成AI",
+        "セキュリティリスク",
+        "シャドーAI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "1af4548f91e7",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-10T21:28:16.000Z",
+      "description": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had this model been in place, it would have ad…",
+      "summary": "NvidiaはチップCP密輸対策として、地域クラウド事業者への供給システムの所有権を保持する新方針を発表した。シャングハイをの聴聞会で提示された対応措置である。",
+      "category": "規制/政策",
+      "tags": [
+        "Nvidia",
+        "チップ規制",
+        "コンプライアンス"
+      ],
+      "importance": 3
+    }
+  ]
+}
