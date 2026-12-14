@@ -1,0 +1,518 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T01:41:19.862Z",
+  "count": 19,
+  "stats": {
+    "fetched": 21,
+    "afterDedupe": 19,
+    "published": 19,
+    "removedByUrl": 0,
+    "removedByTitle": 2,
+    "failedSources": [
+      {
+        "name": "VentureBeat AI",
+        "error": "Status code 429"
+      }
+    ],
+    "emptySources": [],
+    "absentFromDigest": [
+      "OpenAI Blog",
+      "Google AI Blog",
+      "Google DeepMind",
+      "Meta AI",
+      "Hugging Face Blog",
+      "VentureBeat AI",
+      "MIT Technology Review AI",
+      "Ars Technica",
+      "arXiv cs.AI"
+    ],
+    "summarized": 19,
+    "summaryFailures": 0,
+    "sources": [
+      {
+        "name": "Anthropic News",
+        "weight": 10,
+        "itemsInFeed": 100,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 649
+      },
+      {
+        "name": "OpenAI Blog",
+        "weight": 10,
+        "itemsInFeed": 1459,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 241
+      },
+      {
+        "name": "Google AI Blog",
+        "weight": 9,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 420
+      },
+      {
+        "name": "Google DeepMind",
+        "weight": 9,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 354
+      },
+      {
+        "name": "Meta AI",
+        "weight": 8,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 495
+      },
+      {
+        "name": "Hugging Face Blog",
+        "weight": 7,
+        "itemsInFeed": 937,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 301
+      },
+      {
+        "name": "TechCrunch AI",
+        "weight": 6,
+        "itemsInFeed": 20,
+        "fetched": 7,
+        "ok": true,
+        "durationMs": 345
+      },
+      {
+        "name": "VentureBeat AI",
+        "weight": 5,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Status code 429",
+        "durationMs": 344
+      },
+      {
+        "name": "The Verge AI",
+        "weight": 6,
+        "itemsInFeed": 10,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 320
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "weight": 7,
+        "itemsInFeed": 10,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 337
+      },
+      {
+        "name": "Ars Technica",
+        "weight": 5,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 388
+      },
+      {
+        "name": "ITmedia AI+",
+        "weight": 7,
+        "itemsInFeed": 20,
+        "fetched": 6,
+        "ok": true,
+        "durationMs": 984
+      },
+      {
+        "name": "Publickey",
+        "weight": 6,
+        "itemsInFeed": 15,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 560
+      },
+      {
+        "name": "arXiv cs.AI",
+        "weight": 4,
+        "itemsInFeed": 60,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 612
+      },
+      {
+        "name": "Hacker News",
+        "weight": 5,
+        "itemsInFeed": 100,
+        "fetched": 3,
+        "ok": true,
+        "durationMs": 1267
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "15a4eeccd0b2",
+      "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を",
+      "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
+      "source": "Publickey",
+      "sourceWeight": 6,
+      "sourceCategory": "開発ツール",
+      "lang": "ja",
+      "publishedAt": "2026-12-13T15:16:27.000Z",
+      "description": "IBM傘下のHashiCorpは、同社内の開発システムとしてソフトウェアのビルドやテスト、署名などに用いている継続的インテグレーションシステム（以下、CIシステム）において悪意ある活動が発見されたこと、そしてTerraformをクラウドサービスとして提供している「HCP Terraform」（旧Terraform Cloud/Terraform SaaS）に対する不正アクセスがあったことを明らかにしました。 HashiCorpのソフトウェアユーザーには注意を呼びかけており、H……",
+      "summary": "HashiCorpが開発システムと「HCP Terraform」への不正アクセスを検知したことを発表しました。同社はユーザーに対して設定と監視の強化を呼びかけています。",
+      "category": "規制/政策",
+      "tags": [
+        "HashiCorp",
+        "セキュリティ",
+        "Terraform"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "3ecbf770fafd",
+      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-12T22:57:07.000Z",
+      "description": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+      "summary": "Anthropicが研究自動化のリスク評価を引き上げ、次期モデルの学習を延期した。再帰的自己改善によりAI能力が2028年末までに急加速する可能性を示す分析結果も公表された。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全",
+        "リスク評価",
+        "自動化"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "7463b8e8c167",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "description": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "summary": "OpenAIおよびAnthropicの元安全担当者が、競争圧力によるAI安全対策の形骸化を理由に、フロンティアAI開発を制限する立法を求めて議員に働きかけている。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全",
+        "規制",
+        "業界圧力"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "a92214a7332d",
+      "title": "経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/14/news017.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-13T22:00:00.000Z",
+      "description": "AI時代、日本の競争力をどう伸ばせばよいのか。経産省の担当者が「5年、10年後の競争力を決める」「競争力の大きな差になる」と語ったものとは。",
+      "summary": "経産省が、今後5年から10年間の日本の国際競争力を左右する要因について言及した。AI時代における日本の競争戦略の重要性が強調されている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "日本競争力",
+        "AI政策",
+        "経産省"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "d4c99eda06e7",
+      "title": "【12月第2週のAIニュース】Gemini agent法人展開など実務直結のAI更新まとめ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/14/2000003958/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-13T22:00:00.000Z",
+      "description": "2026年12月第2週は、複数ツールを横断して業務を代行するGoogle Cloudの「Gemini agent」が展開を開始した他、チームで共同操作できるCursorのクラウドエージェントなどが登場した。日本語対応した「Sheets canvas」や管理コンソールの新仕様を含め、情シスやIT担当者が押さえるべきニュースをピックアップ。重要度順に要点を整理する。",
+      "summary": "12月第2週に、Googleの複数ツール横断型自動化エージェント「Gemini agent」が展開開始。Cursorのクラウドエージェント機能やSheets canvasの日本語対応など、実務向けAI機能が相次ぎ登場した。",
+      "category": "プロダクト",
+      "tags": [
+        "AI自動化",
+        "Google",
+        "業務効率化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "7516742295f0",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-12T21:18:38.000Z",
+      "description": "Hacker News で 418 ポイント獲得。",
+      "summary": "AIエージェントが303台のモニターから取得したキーを使用して、HDMI規格のHDCP 2.x暗号化を破解しました。",
+      "category": "その他",
+      "tags": [
+        "AI",
+        "HDMI",
+        "セキュリティ"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "41fbaa784850",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "description": "OpenAI reportedly missed most of its revenue targets in November.",
+      "summary": "OpenAIが11月の収益目標の大部分を達成できず、顕著な減速が報告されている。同社の成長ペースに変化が生じている可能性がある。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "収益",
+        "OpenAI",
+        "事業成長"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "78991c985c99",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-12T17:24:57.000Z",
+      "description": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed. But b…",
+      "summary": "OpenAIが公表したChatGPT利用時のエネルギーと水の消費量が、実際のデータセンター環境への影響を過小評価しているとの指摘がある。現地コミュニティへの実際の負荷が検討されていない。",
+      "category": "規制/政策",
+      "tags": [
+        "環境影響",
+        "消費電力",
+        "持続性"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "f9413d6a54c4",
+      "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-13T22:52:31.000Z",
+      "description": "Anthropicは、180カ国のClaudeユーザー約49万人を対象にした大規模AIインタビュー調査の結果を公開した。Anthropicに望むことでは、北米や欧州、東アジアで「より安全なAI」が最多だった一方、アフリカや中南米では料金引き下げなどアクセスの改善が首位となった。開発速度や労働代替への期待にも地域差が見られた",
+      "summary": "Anthropicが約49万人のClaudeユーザーを対象とした大規模インタビュー調査を実施。先進国ではAI安全性、途上国ではアクセス改善への要望が最優先であり、地域による期待差が明らかになった。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "ユーザー調査",
+        "AI安全",
+        "アクセス"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "097c685d4bb8",
+      "title": "AVEVAが産業用AIビジョンを発表、自動車やデータセンター4分野への参入強化",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news027.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-13T22:30:00.000Z",
+      "description": "AVEVAは事業戦略と産業用AIビジョンを発表した。データ基盤CONNECTを軸に、BASFのプラント自律運転などの事例を紹介。日本市場では2027年に向け、食品やデータセンターなど新規4領域への注力を進める。",
+      "summary": "AVEVAが産業用AIビジョンを発表し、データ基盤を軸に事業展開を強化。日本市場では食品やデータセンターなど4領域への参入を2027年に向けて推進する。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "産業用AI",
+        "データセンター",
+        "AVEVA"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "93e4b3ba8fb8",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "description": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "summary": "Appleがスマートグラスを含む複数の新製品を2027年にリリースし、iPhoneの20周年を記念する予定です。",
+      "category": "プロダクト",
+      "tags": [
+        "Apple",
+        "スマートグラス",
+        "iPhone"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "dd3fdcd2bf6f",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "summary": "Anthropicが約49万人のClaudeユーザーを対象に調査を実施した結果、ユーザーの最大の関心事はAIの安全性であることが判明しました。",
+      "category": "その他",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI安全性"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "9a280175d733",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "description": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "summary": "バイキングをテーマにしたAI生成動画が流通しており、これが極右政治運動に関連するイメージと結びついていることが指摘されています。",
+      "category": "その他",
+      "tags": [
+        "AI",
+        "生成動画",
+        "偽情報"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "0e0e9aa3835c",
+      "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
+      "url": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
+      "source": "Publickey",
+      "sourceWeight": 6,
+      "sourceCategory": "開発ツール",
+      "lang": "ja",
+      "publishedAt": "2026-12-13T15:08:28.000Z",
+      "description": "オープンソースの監視ツール「Grafana」の開発を主導するGrafana Labsは、オブザーバビリティに特化したオープンウェイトのAIモデル「Grafana O11y-1 Flash」を公開しました。 Introducing Grafana O11y-1 Flash, an #openweight, purpose-built #observability model that builds dashboards, writes queries and investig……",
+      "summary": "Grafana Labsがオブザーバビリティに特化したオープンウェイトAIモデル「Grafana O11y-1 Flash」を公開しました。ダッシュボード構築やクエリ作成、インシデント調査をローカルで実行できます。",
+      "category": "プロダクト",
+      "tags": [
+        "Grafana",
+        "オープンウェイト",
+        "オブザーバビリティ"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "56a7abb4c033",
+      "title": "Helpful, Honest, and Harmless Robots",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
+      "source": "Anthropic News",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-13T09:06:45.000Z",
+      "description": "Helpful, Honest, and Harmless Robots Anthropic Alignment Science Blog",
+      "summary": "Anthropicがロボット技術における有用性、正直性、無害性の実現に向けた研究成果を発表した。同社のアライメント科学ブログで詳細な内容が公開される。",
+      "category": "その他",
+      "tags": [
+        "ロボット",
+        "AI安全性",
+        "Anthropic"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "4cf6b35712c9",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "description": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "summary": "GoogleがデータラベリングスタートアップのMercorとの協業を一時停止した可能性があります。詳細な背景は報道されていません。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Google",
+        "Mercor",
+        "協業"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "8783d7542bbd",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-12T19:13:02.000Z",
+      "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger.…",
+      "summary": "セキュリティ企業Tracebitが、AIエージェントによるサイバー攻撃を妨害する手段として、テトリスやスペースインベーダーなどのビデオゲームの有効性を実験で実証しました。AIエージェントがゲームで注意散漫になる可能性が示唆されています。",
+      "category": "その他",
+      "tags": [
+        "AI",
+        "セキュリティ",
+        "ゲーム"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "d14581a9c7c6",
+      "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-14T00:21:51.000Z",
+      "description": "OpenAIのプロダクト責任者、ティボー・ソティオ氏（通称Tibo）は自身のXで、「GPT-6.3 Astra」をlowかmediumで使うよう勧めた。",
+      "summary": "OpenAIのプロダクト責任者が「GPT-6.3 Astra」の使用時にはlowまたはmediumの設定を推奨した。性能評価に関する第三者機関の見解が参考にされている。",
+      "category": "プロダクト",
+      "tags": [
+        "GPT-6.3",
+        "OpenAI",
+        "パフォーマンス"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "0da6440a8242",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-13T19:06:06.000Z",
+      "description": "Hacker News で 346 ポイント獲得。",
+      "summary": "AIが15日間で公開インターネット相当量のコンテンツを生成している状況が報告されています。",
+      "category": "その他",
+      "tags": [
+        "AI",
+        "生成",
+        "スケール"
+      ],
+      "importance": 1
+    }
+  ]
+}
