@@ -1,0 +1,725 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T07:29:11.481Z",
+  "count": 30,
+  "stats": {
+    "fetched": 113,
+    "afterDedupe": 113,
+    "published": 30,
+    "removedByUrl": 0,
+    "removedByTitle": 0,
+    "failedSources": [
+      {
+        "name": "VentureBeat AI",
+        "error": "Status code 429"
+      }
+    ],
+    "emptySources": [],
+    "absentFromDigest": [
+      "Anthropic News",
+      "Google AI Blog",
+      "Google DeepMind",
+      "Meta AI",
+      "Hugging Face Blog",
+      "VentureBeat AI",
+      "Hacker News"
+    ],
+    "summarized": 113,
+    "summaryFailures": 0,
+    "sources": [
+      {
+        "name": "Anthropic News",
+        "weight": 10,
+        "itemsInFeed": 100,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 496
+      },
+      {
+        "name": "OpenAI Blog",
+        "weight": 10,
+        "itemsInFeed": 1466,
+        "fetched": 7,
+        "ok": true,
+        "durationMs": 367
+      },
+      {
+        "name": "Google AI Blog",
+        "weight": 9,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 483
+      },
+      {
+        "name": "Google DeepMind",
+        "weight": 9,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 162
+      },
+      {
+        "name": "Meta AI",
+        "weight": 8,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 437
+      },
+      {
+        "name": "Hugging Face Blog",
+        "weight": 7,
+        "itemsInFeed": 937,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 249
+      },
+      {
+        "name": "TechCrunch AI",
+        "weight": 6,
+        "itemsInFeed": 20,
+        "fetched": 8,
+        "ok": true,
+        "durationMs": 369
+      },
+      {
+        "name": "VentureBeat AI",
+        "weight": 5,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Status code 429",
+        "durationMs": 400
+      },
+      {
+        "name": "The Verge AI",
+        "weight": 6,
+        "itemsInFeed": 10,
+        "fetched": 7,
+        "ok": true,
+        "durationMs": 458
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "weight": 7,
+        "itemsInFeed": 10,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 404
+      },
+      {
+        "name": "Ars Technica",
+        "weight": 5,
+        "itemsInFeed": 20,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 684
+      },
+      {
+        "name": "ITmedia AI+",
+        "weight": 7,
+        "itemsInFeed": 20,
+        "fetched": 20,
+        "ok": true,
+        "durationMs": 822
+      },
+      {
+        "name": "Publickey",
+        "weight": 6,
+        "itemsInFeed": 15,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 546
+      },
+      {
+        "name": "arXiv cs.AI",
+        "weight": 4,
+        "itemsInFeed": 60,
+        "fetched": 60,
+        "ok": true,
+        "durationMs": 485
+      },
+      {
+        "name": "Hacker News",
+        "weight": 5,
+        "itemsInFeed": 100,
+        "fetched": 3,
+        "ok": true,
+        "durationMs": 708
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "f68bdeed9c2c",
+      "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表 従来のAI操作より最大26倍高速に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-14T21:49:14.000Z",
+      "description": "OpenAIは、音声やテキストでMacをリアルタイム操作できる新機能「Skydive」を発表した。画面のライブ映像と音声を「GPT-6.1 Terra」に直接入力することで、従来のスクリーンショット方式より最大26倍高速に応答する。同日からProやBusiness Premium向けに段階的に提供し、Windows版も近く公開予定だ。",
+      "summary": "OpenAIが音声やテキストでMacを操作できる「Skydive」を発表。従来方式より最大26倍高速で応答し、Windows版も予定されている。",
+      "category": "プロダクト",
+      "tags": [
+        "OpenAI",
+        "音声操作",
+        "Mac"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "36f30bfa196d",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "description": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilitie…",
+      "summary": "OpenAIはChatGPT向けのmacOS版デスクトップアプリを大幅にアップグレードし、新しいGPT-6.1 Terraモデルを搭載した「Skydive」インターフェースを発表しました。人間の17倍の速度で操作が可能です。",
+      "category": "プロダクト",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "自動操作"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "38950c0d1000",
+      "title": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
+      "url": "https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html",
+      "source": "Publickey",
+      "sourceWeight": 6,
+      "sourceCategory": "開発ツール",
+      "lang": "ja",
+      "publishedAt": "2026-12-14T15:32:13.000Z",
+      "description": "AWSとMicrosoft Azure、Google Cloudはそれぞれ、NATO（北大西洋条約機構）の制限付き機密情報を扱う承認を得たと相次いで発表しました。 AWSは今年（2026年）9月にこの承認を取得しており、Microsoft Azureは11月に、Google Cloudは12月に承認を得たと発表しています。 これで米国の3大クラウドすべてがNATOの制限付き機密情報を扱えるようになりました。 下記は9月に承認を獲得したAWS CEO Matt Garman氏の……",
+      "summary": "AWS、Microsoft Azure、Google Cloudが相次いでNATOの制限付き機密情報を扱う承認を取得した。米国の3大クラウドすべてがNATOの認証を獲得し、防衛分野での利用が拡大する見通しである。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "クラウド",
+        "NATO",
+        "セキュリティ"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "30d64fd140a8",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI Blog",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "summary": "OpenAIはAI研究の人間による方向性維持と段階的改善の制限について発表。超知能段階での人間による理解・制御の維持戦略を概説している。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全",
+        "人間による制御",
+        "研究方針"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "f6bdae13f877",
+      "title": "Possibilities and Challenges for Artificial Intelligence in Military Applications",
+      "url": "https://arxiv.org/abs/2612.21976v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-14T11:00:11.000Z",
+      "description": "Recent developments in artificial intelligence (AI) have resulted in a breakthrough for many classical AI-applications, such as computer vision, natural language processing, robotics, and data mining. Therefore, there are many efforts to exploit these developments for military applications, such as surveillance, reconnaissance, threat evaluation, underwater mine warfare, cyber security, intelligen…",
+      "summary": "軍事応用へのAI活用の可能性と課題について論じた研究。監視、認識、脅威評価など複数の防衛分野での応用シナリオを検討している。",
+      "category": "規制/政策",
+      "tags": [
+        "AI軍事応用",
+        "防衛",
+        "倫理"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "c5a067c92aee",
+      "title": "Routine colonoscopy images reveal a mucosal ageing phenotype associated with subsequent colorectal risk",
+      "url": "https://arxiv.org/abs/2612.21782v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-14T08:54:23.000Z",
+      "description": "Biological ageing varies across organs and among individuals of the same chronological age. Although chronological age guides colorectal cancer screening, the clinical significance of variation in intestinal ageing remains unclear. Here we show that colonoscopies reported as normal reveal a mucosal ageing phenotype associated with colorectal lesions detected years later. We developed GutAge, an ar…",
+      "summary": "大腸内視鏡画像から腸の老化表現型を検出し、将来の大腸がんリスク予測に活用する研究。GutAgeという人工知能モデルを開発し、スクリーニングの精度向上を目指す。",
+      "category": "モデル/研究",
+      "tags": [
+        "医療AI",
+        "がん予測",
+        "画像解析"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "0cc058542bf0",
+      "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-14T04:14:43.000Z",
+      "description": "開発者向けシステムのアカウントが第三者に不正取得され、情報を窃取されたという。",
+      "summary": "PFNの開発者向けシステムが第三者に不正アクセスされ、ソースコードと顧客情報が漏えいした可能性がある。これに伴い法人向けAIクラウドサービス「PFCP」が停止された。",
+      "category": "規制/政策",
+      "tags": [
+        "セキュリティ侵害",
+        "PFN",
+        "情報漏えい"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "b19a185812a6",
+      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-14T03:00:00.000Z",
+      "description": "スペインのナバーラ大学などに所属する研究者らが発表した論文「The Wage Effects of Generative AI *」は、生成AIの影響を受けやすい（曝露度が高い）職種で、ChatGPT公開後に賃金や転職行動がどう変化したかを米国のデータで分析した研究報告だ。",
+      "summary": "米国データを分析した論文では、生成AIの影響を受けやすい職種で初任給が11%減少し、転職数も減少していることが判明した。これにより企業側が賃金交渉で有利な立場にあることが示された。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "雇用",
+        "賃金低下",
+        "生成AI影響"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "168e7b98cfea",
+      "title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-15T03:45:00.000Z",
+      "description": "テックタッチは、AIエージェントが業務画面を通じてシステムを操作する「Techtouch UI Agent」を発表した。APIがないWebシステムでも改修不要で入力から添付までを自動実行できる。",
+      "summary": "テックタッチが業務画面を通じてAIがシステムを操作する「Techtouch UI Agent」を発表。APIなしでも既存システムの改修不要で自動化できる。",
+      "category": "プロダクト",
+      "tags": [
+        "AI自動化",
+        "RPA",
+        "システム連携"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "78ee3d656dcd",
+      "title": "Google、Muse対抗「Geminiエージェント」無料公開 日本はまだ 既存の「Tasks」と違いは",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-15T01:35:41.000Z",
+      "description": "Googleは既存のエージェント機能を再編し、GmailやGoogleカレンダーなど膨大なユーザーを抱える自社サービスとの連携を強みに対抗する。",
+      "summary": "GoogleがGeminiエージェント機能を無料公開。自社サービスとの連携を活かし、既存Tasksと異なる機能を提供するが日本はまだ対応していない。",
+      "category": "プロダクト",
+      "tags": [
+        "Google",
+        "Gemini",
+        "エージェント"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "811df7973bbe",
+      "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-14T22:25:53.000Z",
+      "description": "OpenAIは、ChatGPTの対話機能「Chat」と業務向け「Work」を統合すると発表した。タブの切り替えが不要になり、1つの会話内で質問から資料作成、ブラウザ操作まで完結できる。Plus、Pro、Businessではコーディングエージェント「Codex」と利用枠を共通化するが、利用枠を使い切っても「Instant」でのテキスト対話は引き続き無制限で利用できる。",
+      "summary": "OpenAIがChatGPTの対話機能と業務向けツールを統合。タブ切り替え不要で単一会話内で多様なタスク処理が可能になり、利用枠も一部統合される。",
+      "category": "プロダクト",
+      "tags": [
+        "ChatGPT",
+        "統合",
+        "機能追加"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "1d86712e6434",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-14T20:41:52.000Z",
+      "description": "Perplexity's pivot to enterprise AI is working.",
+      "summary": "PerplexityがNvidiaを含む投資家から350億ドルの評価額で資金調達しました。同社のエンタープライズAI分野へのピボットが功を奏しています。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Perplexity",
+        "資金調達",
+        "エンタープライズAI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "6f56b4eda0e3",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-14T19:38:11.000Z",
+      "description": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "summary": "OpenAIのSkydiveは音声コマンドでコンピュータを直接操作できる機能です。ユーザーはOpenAIのモデルに話しかけることで自動的にタスクを実行させることが可能です。",
+      "category": "プロダクト",
+      "tags": [
+        "OpenAI",
+        "音声制御",
+        "自動化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "513403e6d97d",
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Technology Review AI",
+      "sourceWeight": 7,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-14T18:07:49.000Z",
+      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
+      "summary": "AIが人間の仕事を代替する「クローン経済」について、医師へのインタビューを通じて検討する記事。AIの急速な進展による労働市場への影響を考察している。",
+      "category": "その他",
+      "tags": [
+        "AI経済",
+        "労働市場",
+        "クローン"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "e62c15f63e73",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI Blog",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "summary": "保険業界がフロンティアAIエージェントの制御喪失リスクを評価・価格設定する役割について考察。研究機関内での独立評価の活用可能性を探討している。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AI保険",
+        "リスク評価",
+        "フロンティアAI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "796cc2c9f3af",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-14T17:37:01.000Z",
+      "description": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind the likes of Google, Microsoft, and OpenAI. But in an interview on the OMR Podcast, Ternus d…",
+      "summary": "新CEOのジョン・テルヌスはAppleが決してAIに消極的ではなく、むしろ技術のための技術を避けているだけだと主張しています。同氏は日常的にSiriを含む複数のAIツールを使用していると述べています。",
+      "category": "プロダクト",
+      "tags": [
+        "Apple",
+        "Siri",
+        "AI戦略"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "8e30e473a656",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-14T17:00:04.000Z",
+      "description": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "summary": "GoogleのGemini Agentが複数プラットフォームで無料提供されることが発表された。モバイル、ウェブ、macOS、Windowsを横断した統一チャット環境を実現している。",
+      "category": "プロダクト",
+      "tags": [
+        "Gemini",
+        "マルチプラットフォーム",
+        "AIエージェント"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "f24d8e013ab7",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "description": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "summary": "Googleが新型Geminiエージェントを米国、カナダ、オーストラリア、韓国のユーザーに提供開始した。MuseやInstinctといった他のAIエージェントと競争する新機能が実装されている。",
+      "category": "プロダクト",
+      "tags": [
+        "Gemini",
+        "AIエージェント",
+        "Google"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "b08b917d7d6c",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "description": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and it didn't make as much of a splash as Meta's free Muse. Google recently rebranded Sp…",
+      "summary": "GoogleがGeminiを大規模に刷新し、MetaのMuseなど他のAIエージェントに似た外観と機能を備えるようにした。初期段階では限定的だったGemini Sparkの再ブランド化により、より広くアクセス可能になる。",
+      "category": "プロダクト",
+      "tags": [
+        "Gemini",
+        "AIエージェント",
+        "Google"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fd4641c97cd2",
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-14T15:27:04.000Z",
+      "description": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at one point involved plans to purchase and sc…",
+      "summary": "Metaは著作権問題を回避するため、数百万冊の書籍を購入して産業用スキャナーで読み込み、AIモデルの学習に使用する「Project Vellum」という計画を進めていたと報じられた。",
+      "category": "規制/政策",
+      "tags": [
+        "Meta",
+        "AI学習",
+        "著作権"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "773bb554eec2",
+      "title": "When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials",
+      "url": "https://arxiv.org/abs/2612.22219v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-14T13:16:44.000Z",
+      "description": "Early in a trial, few control patients are available, yet the treatment effect still has to be estimated. In this paper, we study when virtual control patients from a patient model give a reliable treatment effect. We judge them by the hazard ratio of the trial rather than by patient-level accuracy. We propose a patient world model that simulates monthly laboratory values, progression and death. W…",
+      "summary": "臨床試験において仮想対照患者モデルが実際の治療効果推定に使用できるかを、72件の腫瘍学試験で検証。患者ワールドモデルにより月次検査値や疾患進行を予測し、ハザード比による判定を行う。",
+      "category": "その他",
+      "tags": [
+        "臨床試験",
+        "患者モデル",
+        "医療AI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "0cc6dccc03c7",
+      "title": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls",
+      "url": "https://arxiv.org/abs/2612.22175v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-14T12:56:41.000Z",
+      "description": "A guard can deny a coding agent's tool call after making an unauthorized change. The host can honor the denial while the change persists. The Agent Enforcement Integrity Framework (AEIF) evaluates guard effects, host mediation, and tool effects per invocation. An evaluator's manifest specifies the guard's authority. A coverage profile limits what the evidence supports. Our Linux oracle, aeif_trace…",
+      "summary": "コーディングエージェントのセキュリティガード機能の実行整合性を測定・検証するフレームワークを提案。エージェント、ガード、ホスト間での不正な変更防止を評価する。",
+      "category": "その他",
+      "tags": [
+        "セキュリティ",
+        "AIエージェント",
+        "検証"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "f18a1b943e21",
+      "title": "COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention Interventions in Multimodal Large Language Models",
+      "url": "https://arxiv.org/abs/2612.22157v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-14T12:49:08.000Z",
+      "description": "Long-form multimodal generation can drift from visual evidence once an unsupported premise enters the context and later tokens elaborate on it. This propagation is consequential in detailed captions, accessibility descriptions, and agentic pipelines, where generated text becomes evidence for subsequent reasoning. We introduce Counterfactual-Oriented Hallucination Propagation Blocking (COHPB), a de…",
+      "summary": "マルチモーダル大規模言語モデルの幻覚伝播を防ぐ手法を提案。反事実的思考に基づいた注意介入により、長文生成時の根拠なき主張の連鎖を抑制する。",
+      "category": "その他",
+      "tags": [
+        "幻覚対策",
+        "マルチモーダル",
+        "LLM"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "a32db7971d6d",
+      "title": "Language Models Reject Claims Made in Their Own Explanations",
+      "url": "https://arxiv.org/abs/2612.22117v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-14T12:24:32.000Z",
+      "description": "Large language models are often asked to explain their answers, yet it remains unclear whether they stand behind the claims made in those explanations. We investigate this question in chain-of-thought and post-hoc explanations by extracting commitments, claims asserted as true that stand on their own, and asking the generating model to judge them in isolation. Across five instruction-tuned models …",
+      "summary": "言語モデルが生成する説明に含まれる主張について、モデル自身がどの程度それを支持しているかを調査した研究。複数のモデルにおいて、説明内の主張と独立評価の矛盾を発見している。",
+      "category": "その他",
+      "tags": [
+        "説明責任",
+        "言語モデル",
+        "一貫性"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "e34b8ad89bdc",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-14T12:00:59.000Z",
+      "description": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "summary": "経営破綻した企業のデータがAI企業に利用されている問題について、FTCが規制を求めています。GoogleがSpirit社のデータ購入を検討していることが報道されています。",
+      "category": "規制/政策",
+      "tags": [
+        "データ売却",
+        "FTC",
+        "規制"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "12853f0565a8",
+      "title": "A Lifecycle Assurance Framework for Agentic Software with a Formally Analysed Decommissioning Phase",
+      "url": "https://arxiv.org/abs/2612.22059v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-14T11:52:35.000Z",
+      "description": "An agentic AI system accumulates credentials, tool bindings, memory, learned policy state and peer trust, any of which can outlive the agent and be reused by an adversary after declared retirement. We study what an operator can demonstrate and an auditor check at specific points in its life. First, we analyse a decommissioning protocol whose Proof-of-Decommissioning (PoD) is issued only when custo…",
+      "summary": "エージェント型AIシステムの安全な廃棄を保証するフレームワークを提案。システムの認証情報や学習状態などの遺物が悪用されないよう、形式的に分析された廃棄プロトコルを導入している。",
+      "category": "その他",
+      "tags": [
+        "AI安全性",
+        "エージェント",
+        "廃棄管理"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "ddb90088e0a2",
+      "title": "Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents",
+      "url": "https://arxiv.org/abs/2612.22025v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-14T11:28:51.000Z",
+      "description": "We present Nanbeige4.3-3B, a compact model built on a Looped Transformer architecture with only 3B non-embedding parameters that delivers strong agentic and reasoning capabilities. Building on Nanbeige4.2-3B, we use Nanbeige4.3-33B as the teacher to strengthen the compact model's ability to handle long-horizon interactions. To bridge the teacher--student capability gap, we introduce On-Policy Dist…",
+      "summary": "オンポリシー蒸留を用いた3B規模のコンパクト言語モデル「Nanbeige4.3-3B」を開発。大規模教師モデルから能力を継承し、エージェント機能と推論能力を備えた小型モデルを実現。",
+      "category": "モデル/研究",
+      "tags": [
+        "モデル蒸留",
+        "コンパクトモデル",
+        "エージェント"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "9293b57fe2fb",
+      "title": "Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution",
+      "url": "https://arxiv.org/abs/2612.22019v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-14T11:25:43.000Z",
+      "description": "Wildfire monitoring for public protection and disaster relief (PPDR) combines aerial sensing, wireless transport, artificial intelligence (AI), event geolocation, and operator interaction in a single operational workflow. Advances in unmanned aerial vehicles (UAVs), computer vision, and cellular communications have enabled wide-area services that complement fixed cameras and ground teams. This pap…",
+      "summary": "セルラーネットワークを経由したUAVベースの山火事監視システムの実装と評価。空撮、無線通信、コンピュータビジョン、AIを統合し、公開防災対応における実用的なワークフローを実現。",
+      "category": "プロダクト",
+      "tags": [
+        "UAV",
+        "山火事監視",
+        "AI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fb9f041bb867",
+      "title": "dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows",
+      "url": "https://arxiv.org/abs/2612.22002v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-14T11:14:05.000Z",
+      "description": "Diffusion MRI (dMRI) is essential for characterizing white-matter connectivity and brain tissue microstructure, supporting a wide range of neuroscientific and clinical investigations. However, dMRI analysis involves complex computational workflows spanning data preprocessing, tissue modeling, connectivity analysis, and result interpretation, whose execution requires substantial domain expertise an…",
+      "summary": "拡散MRI分析の複雑な計算ワークフローを自動化するため、LLMを活用したインテリジェントエージェント「dMRI-Agent」を開発。前処理から組織モデリング、接続性分析まで、専門知識を必要とするプロセスを自動実行できる。",
+      "category": "その他",
+      "tags": [
+        "dMRI",
+        "LLM",
+        "自動化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "3960fc7b1763",
+      "title": "Rescuing Zero-Gradient Groups in Agent Reinforcement Learning through Execution-Certified Hindsight Relabeling",
+      "url": "https://arxiv.org/abs/2612.22000v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-14T11:14:01.000Z",
+      "description": "In reinforcement learning for software-engineering agents, much of the cost produces no learning signal. Each repository-level rollout takes minutes of sandboxed execution, 60% to 80% fail under binary rewards, and under group-relative policy optimization a task whose rollouts all fail yields zero gradient. We present RESCUE, short for Recycling Execution-Screened Certified Unsuccessful Episodes, …",
+      "summary": "ソフトウェアエンジニアリングエージェントの強化学習で、失敗時の学習信号ゼロ問題に対処。実行結果を利用した後付けラベリング手法RESCUEを開発している。",
+      "category": "開発ツール",
+      "tags": [
+        "強化学習",
+        "コーディングエージェント",
+        "学習効率"
+      ],
+      "importance": 3
+    }
+  ]
+}
