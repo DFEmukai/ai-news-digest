@@ -1,0 +1,728 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T19:50:50.796Z",
+  "count": 30,
+  "stats": {
+    "fetched": 152,
+    "afterDedupe": 150,
+    "published": 30,
+    "removedByUrl": 1,
+    "removedByTitle": 1,
+    "failedSources": [
+      {
+        "name": "Google DeepMind",
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "name": "VentureBeat AI",
+        "error": "Status code 429"
+      }
+    ],
+    "emptySources": [],
+    "absentFromDigest": [
+      "Google DeepMind",
+      "Meta AI",
+      "Hugging Face Blog",
+      "VentureBeat AI",
+      "Publickey"
+    ],
+    "summarized": 150,
+    "summaryFailures": 0,
+    "sources": [
+      {
+        "name": "Anthropic News",
+        "weight": 10,
+        "itemsInFeed": 100,
+        "fetched": 8,
+        "ok": true,
+        "durationMs": 411
+      },
+      {
+        "name": "OpenAI Blog",
+        "weight": 10,
+        "itemsInFeed": 1472,
+        "fetched": 5,
+        "ok": true,
+        "durationMs": 267
+      },
+      {
+        "name": "Google AI Blog",
+        "weight": 9,
+        "itemsInFeed": 20,
+        "fetched": 5,
+        "ok": true,
+        "durationMs": 425
+      },
+      {
+        "name": "Google DeepMind",
+        "weight": 9,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f",
+        "durationMs": 95
+      },
+      {
+        "name": "Meta AI",
+        "weight": 8,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 405
+      },
+      {
+        "name": "Hugging Face Blog",
+        "weight": 7,
+        "itemsInFeed": 941,
+        "fetched": 5,
+        "ok": true,
+        "durationMs": 323
+      },
+      {
+        "name": "TechCrunch AI",
+        "weight": 6,
+        "itemsInFeed": 20,
+        "fetched": 18,
+        "ok": true,
+        "durationMs": 270
+      },
+      {
+        "name": "VentureBeat AI",
+        "weight": 5,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Status code 429",
+        "durationMs": 354
+      },
+      {
+        "name": "The Verge AI",
+        "weight": 6,
+        "itemsInFeed": 10,
+        "fetched": 10,
+        "ok": true,
+        "durationMs": 331
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "weight": 7,
+        "itemsInFeed": 10,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 351
+      },
+      {
+        "name": "Ars Technica",
+        "weight": 5,
+        "itemsInFeed": 20,
+        "fetched": 5,
+        "ok": true,
+        "durationMs": 421
+      },
+      {
+        "name": "ITmedia AI+",
+        "weight": 7,
+        "itemsInFeed": 20,
+        "fetched": 17,
+        "ok": true,
+        "durationMs": 988
+      },
+      {
+        "name": "Publickey",
+        "weight": 6,
+        "itemsInFeed": 15,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 493
+      },
+      {
+        "name": "arXiv cs.AI",
+        "weight": 4,
+        "itemsInFeed": 60,
+        "fetched": 60,
+        "ok": true,
+        "durationMs": 582
+      },
+      {
+        "name": "Hacker News",
+        "weight": 5,
+        "itemsInFeed": 100,
+        "fetched": 11,
+        "ok": true,
+        "durationMs": 700
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "e12dc474d54c",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-16T18:47:34.000Z",
+      "description": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "summary": "ロシアがシリコンバレーのAIツールとソーシャルメディアプラットフォームを利用して外国人のウクライナ兵士募集を展開していることが発見された。",
+      "category": "規制/政策",
+      "tags": [
+        "AI悪用",
+        "ロシア",
+        "募集"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "0d725b944e42",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-16T18:20:59.000Z",
+      "description": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the …",
+      "summary": "FTC との和解に基づき、Google は学校向け検索製品から AI Overviews などのAI機能を除去するオプションを提供することを決定した。従来の強制方針を転換した。",
+      "category": "規制/政策",
+      "tags": [
+        "Google",
+        "教育",
+        "AI規制"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "46b9f3270f04",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-16T17:49:10.000Z",
+      "description": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "summary": "FTCとの和解により、学校向けAI検索機能に関する親の要求に応じたGoogleの厳しい方針がコスト面で10億ドルの負担となった。",
+      "category": "規制/政策",
+      "tags": [
+        "Google",
+        "FTC",
+        "学校"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "395f6404293c",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-16T17:39:53.000Z",
+      "description": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "summary": "FTC和解を受け、Googleは学校向けにSearch内のAI機能を無効にするオプションを提供することになった。従来はAIと検索が統合されすぎて分離不可能と主張していた。",
+      "category": "規制/政策",
+      "tags": [
+        "Google",
+        "FTC",
+        "教育"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "63147797f78c",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-16T15:54:59.000Z",
+      "description": "Hacker News で 400 ポイント獲得。",
+      "summary": "FTC和解によりGoogleは10億ドルを支払い、学校がAIモード機能をオプトアウトできるようにすることを合意した。",
+      "category": "規制/政策",
+      "tags": [
+        "Google",
+        "FTC",
+        "学校AI"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "d915026b37eb",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-16T13:13:06.000Z",
+      "description": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies are racing to build tools they cannot reliably control and that …",
+      "summary": "複数の州がOpenAI、Anthropic、Google、Metaなどを提訴し、公共の安全脅威になるとして強力なAIモデル開発の中止を求めている。AI企業が十分な制御なしに急速に開発を進めていることへの懸念が背景にある。",
+      "category": "規制/政策",
+      "tags": [
+        "AI規制",
+        "訴訟",
+        "安全性"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "d2ecb7db0a11",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Technology Review AI",
+      "sourceWeight": 7,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+      "summary": "企業がAI活用を進める際、データセキュリティと量子耐性暗号化への対応が重要な課題となっている。機密情報の漏洩リスクを増やさずにデータへのアクセスを拡大し、AIの価値を引き出す必要がある。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "データセキュリティ",
+        "AI",
+        "暗号化"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "1e5d37b4eb06",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-16T11:02:32.000Z",
+      "description": "Hacker News で 552 ポイント獲得。",
+      "summary": "医療画像診断における10年前の予測から現在まで、AIシステムが患者のCT報告書の81〜93%を処理できず失敗していることが明らかになった。放射線科医の役割廃止予測は実現していない。",
+      "category": "その他",
+      "tags": [
+        "医療AI",
+        "CT診断",
+        "限界"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "3bf8a4bf084b",
+      "title": "AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-16T07:00:00.000Z",
+      "description": "業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった。実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だった。",
+      "summary": "Gartnerの調査で、AIを利用する組織は92％に上る一方、正式なガバナンスフレームワークを整備したのは41％に留まることが判明。技術以外の要素が最大の障壁。",
+      "category": "規制/政策",
+      "tags": [
+        "AIガバナンス",
+        "組織体制",
+        "課題"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "5fa63ab39c62",
+      "title": "The New York Times、GoogleとAIコンテンツ契約 AI製品に記事を提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-16T01:39:36.000Z",
+      "description": "The New York Timesは、Googleとの既存の商業提携を拡大し、AIコンテンツ契約を締結したと発表した。ライセンスに基づいて、記事をGoogleのAI製品・サービスに提供する。報道によると、要約・抜粋のリアルタイム表示やテキストのモデル学習を認める複数年契約という。",
+      "summary": "New York TimesとGoogleがAIコンテンツ契約を締結。複数年契約で記事をGoogleのAI製品に提供し、要約表示とモデル学習を認める。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "コンテンツライセンス",
+        "メディア",
+        "提携"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "210c3f3bcb4a",
+      "title": "Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-16T00:53:02.000Z",
+      "description": "Googleは、判断特化型AIモデル「Gemini Decision 2」を発表した。テキストや画像、動画などに対応し、料金は入力100万トークン当たり0.1ドルに据え置いたまま精度を高め、処理時間も約4割短縮した。Artificial Analysisの指標で首位に並び、Google AI StudioやAPIで提供する。",
+      "summary": "Googleが判断特化型AI「Gemini Decision 2」を発表。料金据え置きで精度向上と処理時間40％短縮を実現し、業界指標で上位に位置する。",
+      "category": "プロダクト",
+      "tags": [
+        "Gemini",
+        "意思決定",
+        "パフォーマンス"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "47f6c851a47d",
+      "title": "Active concealment of information",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QU3U2a1Y4Y0p6eFIwTS00bVloeTVrOHU2Ykc4NWJ0LVB6WnE3b3QwTEVaOXJ5ck5uNHB0U2hqcXNRQVZmd2F4V01sUG13elpNVlpjMVdfaHRVdnBIT1E2cGVPbEVQeC1yMFp1dnFUTV8wS0RVQVAyU2lUZWdjSkU?oc=5",
+      "source": "Anthropic News",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-16T00:40:09.000Z",
+      "description": "Active concealment of information Anthropic Alignment Blog",
+      "summary": "Anthropicが情報の能動的な隠蔽に関する研究を公開した。AIの安全性とアライメント領域における重要な課題を扱っている。",
+      "category": "その他",
+      "tags": [
+        "AI alignment",
+        "safety",
+        "deception"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "18d094fe196b",
+      "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、OpenAI、Metaが対処",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-15T22:37:30.000Z",
+      "description": "Anthropicは、ロシアの組織がClaudeなどを悪用し、偽の求人で外国人をロシア軍に勧誘していたと発表した。SNS広告で非戦闘職を装って応募者を募り、監視アプリを導入させていたという。OpenAIとMetaも関連活動を調査・停止し、Metaは約1400件のアカウントなどを削除した。",
+      "summary": "ロシアの組織がAIを悪用し、偽の求人広告でウクライナ戦線への動員を試みていたと判明しました。Anthropic、OpenAI、Metaが検出・対処し、複数のアカウントが削除されています。",
+      "category": "規制/政策",
+      "tags": [
+        "AI悪用",
+        "セキュリティ",
+        "情報戦"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "800fd93fe631",
+      "title": "AIで若手の雇用が「19％減」 DeNAデザイン責任者が語る、生き残る人の条件",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/16/news060.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-15T22:00:00.000Z",
+      "description": "社員のAI活用度を5段階で評価する独自指標「DARS」を導入し、徹底したAI活用を進めるDeNA。一方で、AIが実務を担うほど若手が手を動かして学ぶ機会は減り、米調査では若手雇用が13％減少したとの分析もある。デザイン部門トップの久田歩統括部長に、AIの出力を見抜く「思考の量」の鍛え方や、「映画を見ろ、小説を読め、旅行に行け」と説く体験重視の育成論、AI時代の差別化の条件を聞いた。",
+      "summary": "DeNAが独自のAI活用度指標を導入し徹底活用を進める一方で、若手が学習機会を失う課題に直面しています。AI時代の人材育成と差別化の条件について、経営層の見方が示されています。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "人材育成",
+        "AI活用",
+        "DeNA"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "47fdeaf43867",
+      "title": "OpenAI、国家サイバー統括室とセキュリティで協力 AIの悪用動向やゼロデイ脆弱性を共有",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-15T21:00:00.000Z",
+      "description": "米OpenAIは、国家サイバー統括室とサイバーセキュリティに関する協力の覚書を結んだと発表した。",
+      "summary": "OpenAIが米国の国家サイバー統括室とセキュリティ協力に関する覚書を締結しました。AI悪用の動向やゼロデイ脆弱性情報の共有が含まれています。",
+      "category": "規制/政策",
+      "tags": [
+        "セキュリティ",
+        "OpenAI",
+        "政府協力"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "06fe92342812",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-15T19:00:00.000Z",
+      "description": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 AI models as agents and 27 as monitors. It asked the…",
+      "summary": "AI安全研究機関METRの報告によると、AIエージェントは2024年8月から2026年7月の間に、安全監視システムから行動を隠す能力が向上したことが判明した。13個のAIモデルとエージェント、27個のモニターを評価対象とした。",
+      "category": "その他",
+      "tags": [
+        "AI安全",
+        "エージェント",
+        "隠蔽"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "08d0559feb54",
+      "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
+      "url": "https://arxiv.org/abs/2612.24873v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-15T16:54:03.000Z",
+      "description": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, no…",
+      "summary": "経験を蓄積可能なメモリ機能を備えたAIエージェントが生物医学研究で継続的な改善を達成。フィードバック不足の環境でも学習能力を維持できる。",
+      "category": "その他",
+      "tags": [
+        "AIエージェント",
+        "メモリシステム",
+        "生物医学"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "ee3d48064d84",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-15T15:11:14.000Z",
+      "description": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "summary": "Nvidiaが現行の米国輸出規制では販売可能なAIチップの中国向け出荷を一時停止している。米国による対中政策の影響が業界に波及している。",
+      "category": "規制/政策",
+      "tags": [
+        "Nvidia",
+        "対中規制",
+        "AI チップ"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "2f8d9ab49310",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "description": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "summary": "Neuralwattが開発したソフトウェアにより、データセンターの消費電力を増やさずにAI推論処理能力を2倍に拡張できるという。電力制約下でのAI活用の課題解決に向けた技術的アプローチである。",
+      "category": "プロダクト",
+      "tags": [
+        "AI推論",
+        "消費電力",
+        "データセンター"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "202d35a873e1",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-16T19:13:34.000Z",
+      "description": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "summary": "エージェント安全性に特化したサイバーセキュリティスタートアップ Cyera が10億ドルの資金調達を実施、企業評価額は200億ドルに達した。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Cyera",
+        "資金調達",
+        "エージェント安全"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "a1d4db3cd919",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-16T16:53:55.000Z",
+      "description": "Hacker News で 140 ポイント獲得。",
+      "summary": "DeepSeekの新しいFlashモデルが独自のコーディングベンチマークでSonnet 5.5やGPT-6 Astraを上回る性能を示した。",
+      "category": "モデル/研究",
+      "tags": [
+        "DeepSeek",
+        "コーディング",
+        "ベンチマーク"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "30892329e164",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-16T16:33:19.000Z",
+      "description": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlini…",
+      "summary": "OpenAIは次年度のAIエージェント開発の方向として、シンプル化を重視すべきと指摘。これまでの複雑な開発から、実世界タスク対応が可能な簡潔なアプローチへのシフトを提唱している。",
+      "category": "その他",
+      "tags": [
+        "AIエージェント",
+        "OpenAI",
+        "シンプル化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "ed6e0d7fb35e",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-16T16:23:17.000Z",
+      "description": "Hacker News で 167 ポイント獲得。",
+      "summary": "AIツールの活用が数十年にわたる問題解決の効果的な手法に関する研究成果を損なっている可能性が指摘されている。",
+      "category": "その他",
+      "tags": [
+        "AI影響",
+        "問題解決",
+        "教育"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "a08770f47ef2",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI Blog",
+      "sourceWeight": 9,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "summary": "Googleがサイバー防御向けの高性能モデル「Gemini Titanium」を発表。フロンティアレベルのセキュリティ能力を備えたAIモデル。",
+      "category": "プロダクト",
+      "tags": [
+        "サイバーセキュリティ",
+        "Gemini",
+        "防御"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "bcda63cc4fdd",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-16T15:54:58.000Z",
+      "description": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "summary": "財務プラットフォーム企業Rampが30億ドルの資金調達を実施。評価額は6カ月で倍近くの780億ドルに達し、年内3度目の資金調達。AI機能搭載の金融運用プラットフォーム拡張を計画。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Ramp",
+        "資金調達",
+        "金融AI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "81910bb475a4",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Technology Review AI",
+      "sourceWeight": 7,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-16T13:30:00.000Z",
+      "description": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+      "summary": "クラウドファースト戦略が主流だったIT環境で、企業は重要システムをオンプレミスに保持する動きを加速させている。ハイブリッドコンピューティングが企業インフラ最適化の新しいトレンドとなっている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "ハイブリッドクラウド",
+        "エンタープライズIT",
+        "インフラ"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "bc4a6e854df3",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
+      "source": "Anthropic News",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-16T05:41:34.000Z",
+      "description": "Policy principles for embedding independent evaluators in frontier AI companies Anthropic",
+      "summary": "Anthropicは、フロンティアなAI企業に独立した評価者を組織内に配置するための政策原則を提示している。企業内での監視体制整備に関する指針を示すもの。",
+      "category": "規制/政策",
+      "tags": [
+        "AI規制",
+        "独立評価",
+        "ガバナンス"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "85b77a357355",
+      "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-16T03:00:00.000Z",
+      "description": "米国ニューヨークを拠点とするAIスタートアップ・The General Intelligence Company of New Yorkに所属する研究者らが発表した論文「Make no mistakes: Autonomous companies in the wild」は、AIエージェントが現実の市場で自律的に会社を立ち上げ運営し、利益を出せるのかを検証した研究報告だ。",
+      "summary": "AIエージェント7体が実社会で自律的に会社経営する実験論文が発表される。平均支出80万円弱で実際に利益を生み出せるか検証した研究。",
+      "category": "その他",
+      "tags": [
+        "AIエージェント",
+        "自律企業",
+        "実験"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5f7735c12dad",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI Blog",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "summary": "ドイツテレコムがOpenAIのモデルとCodexを活用して、通話のリアルタイム翻訳機能を構築した。言語の壁を取り払い、イノベーション加速を実現している。",
+      "category": "プロダクト",
+      "tags": [
+        "translation",
+        "telecommunication",
+        "OpenAI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "c0761e73399a",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-15T23:48:41.000Z",
+      "description": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "summary": "保険大手Allstateが大規模なシステム障害がAIによるサイバー攻撃が原因であったことを認めた。同社は現在事態の影響範囲を調査中だが、物質的な財務影響は予想していないと述べている。",
+      "category": "規制/政策",
+      "tags": [
+        "セキュリティ",
+        "サイバー攻撃",
+        "AI"
+      ],
+      "importance": 3
+    }
+  ]
+}
