@@ -1,0 +1,727 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-17T16:23:30.828Z",
+  "count": 30,
+  "stats": {
+    "fetched": 127,
+    "afterDedupe": 126,
+    "published": 30,
+    "removedByUrl": 1,
+    "removedByTitle": 0,
+    "failedSources": [
+      {
+        "name": "Google DeepMind",
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "name": "VentureBeat AI",
+        "error": "Status code 429"
+      }
+    ],
+    "emptySources": [],
+    "absentFromDigest": [
+      "OpenAI Blog",
+      "Google AI Blog",
+      "Google DeepMind",
+      "Meta AI",
+      "Hugging Face Blog",
+      "VentureBeat AI",
+      "Publickey"
+    ],
+    "summarized": 126,
+    "summaryFailures": 1,
+    "sources": [
+      {
+        "name": "Anthropic News",
+        "weight": 10,
+        "itemsInFeed": 100,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 387
+      },
+      {
+        "name": "OpenAI Blog",
+        "weight": 10,
+        "itemsInFeed": 1473,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 178
+      },
+      {
+        "name": "Google AI Blog",
+        "weight": 9,
+        "itemsInFeed": 20,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 338
+      },
+      {
+        "name": "Google DeepMind",
+        "weight": 9,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f",
+        "durationMs": 207
+      },
+      {
+        "name": "Meta AI",
+        "weight": 8,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 522
+      },
+      {
+        "name": "Hugging Face Blog",
+        "weight": 7,
+        "itemsInFeed": 942,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 269
+      },
+      {
+        "name": "TechCrunch AI",
+        "weight": 6,
+        "itemsInFeed": 20,
+        "fetched": 15,
+        "ok": true,
+        "durationMs": 238
+      },
+      {
+        "name": "VentureBeat AI",
+        "weight": 5,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Status code 429",
+        "durationMs": 196
+      },
+      {
+        "name": "The Verge AI",
+        "weight": 6,
+        "itemsInFeed": 10,
+        "fetched": 9,
+        "ok": true,
+        "durationMs": 233
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "weight": 7,
+        "itemsInFeed": 10,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 218
+      },
+      {
+        "name": "Ars Technica",
+        "weight": 5,
+        "itemsInFeed": 20,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 346
+      },
+      {
+        "name": "ITmedia AI+",
+        "weight": 7,
+        "itemsInFeed": 20,
+        "fetched": 15,
+        "ok": true,
+        "durationMs": 875
+      },
+      {
+        "name": "Publickey",
+        "weight": 6,
+        "itemsInFeed": 15,
+        "fetched": 3,
+        "ok": true,
+        "durationMs": 436
+      },
+      {
+        "name": "arXiv cs.AI",
+        "weight": 4,
+        "itemsInFeed": 60,
+        "fetched": 60,
+        "ok": true,
+        "durationMs": 1238
+      },
+      {
+        "name": "Hacker News",
+        "weight": 5,
+        "itemsInFeed": 100,
+        "fetched": 10,
+        "ok": true,
+        "durationMs": 700
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "d915026b37eb",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-16T13:13:06.000Z",
+      "description": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies are racing to build tools they cannot reliably control and that …",
+      "summary": "複数の州がOpenAI、Anthropic、Google、Meta、SpaceXを相手に訴訟を起こし、安全性に懸念がある高度なAIモデル開発の中止を求めている。AIの制御不能性に関する懸念が背景にある。",
+      "category": "規制/政策",
+      "tags": [
+        "AI規制",
+        "訴訟",
+        "安全性"
+      ],
+      "importance": 5
+    },
+    {
+      "id": "e3710ea987f1",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-17T13:30:00.000Z",
+      "description": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents…",
+      "summary": "AIエージェントが金融口座にアクセスする際の責任問題について不明確なため、シティバンクなど大手銀行がポリシーを更新し、エージェントの行動に対する責任を制限する動きが広がっています。",
+      "category": "規制/政策",
+      "tags": [
+        "AI規制",
+        "金融",
+        "責任問題"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "3b39e73c89f9",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review AI",
+      "sourceWeight": 7,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-17T09:40:09.000Z",
+      "description": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "summary": "2026年のAI技術は、大規模なサイバー攻撃から数学の難問解決まで多方面で活用が進む一方で、特定国家と企業への権力集中が継続し、中国が追い上げている状況を示す10のチャートが示された。",
+      "category": "その他",
+      "tags": [
+        "AI動向",
+        "2026年",
+        "地政学"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "0dab6677e20a",
+      "title": "AIエージェントのID管理が「限界」に 大企業の3分の1がブロックチェーン導入へ【IDC予測】",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "description": "IDCは、2030年までに大手企業CISOの3分の1がAIエージェントなどの非人間IDをブロックチェーン台帳で管理すると予測した。2029年には世界で10億を超えるAIエージェントが稼働する見込みだ。人のID管理でさえ追い付かない中、既存の製品では何が足りないのか。",
+      "summary": "IDCによると、2030年までに大手企業CISOの3分の1がAIエージェントなどの非人間IDをブロックチェーンで管理すると予測している。2029年には世界で10億を超えるAIエージェントが稼働する見込みである。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AIエージェント",
+        "ブロックチェーン",
+        "ID管理"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "92c9fe143be7",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-17T00:21:58.000Z",
+      "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "summary": "元OpenAIおよび元Anthropic研究者の宣誓陳述書から、商業的プレッシャーと競争がAI安全基準の遵守を阻害している可能性が指摘されています。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "71e13a763d60",
+      "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T00:05:30.000Z",
+      "description": "Googleは、リアルタイム音声・映像対話モデル「Gemini Live 1」と、同社初の全二重モデル「Gemini Live Duplex 1」を発表した。Duplex 1は話しながら聞き、映像も見て反応でき、第三者評価で1位を獲得。Live 1は同日からGeminiアプリで提供し、Duplex 1はAPIのβ版で公開する。",
+      "summary": "Googleが音声・映像リアルタイム対話モデル「Gemini Live 1」と全二重モデル「Gemini Live Duplex 1」を発表。Duplex 1は同時に話と聞き取りが可能で、第三者評価で高評価を得た。",
+      "category": "モデル/研究",
+      "tags": [
+        "Gemini",
+        "マルチモーダル",
+        "音声対話"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "c7a8e8bda28e",
+      "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-16T21:44:56.000Z",
+      "description": "Googleは、サイバー防御特化型AIモデル「Gemini Titanium」を発表した。脆弱性の発見や検証、修正パッチ生成に加え、マルウェア解析などにも対応する。先行テストでは48時間で100件超のゼロデイ脆弱性を発見した。悪用防止のため提供先は審査済みの組織に限定する。",
+      "summary": "Googleがサイバー防御特化型のAIモデル「Gemini Titanium」を発表。脆弱性検出やマルウェア解析に対応し、先行テストで48時間に100件超のゼロデイ脆弱性を発見した。セキュリティ上の理由から提供先は審査済み機関に限定される。",
+      "category": "モデル/研究",
+      "tags": [
+        "Gemini",
+        "サイバーセキュリティ",
+        "脆弱性検出"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "8195dd3023e6",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-16T20:48:54.000Z",
+      "description": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "summary": "複数州の司法長官が、AIに関する新規法制定を待たずに、既存の過失法や公害法などを用いてフロンティアAIの危険な開発を制限する方針を表明しています。",
+      "category": "規制/政策",
+      "tags": [
+        "AI規制",
+        "フロンティアAI",
+        "州法"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "e12dc474d54c",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-16T18:47:34.000Z",
+      "description": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "summary": "ロシアの兵士採募担当者がシリコンバレーのAIおよびソーシャルメディアツールを利用して、ウクライナ紛争への傭兵募集を行っていたことが判明した。米国のテック企業のツールが悪用されている状況が浮き彫りになった。",
+      "category": "規制/政策",
+      "tags": [
+        "セキュリティ",
+        "AI悪用",
+        "ウクライナ"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "a06860559529",
+      "title": "When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI",
+      "url": "https://arxiv.org/abs/2612.27093v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-16T18:08:02.000Z",
+      "description": "Every descendant of self-replicating artificial intelligence can inherit a successful method of defeating a defense. Reports of an AI-discovered weakness in elliptic-curve cryptography illustrate this risk, although the weakness remains unconfirmed. We calculate the cost of three defenses that require no computational hardness. If every program execution requires a separate, single-use approval fr…",
+      "summary": "自己複製するAIが防御機構を突破する危険性を検討し、計算困難性に依存しない複数の防御手段のコストを分析した。楕円曲線暗号の脆弱性発見の報告を例に、AIの進化による防御破綻のシナリオに対処する必要性を示唆する。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全",
+        "暗号化",
+        "自己複製AI"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "63147797f78c",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-16T15:54:59.000Z",
+      "description": "Hacker News で 611 ポイント獲得。",
+      "summary": "Googleは米FTC和解案の一環として10億ドルを支払い、学校がAIモード利用を除外できるようにする。教育現場でのAI導入に関する規制が強化される。",
+      "category": "規制/政策",
+      "tags": [
+        "Google",
+        "FTC",
+        "教育"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "1e5d37b4eb06",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-16T11:02:32.000Z",
+      "description": "Hacker News で 575 ポイント獲得。",
+      "summary": "医療画像診断分野におけるAIの実用化から10年経過したが、CT報告書の読影精度で81～93%の失敗率が報告されている。医療AI導入の課題が浮き彫りになっている。",
+      "category": "その他",
+      "tags": [
+        "医療AI",
+        "CT診断",
+        "精度検証"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "3bf8a4bf084b",
+      "title": "AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-16T07:00:00.000Z",
+      "description": "業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった。実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だった。",
+      "summary": "Gartnerの調査により、AIを導入する組織は92%に達する一方、ガバナンスフレームワークを整備した組織は41%にとどまることが判明した。最大の障壁は技術ではなく組織的課題である。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AIガバナンス",
+        "組織管理",
+        "課題分析"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "bc4a6e854df3",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
+      "source": "Anthropic News",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-16T05:41:34.000Z",
+      "description": "Policy principles for embedding independent evaluators in frontier AI companies Anthropic",
+      "summary": "Anthropicが、フロンティアAI企業に独立した評価者を組み込むための政策原則を提案している。AI企業の透明性と安全性向上を目的とした施策である。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全",
+        "評価",
+        "ガバナンス"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "95d3bf167c60",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-17T15:21:16.000Z",
+      "description": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "summary": "AI安全研究者らが、大手AI企業がチャットボットへのアクセス提供を拒否しているため、ユーザーのメンタルヘルスへの影響を検証できないと指摘している。安全性評価の透明性が課題となっている。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全性",
+        "透明性",
+        "メンタルヘルス"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "e304c5d07437",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "description": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Mer…",
+      "summary": "Signal財団の会長が、AIの発展により私的メッセージングが2年以内に終焉を迎える可能性があると警告している。AI Now研究所の共同創設者でもある同氏は、AIセキュリティとメッセージング暗号化の問題を一体として捉え始めている。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全性",
+        "プライバシー",
+        "Signal"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5865b419b391",
+      "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropicが指摘する“真の元凶”",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "description": "企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。",
+      "summary": "Anthropicは、企業のAIエージェント開発の遅延が構築の難しさではなく別の要因にあると指摘した。同社のエンジニア14人中13人が同じ問題を特定している。",
+      "category": "その他",
+      "tags": [
+        "AIエージェント",
+        "開発課題",
+        "Anthropic"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5367247720df",
+      "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T01:57:52.000Z",
+      "description": "Adobeは、「Photoshop」と「Lightroom」に生成AI機能を一括でオフにできる設定を追加したと発表した。環境設定でチェックを外すと「生成塗りつぶし」などが無効になるが、従来の非生成AI機能は引き続き使える。報道写真家などの要望を受けた措置で、2027年1月には「Illustrator」などにも拡大する計画だ。",
+      "summary": "Adobeは「Photoshop」と「Lightroom」で生成AI機能を一括して無効化できる設定を追加した。報道写真家からの要望に応じた対応で、2027年1月には「Illustrator」など他のソフトにも展開予定である。",
+      "category": "プロダクト",
+      "tags": [
+        "Adobe",
+        "生成AI",
+        "写真編集"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "8fe4ea1fde51",
+      "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-17T01:20:39.000Z",
+      "description": "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した。Video 2は4?30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編制作にも対応する。API料金は動画が1秒0.08ドル、画像は1枚0.01ドル。",
+      "summary": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を公開。動画は4～30秒で音声付き、長編制作にも対応。API価格は動画1秒0.08ドル、画像1枚0.01ドル。",
+      "category": "プロダクト",
+      "tags": [
+        "動画生成",
+        "Meta",
+        "生成AI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "3cd1bfa4fd5e",
+      "title": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-16T23:00:00.000Z",
+      "description": "AIの進化により、製造業の製品に組み込まれたソフトウェアが短時間で解析／悪用される危険性が高まっている。仏タレス ソフトウェア収益化部門 バイスプレジデント兼ゼネラルマネジャーのダミアン・ブロット氏と、タレスDISジャパン ソフトウェアマネタイゼーション事業本部長の山下進一氏に、「Sentinel Envelope Plus」による保護策や収益化戦略を聞いた。",
+      "summary": "AI進化により製造業の組込ソフトウェアが解析・悪用される危険が増大。ソフトウェア保護ツール「Sentinel Envelope Plus」等での防御策と、業界の収益化戦略の必要性が指摘される。",
+      "category": "規制/政策",
+      "tags": [
+        "製造業",
+        "ソフトウェアセキュリティ",
+        "AIリスク"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "ed5ba5242edb",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-16T22:01:11.000Z",
+      "description": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "summary": "Googleが初のフロンティア向けサイバー専門AIモデル「Titanium」を発表し、ゼロデイ脆弱性の発見に活用されたと発表しました。",
+      "category": "モデル/研究",
+      "tags": [
+        "Google",
+        "Titanium",
+        "サイバーセキュリティ"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "a4bdcb93934a",
+      "title": "DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-16T22:00:00.000Z",
+      "description": "「AIにオールイン」を掲げるDeNAでは、プロジェクトの作業の95％をAIが担うケースも生まれ、営業・開発・デザインの境界線が急速に溶けている。自律型AI「Devin」の全社導入を進めるなか、互いの領域が重なり合う現場で企業はどう組織を編成すべきか。デザイン統括部の久田歩統括部長に、職種を超えた先に残る「思考の癖」の違いと、全社で共有すべき「型」の作り方を聞いた。",
+      "summary": "DeNAが「AIにオールイン」戦略で、プロジェクト業務の95%をAIが担当するケースが出現。営業・開発・デザインの職種間の境界が曖昧化し、企業組織編成の在り方が変わりつつある。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AI導入",
+        "組織改革",
+        "DeNA"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "202d35a873e1",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-16T19:13:34.000Z",
+      "description": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "summary": "エージェントの安全性に特化したサイバーセキュリティスタートアップのCyeraが10億ドルの資金調達に成功し、企業価値200億ドルに達しました。同社はエージェントの行動監視と承認を支援するソフトウェアプラットフォームを提供しています。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Cyera",
+        "資金調達",
+        "エージェント安全性"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "50d2fb1ea933",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "url": "https://arxiv.org/abs/2612.27227v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-16T18:59:34.000Z",
+      "description": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution of models centered around the original, and always pick its…",
+      "summary": "言語モデルの従来的なトークン空間でのサンプリングではなく、モデルの重みを摂動させることでサンプリングを行う新たな手法を提案した研究。モデルパラメータ空間からの直接的なサンプリングが可能になります。",
+      "category": "モデル/研究",
+      "tags": [
+        "言語モデル",
+        "サンプリング",
+        "重み空間"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "ef2146666d50",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.27226v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-16T18:59:31.000Z",
+      "description": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history…",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a r…",
+      "category": "モデル/研究",
+      "tags": [],
+      "importance": 3,
+      "summaryFailed": true
+    },
+    {
+      "id": "bce1409adef9",
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "url": "https://arxiv.org/abs/2612.27189v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-16T18:51:33.000Z",
+      "description": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spa…",
+      "summary": "言語モデルの不確実性定量化に用いられるConformal predictionが、キャリブレーション用データがファインチューニング時に既出の場合、その信頼性がどう影響されるかを調査した研究。48個のモデルチェックポイント上での実験を通じて、このデータリークが予測カバレッジに与える影響を検討しています。",
+      "category": "その他",
+      "tags": [
+        "言語モデル",
+        "不確実性定量化",
+        "キャリブレーション"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "0d725b944e42",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-16T18:20:59.000Z",
+      "description": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the …",
+      "summary": "FTCとの和解によりGoogleは、学校向け検索製品でAI要約機能の強制を撤廃した。学校管理者がAIなしの検索バージョンを選択できるようになる。",
+      "category": "規制/政策",
+      "tags": [
+        "Google",
+        "規制",
+        "学校"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fdc97dcd3e60",
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "url": "https://arxiv.org/abs/2612.27115v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-16T18:20:35.000Z",
+      "description": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot …",
+      "summary": "視覚推論で画像生成と外部ツール利用の両方を統合するアプローチを提案した。既存モデルが単一手段に依存する限界を克服し、タスク特性に応じた柔軟な推論が可能になる。",
+      "category": "モデル/研究",
+      "tags": [
+        "視覚推論",
+        "マルチモーダルモデル",
+        "ツール利用"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "d3a0609b8297",
+      "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
+      "url": "https://arxiv.org/abs/2612.27086v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-16T18:05:17.000Z",
+      "description": "Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated questions on preselected 2D slices, while medical agent benchmarks restrict brain tasks to tumor cohorts and omit written reports. To bridge these gaps, we introduce BrainTRACE v2, t…",
+      "summary": "脳MRI画像の放射線科医による診断プロセスを再現するベンチマークを開発した。複数時点の画像判断と報告書作成を含む多疾患の縦断的データセットで、視覚言語モデルとエージェントの性能を評価する。",
+      "category": "モデル/研究",
+      "tags": [
+        "医療AI",
+        "画像解析",
+        "ベンチマーク"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "a0f6d5a26279",
+      "title": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
+      "url": "https://arxiv.org/abs/2612.27082v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-16T18:03:34.000Z",
+      "description": "An articulated object's appearance does not fully specify how a robot should interact with it. A short interaction can reveal part of the object's kinematics, but planning subsequent actions requires retaining and updating this kinematic knowledge alongside task progress and interaction outcomes. We present Act2See, a vision-language-model-guided framework that maintains this information as struct…",
+      "summary": "ロボットが関節物体を操作する際、外観だけでなく運動学的性質の理解が重要であることに対応するため、視覚言語モデルを活用した枠組みを提案している。短い相互作用から得られた運動学的知識を保持・更新しながら、タスク進行と相互作用結果を統合する手法を示す。",
+      "category": "モデル/研究",
+      "tags": [
+        "ロボット操作",
+        "視覚言語モデル",
+        "運動学習"
+      ],
+      "importance": 3
+    }
+  ]
+}
