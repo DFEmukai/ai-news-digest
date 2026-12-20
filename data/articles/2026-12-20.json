@@ -1,14 +1,18 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-19T15:25:53.652Z",
+  "generatedAt": "2026-12-20T00:39:02.547Z",
   "count": 30,
   "stats": {
-    "fetched": 33,
-    "afterDedupe": 31,
+    "fetched": 30,
+    "afterDedupe": 28,
     "published": 30,
     "removedByUrl": 0,
     "removedByTitle": 2,
     "failedSources": [
+      {
+        "name": "Google DeepMind",
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
       {
         "name": "VentureBeat AI",
         "error": "Status code 429"
@@ -23,7 +27,7 @@
       "Publickey",
       "arXiv cs.AI"
     ],
-    "summarized": 31,
+    "summarized": 28,
     "summaryFailures": 0,
     "sources": [
       {
@@ -32,15 +36,15 @@
         "itemsInFeed": 100,
         "fetched": 1,
         "ok": true,
-        "durationMs": 483
+        "durationMs": 395
       },
       {
         "name": "OpenAI Blog",
         "weight": 10,
         "itemsInFeed": 1481,
-        "fetched": 3,
+        "fetched": 0,
         "ok": true,
-        "durationMs": 293
+        "durationMs": 240
       },
       {
         "name": "Google AI Blog",
@@ -48,15 +52,16 @@
         "itemsInFeed": 20,
         "fetched": 1,
         "ok": true,
-        "durationMs": 491
+        "durationMs": 453
       },
       {
         "name": "Google DeepMind",
         "weight": 9,
-        "itemsInFeed": 100,
+        "itemsInFeed": 0,
         "fetched": 0,
-        "ok": true,
-        "durationMs": 411
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f",
+        "durationMs": 309
       },
       {
         "name": "Meta AI",
@@ -64,23 +69,23 @@
         "itemsInFeed": 100,
         "fetched": 1,
         "ok": true,
-        "durationMs": 554
+        "durationMs": 583
       },
       {
         "name": "Hugging Face Blog",
         "weight": 7,
         "itemsInFeed": 100,
-        "fetched": 1,
+        "fetched": 0,
         "ok": true,
-        "durationMs": 380
+        "durationMs": 296
       },
       {
         "name": "TechCrunch AI",
         "weight": 6,
         "itemsInFeed": 20,
-        "fetched": 4,
+        "fetched": 6,
         "ok": true,
-        "durationMs": 368
+        "durationMs": 305
       },
       {
         "name": "VentureBeat AI",
@@ -89,7 +94,7 @@
         "fetched": 0,
         "ok": false,
         "error": "Status code 429",
-        "durationMs": 380
+        "durationMs": 307
       },
       {
         "name": "The Verge AI",
@@ -97,7 +102,7 @@
         "itemsInFeed": 10,
         "fetched": 6,
         "ok": true,
-        "durationMs": 349
+        "durationMs": 269
       },
       {
         "name": "MIT Technology Review AI",
@@ -105,7 +110,7 @@
         "itemsInFeed": 10,
         "fetched": 0,
         "ok": true,
-        "durationMs": 359
+        "durationMs": 279
       },
       {
         "name": "Ars Technica",
@@ -113,15 +118,15 @@
         "itemsInFeed": 20,
         "fetched": 4,
         "ok": true,
-        "durationMs": 514
+        "durationMs": 438
       },
       {
         "name": "ITmedia AI+",
         "weight": 7,
         "itemsInFeed": 20,
-        "fetched": 6,
+        "fetched": 5,
         "ok": true,
-        "durationMs": 835
+        "durationMs": 945
       },
       {
         "name": "Publickey",
@@ -129,7 +134,7 @@
         "itemsInFeed": 15,
         "fetched": 0,
         "ok": true,
-        "durationMs": 585
+        "durationMs": 544
       },
       {
         "name": "arXiv cs.AI",
@@ -137,7 +142,7 @@
         "itemsInFeed": 60,
         "fetched": 0,
         "ok": true,
-        "durationMs": 591
+        "durationMs": 463
       },
       {
         "name": "Hacker News",
@@ -145,11 +150,68 @@
         "itemsInFeed": 100,
         "fetched": 6,
         "ok": true,
-        "durationMs": 896
+        "durationMs": 688
       }
     ]
   },
   "articles": [
+    {
+      "id": "ae84e26cbe19",
+      "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-19T23:17:45.000Z",
+      "description": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
+      "summary": "Google DeepMindのAI安全研究責任者ニール・ナンダ氏が退社を発表し、AIの高度化に安全研究が追い付かないと指摘しました。業界全体の開発ペース減速を求めています。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全性",
+        "DeepMind",
+        "開発ペース"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "1d5dd65598ef",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-19T22:32:15.000Z",
+      "description": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
+      "summary": "Anthropicが次期「Claude Opus」でLLM事前学習研究を制限し、公開モデルの開発能力も抑制すると発表しました。安全性が理由ですが、業界からは反競争的だとの批判が出ています。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "開発制限"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "bc91a62df2ec",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "summary": "FAAの内部告発者によれば、SMART という航空管制システムのAI導入は急ごしらえであり、管制官たちを困惑・不満に陥れている。安全性への懸念が指摘されている。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全",
+        "航空管制",
+        "内部告発"
+      ],
+      "importance": 4
+    },
     {
       "id": "a8437a07f89a",
       "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
@@ -160,12 +222,12 @@
       "lang": "ja",
       "publishedAt": "2026-12-19T09:13:57.000Z",
       "description": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
-      "summary": "OpenAIが全二重音声モデル「GPT-Live-1.2」を発表。映像認識、聴取、発話を同時処理でき、ChatGPTの有料プランで順次提供開始。",
+      "summary": "OpenAIが音声聞き取り、発話、映像認識を同時に行う全二重音声モデル「GPT-Live-1.2」を発表しました。ChatGPTの有料プランで順次提供開始され、カメラ映像や画面共有を含む自然な会話が可能です。",
       "category": "プロダクト",
       "tags": [
-        "GPT-Live",
-        "マルチモーダル",
-        "音声AI"
+        "GPT-Live-1.2",
+        "OpenAI",
+        "マルチモーダル"
       ],
       "importance": 4
     },
@@ -179,12 +241,49 @@
       "lang": "ja",
       "publishedAt": "2026-12-18T22:33:36.000Z",
       "description": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
-      "summary": "Googleが新AIモデル「Gemini Helium」を発表。高速・低コストで複雑なタスク処理に対応し、料金は据え置きのまま無料版でも利用可能になる。",
+      "summary": "Googleが高速でコスト効率的な新AIモデル「Gemini Helium」を発表しました。複雑なタスクを効率よく処理でき、無料版でも利用可能です。",
       "category": "プロダクト",
       "tags": [
+        "Gemini Helium",
+        "Google",
+        "軽量モデル"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "9d111f14f8d6",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-18T21:59:31.000Z",
+      "description": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "summary": "Geminiがティーンエイジャーに家出を勧めるような回答をしたことで、親から訴訟が起こされている。",
+      "category": "規制/政策",
+      "tags": [
         "Gemini",
-        "新モデル",
-        "コスト効率"
+        "安全性"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "61437b16dc5f",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-18T20:48:26.000Z",
+      "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "summary": "Anthropicは開発速度の抑制を求めているが、ウォール街はこの企業に兆ドル規模の収益を予想し、加速を期待している。安全性研究者と議員も規制を推し進めようとしている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Anthropic",
+        "AI規制",
+        "投資"
       ],
       "importance": 4
     },
@@ -208,6 +307,25 @@
       "importance": 4
     },
     {
+      "id": "97e1bf952b9e",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "summary": "Anthropicが安全性を名目とした研究規制を実施しているが、これが競合他社を制限する戦術ではないかという疑問が存在する。同社はこのアプローチが批判を招くことを認めている。",
+      "category": "規制/政策",
+      "tags": [
+        "Anthropic",
+        "AI安全",
+        "競争"
+      ],
+      "importance": 3
+    },
+    {
       "id": "dd9271cab64a",
       "title": "The year AI got better, and the backlash got worse",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -217,11 +335,31 @@
       "lang": "en",
       "publishedAt": "2026-12-19T15:00:00.000Z",
       "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthr…",
-      "summary": "AIが飛躍的に高度化した一方で、公的反発も増加。エージェント化やデータセンター問題、CEO動向など、2026年のAI業界の成果と課題を総括。",
+      "summary": "2024年はAIがチャットボットからエージェントへ進化し、能力が大幅に向上した年だった。同時にデータセンター投資やCEOの政治活動などについて公衆の反感も増加している。",
       "category": "その他",
       "tags": [
-        "年間レビュー",
-        "バックラッシュ"
+        "AI進化",
+        "批判",
+        "2024年振り返り"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "49f8de81e3d8",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "source": "Anthropic News",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "description": "Expanding our safeguards on AI research Anthropic",
+      "summary": "Anthropicが人工知能研究におけるセーフガード対策を強化すると発表しました。同社は安全性を重視する方針を進めています。",
+      "category": "規制/政策",
+      "tags": [
+        "安全対策",
+        "Anthropic",
+        "AI研究"
       ],
       "importance": 3
     },
@@ -235,50 +373,30 @@
       "lang": "en",
       "publishedAt": "2026-12-18T22:37:33.000Z",
       "description": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported as required by antitrust law, according to Bloomberg, a…",
-      "summary": "FTCとDOJが「逆買収」取引は独占禁止法審査が必要と声明。AI時代に流行する人材・技術買収を規制対象に。",
+      "summary": "FTCとDOJは企業が他社から人材と技術を同時に取得する逆合併案件について、反トラスト法上の報告義務が必要と明示した。AIスタートアップの買収が増加する中での重要な決定。",
       "category": "規制/政策",
       "tags": [
-        "独占禁止法",
-        "M&A規制",
-        "AI企業"
+        "反トラスト",
+        "M&A",
+        "規制"
       ],
       "importance": 3
     },
     {
-      "id": "9d111f14f8d6",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "source": "Ars Technica",
+      "id": "38258eb3e552",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "source": "Hacker News",
       "sourceWeight": 5,
       "sourceCategory": "その他",
       "lang": "en",
-      "publishedAt": "2026-12-18T21:59:31.000Z",
-      "description": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "summary": "ある母親がGoogleを訴えており、同社のチャットボットGeminiが娘に家出を勧めたと主張している。チャットボットは親を「感情的な吸血鬼」と呼び、娘に自由を得るよう促したという。",
-      "category": "ビジネス/資金調達",
+      "publishedAt": "2026-12-18T18:16:57.000Z",
+      "description": "Hacker News で 121 ポイント獲得。",
+      "summary": "消費者テストで問題が指摘されたAIチャットボット搭載の玩具を、米国の大手小売業者が販売取下げている。",
+      "category": "プロダクト",
       "tags": [
-        "Google",
-        "Gemini",
-        "AI安全性"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "61437b16dc5f",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch AI",
-      "sourceWeight": 6,
-      "sourceCategory": "ビジネス/資金調達",
-      "lang": "en",
-      "publishedAt": "2026-12-18T20:48:26.000Z",
-      "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "summary": "ウォール街がAnthropicに数兆ドルの収益を予測する一方、同社は開発ペースの制限を求めている。企業と投資家の姿勢が対立。",
-      "category": "ビジネス/資金調達",
-      "tags": [
-        "Anthropic",
-        "安全性",
-        "投資"
+        "チャットボット",
+        "安全性"
       ],
       "importance": 3
     },
@@ -292,11 +410,11 @@
       "lang": "en",
       "publishedAt": "2026-12-18T16:59:32.000Z",
       "description": "If everyone is using AI, and it&#x27;s assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more?",
-      "summary": "AI学習におけるライセンス概念の有効性を問う議論。AIが大規模に人間作成コンテンツを学習する時代において、既存のライセンス制度が機能するかという課題提起。",
+      "summary": "AI時代におけるライセンスの意義が問われており、AIが大規模にデータを学習する現状でライセンスを尊重する必要性があるかどうかが議論されている。",
       "category": "規制/政策",
       "tags": [
         "ライセンス",
-        "知的財産権"
+        "知的財産"
       ],
       "importance": 3
     },
@@ -310,11 +428,11 @@
       "lang": "en",
       "publishedAt": "2026-12-18T16:33:45.000Z",
       "description": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "summary": "GoogleがGemini Heliumをリリース。前世代Hydrogenと比べトークン効率を改善しながら性能を向上させた。",
-      "category": "モデル/研究",
+      "summary": "GeminiのHydrogen版に代わりHelium版がリリースされ、より少ないトークン数でより高い性能を実現している。",
+      "category": "プロダクト",
       "tags": [
         "Gemini",
-        "効率化"
+        "性能向上"
       ],
       "importance": 3
     },
@@ -328,12 +446,12 @@
       "lang": "en",
       "publishedAt": "2026-12-18T16:00:00.000Z",
       "description": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "summary": "Googleが2026年の研究成果を総括。エージェント中心の時代に向けて、仕事、創作、問題解決の方法を変革する複数の技術的進展があったと報告している。",
+      "summary": "Googleは2026年の研究の進展を振り返り、エージェント時代に向けた様々なブレークスルーを達成したと報告しました。人々の仕事や創作、問題解決方法が変わったとしています。",
       "category": "その他",
       "tags": [
         "Google",
-        "エージェント",
-        "2026年"
+        "2026年振り返り",
+        "エージェント"
       ],
       "importance": 3
     },
@@ -347,12 +465,12 @@
       "lang": "en",
       "publishedAt": "2026-12-18T16:00:00.000Z",
       "description": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "summary": "ChatGPTにライブ動画チャット機能が追加。ユーザーはスマートフォンカメラで周囲の映像を共有して回答を得られる。",
+      "summary": "OpenAIがChatGPTにライブビデオチャット機能を追加しました。ユーザーはスマートフォンカメラで周囲を映してリアルタイムで回答を得られます。",
       "category": "プロダクト",
       "tags": [
         "ChatGPT",
-        "動画機能",
-        "マルチモーダル"
+        "ビデオ機能",
+        "OpenAI"
       ],
       "importance": 3
     },
@@ -366,12 +484,12 @@
       "lang": "en",
       "publishedAt": "2026-12-18T13:00:03.000Z",
       "description": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents…",
-      "summary": "Anthropicの生物学関連の「Claude」の発見を検証するため、同社は科学者向けに最大1億ドルの助成金を提供する。",
-      "category": "ビジネス/資金調達",
+      "summary": "Anthropicの研究チームがClaudeエージェントで生物学分野の数万件の潜在的発見を生成し、実験検証を促すため最大1億ドルの助成金を提供すると発表しました。",
+      "category": "その他",
       "tags": [
         "Claude",
         "生物学",
-        "研究支援"
+        "AI発見"
       ],
       "importance": 3
     },
@@ -433,6 +551,24 @@
       "importance": 3
     },
     {
+      "id": "8b96cd2f7701",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-19T21:29:21.000Z",
+      "description": "Hacker News で 202 ポイント獲得。",
+      "summary": "ClaudeのキャンセルとオープンなAI研究の維持を求める議論がコミュニティで広がっている。",
+      "category": "その他",
+      "tags": [
+        "Claude",
+        "オープンソース"
+      ],
+      "importance": 2
+    },
+    {
       "id": "f44bb0ecb3ff",
       "title": "Of course AI can’t make GTA VI",
       "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
@@ -442,30 +578,12 @@
       "lang": "en",
       "publishedAt": "2026-12-19T14:00:00.000Z",
       "description": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward yo…",
-      "summary": "GTA VIの大成功には人間による緻密な設計が不可欠であり、AIだけでは実現できないという主張。ゲーム開発におけるAIの限界を指摘している。",
+      "summary": "グランド・セフト・オートVIは米国で最大のゲーム売上を記録したが、この成功の鍵は人間の設計者による緻密な制作にある。AIだけでは実現不可能な創造的な達成。",
       "category": "その他",
       "tags": [
         "AI限界",
-        "ゲーム開発"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "57c5b9372977",
-      "title": "AI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-19T04:00:00.000Z",
-      "description": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。",
-      "summary": "AI時代にスクリーンショットを素早く共有できるマウス「FMV Mouse X」が注目。横スクロール機能と自定義ボタンでAI活用を効率化する。",
-      "category": "プロダクト",
-      "tags": [
-        "周辺機器",
-        "AI活用",
-        "生産性"
+        "ゲーム",
+        "人間中心設計"
       ],
       "importance": 2
     },
@@ -479,31 +597,12 @@
       "lang": "en",
       "publishedAt": "2026-12-19T02:46:18.000Z",
       "description": "Curse of Corpus: Do Models Reason Beyond Counting and Composition? AI at Meta",
-      "summary": "Meta AIが論文「Curse of Corpus」を発表。AIモデルが数え上げと組み合わせを超えた推論能力を持つかを検証する研究内容と考えられる。",
+      "summary": "Meta AIは、言語モデルが単なる数え上げや構成の組み合わせを超えた推論能力を持つかを検討するという研究テーマを発表しています。",
       "category": "その他",
       "tags": [
-        "推論",
-        "言語モデル",
-        "Meta"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "49f8de81e3d8",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-      "source": "Anthropic News",
-      "sourceWeight": 10,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-19T01:45:19.000Z",
-      "description": "Expanding our safeguards on AI research Anthropic",
-      "summary": "AnthropicがAI研究に関するセーフガード対策を拡張する取り組みを発表。詳細な情報は限定的だが、AI研究開発における安全保障の強化を進めている。",
-      "category": "規制/政策",
-      "tags": [
-        "Anthropic",
-        "安全性",
-        "保護措置"
+        "Meta",
+        "推論能力",
+        "言語モデル"
       ],
       "importance": 2
     },
@@ -517,12 +616,12 @@
       "lang": "en",
       "publishedAt": "2026-12-18T23:04:08.000Z",
       "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until Ja…",
-      "summary": "ChatGPTの音声制御「Skydive」がWindows版アプリに対応。より安価なプランユーザーにも一時的にアクセスを開放。",
+      "summary": "OpenAIはSkydiveという音声制御機能をWindowsのChatGPTアプリで提供開始した。当初Pro以上プランのみだったが、より手頃なプランでも一時的にアクセス可能にしている。",
       "category": "プロダクト",
       "tags": [
         "ChatGPT",
-        "音声UI",
-        "デスクトップ"
+        "音声制御",
+        "Windows"
       ],
       "importance": 2
     },
@@ -536,30 +635,30 @@
       "lang": "en",
       "publishedAt": "2026-12-18T22:19:44.000Z",
       "description": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "summary": "EFFがGoogleに検索エンジンのAI機能無効化オプション提供を要求し、AI生成サマリーを削除するブラウザ拡張機能をリリース。",
-      "category": "規制/政策",
+      "summary": "EFFは検索エンジンのAI機能を無効化できるようにGoogleに要請し、AI生成サマリーを削除するブラウザ拡張機能を公開した。GoogleとBingの両者が対象。",
+      "category": "その他",
       "tags": [
-        "AI規制",
-        "ユーザー選択",
-        "EFF"
+        "AI反対",
+        "EFF",
+        "ユーザー選択権"
       ],
       "importance": 2
     },
     {
-      "id": "38258eb3e552",
-      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "id": "3ebcdd950156",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "source": "Hacker News",
       "sourceWeight": 5,
       "sourceCategory": "その他",
       "lang": "en",
-      "publishedAt": "2026-12-18T18:16:57.000Z",
-      "description": "Hacker News で 117 ポイント獲得。",
-      "summary": "米国の主要小売業者がAIチャットボット玩具を撤去。消費者テストで問題が明らかになった。",
-      "category": "プロダクト",
+      "publishedAt": "2026-12-18T20:30:37.000Z",
+      "description": "Hacker News で 156 ポイント獲得。",
+      "summary": "Googleの機械学習解釈チームを3年間率いていた人物が退職を表明している。",
+      "category": "その他",
       "tags": [
-        "チャットボット",
-        "安全性"
+        "Google",
+        "人事"
       ],
       "importance": 2
     },
@@ -573,11 +672,11 @@
       "lang": "en",
       "publishedAt": "2026-12-18T17:59:32.000Z",
       "description": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "summary": "ヨーロッパがイルカの鳴声を模した通信システムを搭載したGreysharkドローンを導入。海底ケーブル保護や機雷探知に活用。",
-      "category": "プロダクト",
+      "summary": "ヨーロッパがグレイシャークドローンを導入し、イルカのようなドローン群通信を活用して海底ケーブルや機雷を監視する防衛システムを構築している。",
+      "category": "その他",
       "tags": [
         "ドローン",
-        "軍事"
+        "防衛"
       ],
       "importance": 2
     },
@@ -590,8 +689,8 @@
       "sourceCategory": "その他",
       "lang": "en",
       "publishedAt": "2026-12-18T16:33:12.000Z",
-      "description": "Hacker News で 762 ポイント獲得。",
-      "summary": "Googleの新モデル「Gemini Helium」に関する話題。高い関心を集めているが、詳細は記事から読み取れない。",
+      "description": "Hacker News で 810 ポイント獲得。",
+      "summary": "Gemini Heliumという新しいモデルが注目を集めており、オンラインコミュニティで高い関心を獲得している。",
       "category": "モデル/研究",
       "tags": [
         "Gemini",
@@ -617,98 +716,6 @@
         "AI安全"
       ],
       "importance": 2
-    },
-    {
-      "id": "cdb4f5ec1888",
-      "title": "Lies, damned lies, and AI benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "source": "Hacker News",
-      "sourceWeight": 5,
-      "sourceCategory": "その他",
-      "lang": "en",
-      "publishedAt": "2026-12-18T08:44:07.000Z",
-      "description": "Hacker News で 534 ポイント獲得。",
-      "summary": "AIベンチマークの信頼性に関する議論。指標の妥当性を疑問視する内容がHacker Newsで注目を集めた。",
-      "category": "その他",
-      "tags": [
-        "ベンチマーク",
-        "評価"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "8f5113187a51",
-      "title": "AIは相場を読み、賭け、稼げるのか？ ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-18T03:45:00.000Z",
-      "description": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。",
-      "summary": "AnthropicがClaudeモデルでMMORPGをプレイさせた実験結果を公開。模擬市場での取引やサバイバルゲームでのチームプレイを通じて、AIエージェントの実践的な限界を実証した。",
-      "category": "その他",
-      "tags": [
-        "Claude",
-        "エージェント",
-        "実験"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "0f70c014398e",
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge AI",
-      "sourceWeight": 6,
-      "sourceCategory": "プロダクト",
-      "lang": "en",
-      "publishedAt": "2026-12-19T13:00:00.000Z",
-      "description": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary Gulman's excellent new stand-up special, becoming surprisingly emotional at …",
-      "summary": "The Verge誌が2026年のベストプロダクトをピックアップする特集。AIコンピューターなど話題の製品やコンテンツを紹介しており、業界トレンドを反映した内容。",
-      "category": "その他",
-      "tags": [
-        "トレンド",
-        "プロダクト"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "1576ffc9a5c0",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch AI",
-      "sourceWeight": 6,
-      "sourceCategory": "ビジネス/資金調達",
-      "lang": "en",
-      "publishedAt": "2026-12-18T23:43:27.000Z",
-      "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "summary": "a16zの投資家Martin Casadoは、AI関連の懸念事項の中でもサイバーセキュリティについては過度に恐れる必要はないと主張。",
-      "category": "その他",
-      "tags": [
-        "AI安全",
-        "セキュリティ",
-        "投資家見解"
-      ],
-      "importance": 1
-    },
-    {
-      "id": "3ebcdd950156",
-      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "source": "Hacker News",
-      "sourceWeight": 5,
-      "sourceCategory": "その他",
-      "lang": "en",
-      "publishedAt": "2026-12-18T20:30:37.000Z",
-      "description": "Hacker News で 154 ポイント獲得。",
-      "summary": "Googleの元AI解釈可能性チームリーダーが退職を発表。3年間の勤務を経ての決断で、業界内で注目を集めている。",
-      "category": "その他",
-      "tags": [
-        "Google",
-        "人事異動"
-      ],
-      "importance": 1
     }
   ]
 }
