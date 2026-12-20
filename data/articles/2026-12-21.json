@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-20T15:37:23.894Z",
+  "count": 14,
+  "stats": {
+    "fetched": 14,
+    "afterDedupe": 14,
+    "published": 14,
+    "removedByUrl": 0,
+    "removedByTitle": 0,
+    "failedSources": [
+      {
+        "name": "VentureBeat AI",
+        "error": "Status code 429"
+      }
+    ],
+    "emptySources": [],
+    "absentFromDigest": [
+      "Anthropic News",
+      "OpenAI Blog",
+      "Google AI Blog",
+      "Google DeepMind",
+      "Meta AI",
+      "Hugging Face Blog",
+      "VentureBeat AI",
+      "MIT Technology Review AI",
+      "Ars Technica",
+      "arXiv cs.AI"
+    ],
+    "summarized": 14,
+    "summaryFailures": 0,
+    "sources": [
+      {
+        "name": "Anthropic News",
+        "weight": 10,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 352
+      },
+      {
+        "name": "OpenAI Blog",
+        "weight": 10,
+        "itemsInFeed": 1481,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 219
+      },
+      {
+        "name": "Google AI Blog",
+        "weight": 9,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 359
+      },
+      {
+        "name": "Google DeepMind",
+        "weight": 9,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 230
+      },
+      {
+        "name": "Meta AI",
+        "weight": 8,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 355
+      },
+      {
+        "name": "Hugging Face Blog",
+        "weight": 7,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 235
+      },
+      {
+        "name": "TechCrunch AI",
+        "weight": 6,
+        "itemsInFeed": 20,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 109
+      },
+      {
+        "name": "VentureBeat AI",
+        "weight": 5,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Status code 429",
+        "durationMs": 113
+      },
+      {
+        "name": "The Verge AI",
+        "weight": 6,
+        "itemsInFeed": 10,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 103
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "weight": 7,
+        "itemsInFeed": 10,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 142
+      },
+      {
+        "name": "Ars Technica",
+        "weight": 5,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 385
+      },
+      {
+        "name": "ITmedia AI+",
+        "weight": 7,
+        "itemsInFeed": 20,
+        "fetched": 4,
+        "ok": true,
+        "durationMs": 542
+      },
+      {
+        "name": "Publickey",
+        "weight": 6,
+        "itemsInFeed": 15,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 270
+      },
+      {
+        "name": "arXiv cs.AI",
+        "weight": 4,
+        "itemsInFeed": 60,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 298
+      },
+      {
+        "name": "Hacker News",
+        "weight": 5,
+        "itemsInFeed": 100,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 614
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "4ac8c9eabdd2",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-20T11:59:15.000Z",
+      "description": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep u…",
+      "summary": "OpenAIが数学の未解決問題であるミレニアム賞問題の一つを解いたと主張している。検証されれば、AI技術の突破口となる大きな成果になる。",
+      "category": "モデル/研究",
+      "tags": [
+        "OpenAI",
+        "数学",
+        "AI能力"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "ae84e26cbe19",
+      "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-19T23:17:45.000Z",
+      "description": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
+      "summary": "Google DeepMindのAI安全性研究責任者が退社し、業界全体の開発ペース減速を訴えた。安全研究が高度化するAIに追い付かないとして、「AI版チェルノブイリ」防止を警告している。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全",
+        "Google DeepMind",
+        "リスク"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "a8437a07f89a",
+      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-19T09:13:57.000Z",
+      "description": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
+      "summary": "OpenAIが音声・映像を同時処理する「GPT-Live-1.2」を発表した。ChatGPTの有料プランで順次提供され、カメラ映像や画面共有を含む自然な会話が可能になる。",
+      "category": "モデル/研究",
+      "tags": [
+        "OpenAI",
+        "GPT-Live",
+        "マルチモーダル"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "9cd4a9a0c5ab",
+      "title": "IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘",
+      "url": "https://www.publickey1.jp/blog/26/ipa_2.html",
+      "source": "Publickey",
+      "sourceWeight": 6,
+      "sourceCategory": "開発ツール",
+      "lang": "ja",
+      "publishedAt": "2026-12-20T15:29:42.000Z",
+      "description": "経済産業省所管のIT政策実施機関であるIPA（独立行政法人 情報処理機構）は、年末年始の長期休暇における企業などのセキュリティ対策について、あらかじめ万全な準備をするように企業経営者らへの案内を発表しました。 ここ最近、GMOインターネットやタイムズカー楽天証券などをはじめとした重大なサイバー攻撃や情報漏洩が相次いで発覚しており、その深刻さは企業や組織の存続に関わるほどになりつつあります。 今回発表されたIPAの案内は、特にこの年末年始の長期休暇中におけるセキュリティ対策を万……",
+      "summary": "IPAが年末年始の長期休暇中におけるサイバーセキュリティ対策について企業経営者に注意喚起しました。最近の大規模な情報漏洩事案が相次いでいることから、事前の対策準備の重要性を強調しています。",
+      "category": "規制/政策",
+      "tags": [
+        "セキュリティ",
+        "サイバー攻撃",
+        "企業対策"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "1d5dd65598ef",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-19T22:32:15.000Z",
+      "description": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
+      "summary": "Anthropicは「Claude Opus」でLLM研究を制限すると発表。安全対策が理由だが、反競争的と批判されている。社内研究用モデルは制限の対象外となる。",
+      "category": "規制/政策",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI規制"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "bc91a62df2ec",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "summary": "FAA内部告発者が、AI導入されたSMARTシステムの性急な統合により、航空管制官が混乱と不満を感じていると指摘した。",
+      "category": "規制/政策",
+      "tags": [
+        "AI導入",
+        "航空業界",
+        "安全"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "97e1bf952b9e",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "summary": "Anthropicの研究制限措置について、安全対策か競争阻害かの議論が生じている。同社は措置が不人気になることを予想していた。",
+      "category": "規制/政策",
+      "tags": [
+        "Anthropic",
+        "競争",
+        "安全"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "dd9271cab64a",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthr…",
+      "summary": "2026年はAIが急速に進化した一方で、公的反発も増加した年だった。チャットボットからエージェントへの進化や大型データセンター投資に対する懸念が生じている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AI市場",
+        "世論",
+        "動向"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "7d62cfded3c9",
+      "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+      "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+      "source": "Publickey",
+      "sourceWeight": 6,
+      "sourceCategory": "開発ツール",
+      "lang": "ja",
+      "publishedAt": "2026-12-20T15:34:00.000Z",
+      "description": "JavaScriptに興味を持つ世界中のIT技術者約2627人が回答したアンケートの結果をまとめた「State of JavaScript 2026」が公開されました。 State of JavaScriptは、JavaScriptに関する最大級の調査結果ですが、昨年の回答者が約1万2000人だったのに対して、今回は大幅に減少して約2600人となっています。 本調査の主催者であるSacha Greif氏はこの調査の冒頭で次のように書いています。 In a world wh……",
+      "summary": "JavaScriptの年次調査「State of JavaScript 2026」が公開されました。AI時代においてコーディング支援ツールの普及で、フレームワーク選択の重要性が低下している可能性が指摘されています。",
+      "category": "その他",
+      "tags": [
+        "JavaScript",
+        "AI",
+        "フレームワーク"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "3a6bb0545a22",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-19T16:58:16.000Z",
+      "description": "Hacker News で 109 ポイント獲得。",
+      "summary": "Googleがコーディングエージェントのトークン使用量を削減するオープンソースツールをリリースしました。",
+      "category": "開発ツール",
+      "tags": [
+        "Google",
+        "AI",
+        "オープンソース"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "f44bb0ecb3ff",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-19T14:00:00.000Z",
+      "description": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward yo…",
+      "summary": "人間が設計したGTA VIの成功を例に、現段階ではAIが大規模で複雑なゲーム開発には不適切であることを述べている。人間のクリエイティブな関与の重要性を強調している。",
+      "category": "その他",
+      "tags": [
+        "AI開発",
+        "ゲーム",
+        "クリエイティブ"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "57c5b9372977",
+      "title": "AI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-19T04:00:00.000Z",
+      "description": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。",
+      "summary": "AI時代の業務効率化に向け、マウスの役割が見直されている。横スクロール機能を備えた「FMV Mouse X」は、AIに画面情報を素早く共有する際に有効で、特に追加ボタンが操作性を向上させる。",
+      "category": "プロダクト",
+      "tags": [
+        "マウス",
+        "AI活用",
+        "デバイス"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "8b96cd2f7701",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-19T21:29:21.000Z",
+      "description": "Hacker News で 268 ポイント獲得。",
+      "summary": "AIの研究開発をより開放的に進めるべきという主張がHacker Newsで注目を集めています。",
+      "category": "その他",
+      "tags": [
+        "AI研究",
+        "オープンサイエンス"
+      ],
+      "importance": 1
+    },
+    {
+      "id": "0f70c014398e",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "description": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary Gulman's excellent new stand-up special, becoming surprisingly emotional at …",
+      "summary": "The Vergeが2026年のお気に入り製品やコンテンツを特集。AIコンピュータを含む様々なトピックについての年間ガイドを提供している。",
+      "category": "その他",
+      "tags": [
+        "AI製品",
+        "年間特集"
+      ],
+      "importance": 1
+    }
+  ]
+}
