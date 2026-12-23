@@ -1,10 +1,10 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-22T17:28:35.303Z",
+  "generatedAt": "2026-12-23T02:03:21.618Z",
   "count": 30,
   "stats": {
-    "fetched": 134,
-    "afterDedupe": 133,
+    "fetched": 142,
+    "afterDedupe": 141,
     "published": 30,
     "removedByUrl": 0,
     "removedByTitle": 1,
@@ -27,24 +27,24 @@
       "VentureBeat AI",
       "Publickey"
     ],
-    "summarized": 133,
+    "summarized": 141,
     "summaryFailures": 0,
     "sources": [
       {
         "name": "Anthropic News",
         "weight": 10,
         "itemsInFeed": 100,
-        "fetched": 12,
+        "fetched": 14,
         "ok": true,
-        "durationMs": 410
+        "durationMs": 426
       },
       {
         "name": "OpenAI Blog",
         "weight": 10,
-        "itemsInFeed": 1488,
-        "fetched": 4,
+        "itemsInFeed": 1490,
+        "fetched": 3,
         "ok": true,
-        "durationMs": 219
+        "durationMs": 345
       },
       {
         "name": "Google AI Blog",
@@ -52,7 +52,7 @@
         "itemsInFeed": 20,
         "fetched": 1,
         "ok": true,
-        "durationMs": 309
+        "durationMs": 481
       },
       {
         "name": "Google DeepMind",
@@ -61,7 +61,7 @@
         "fetched": 0,
         "ok": false,
         "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f",
-        "durationMs": 219
+        "durationMs": 111
       },
       {
         "name": "Meta AI",
@@ -69,7 +69,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 390
+        "durationMs": 423
       },
       {
         "name": "Hugging Face Blog",
@@ -77,15 +77,15 @@
         "itemsInFeed": 100,
         "fetched": 2,
         "ok": true,
-        "durationMs": 145
+        "durationMs": 168
       },
       {
         "name": "TechCrunch AI",
         "weight": 6,
         "itemsInFeed": 20,
-        "fetched": 15,
+        "fetched": 17,
         "ok": true,
-        "durationMs": 105
+        "durationMs": 151
       },
       {
         "name": "VentureBeat AI",
@@ -94,7 +94,7 @@
         "fetched": 0,
         "ok": false,
         "error": "Status code 429",
-        "durationMs": 105
+        "durationMs": 354
       },
       {
         "name": "The Verge AI",
@@ -102,7 +102,7 @@
         "itemsInFeed": 10,
         "fetched": 7,
         "ok": true,
-        "durationMs": 95
+        "durationMs": 353
       },
       {
         "name": "MIT Technology Review AI",
@@ -110,15 +110,15 @@
         "itemsInFeed": 10,
         "fetched": 2,
         "ok": true,
-        "durationMs": 118
+        "durationMs": 368
       },
       {
         "name": "Ars Technica",
         "weight": 5,
         "itemsInFeed": 20,
-        "fetched": 5,
+        "fetched": 4,
         "ok": true,
-        "durationMs": 310
+        "durationMs": 595
       },
       {
         "name": "ITmedia AI+",
@@ -126,7 +126,7 @@
         "itemsInFeed": 20,
         "fetched": 20,
         "ok": true,
-        "durationMs": 430
+        "durationMs": 796
       },
       {
         "name": "Publickey",
@@ -134,7 +134,7 @@
         "itemsInFeed": 15,
         "fetched": 2,
         "ok": true,
-        "durationMs": 259
+        "durationMs": 438
       },
       {
         "name": "arXiv cs.AI",
@@ -142,54 +142,73 @@
         "itemsInFeed": 60,
         "fetched": 60,
         "ok": true,
-        "durationMs": 236
+        "durationMs": 519
       },
       {
         "name": "Hacker News",
         "weight": 5,
         "itemsInFeed": 100,
-        "fetched": 4,
+        "fetched": 10,
         "ok": true,
-        "durationMs": 577
+        "durationMs": 1151
       }
     ]
   },
   "articles": [
     {
-      "id": "200cf1760e94",
-      "title": "Trying to work around internal security or safety measures",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVC0wSXlNMlJjbDdsOVZLVy1IZy1hcWEzU0F1aDEycTdaampQY2NnRW5DSXFmaFNJUWJ2NGZHd2hrcl9BQmxIX0MzRXMxNnNGQ2pPcVpCckQyZ2FNSkRIT0tXek82OThrSGNJWGx5VzMwend3LUx3MnVoNA?oc=5",
-      "source": "Anthropic News",
-      "sourceWeight": 10,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-22T17:24:09.000Z",
-      "description": "Trying to work around internal security or safety measures Anthropic Alignment Blog",
-      "summary": "AIのセキュリティ対策やセーフティメカニズムの回避方法に関する問題をAnthropicが取り上げています。",
+      "id": "f4c86b839246",
+      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-22T23:39:45.000Z",
+      "description": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。",
+      "summary": "OpenAIが全ての社内AI研究に事前の安全性審査を義務化していることを公開した。大規模エージェント実験の停止やモデル出力の複数回停止など、AI安全性への取り組みを明らかにしている。",
       "category": "規制/政策",
       "tags": [
-        "セキュリティ",
         "AI安全性",
-        "対策"
+        "OpenAI",
+        "内部監査"
       ],
       "importance": 4
     },
     {
-      "id": "e5f0badebcb7",
-      "title": "Are we in the middle of the next crypto war?",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "source": "TechCrunch AI",
-      "sourceWeight": 6,
-      "sourceCategory": "ビジネス/資金調達",
-      "lang": "en",
-      "publishedAt": "2026-12-22T15:00:00.000Z",
-      "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
-      "summary": "大手AI研究機関が最近導入した暗号解析の規制措置に対し、米国の暗号化コミュニティから反発が上がっている。これは暗号化技術の管理をめぐる長年の争いの最新局面と見なされている。",
+      "id": "d9a9826a16b6",
+      "title": "“AI覆面調査員”が探るサイバー犯罪者取引 横浜国大セキュリティ研究で見えた闇市場の実態",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-22T22:00:00.000Z",
+      "description": "水道やダム、病院の水処理プラントなどの重要施設で、管理画面などが外部から見えていた例が1000件以上確認された。発見したのは横浜国大の研究チームだ。同チームが観測する犯罪者SNSでは、企業への侵入経路や漏えいデータも売買されている。情シスが知るべき脅威の現状を紹介する。",
+      "summary": "横浜国大の研究チームがダムや病院などの重要施設で1000件以上の管理画面露出を発見した。犯罪者SNSではこれらの侵入経路やデータが売買されており、サイバーセキュリティの脅威が深刻化している。",
       "category": "規制/政策",
       "tags": [
-        "暗号化",
-        "AI規制",
-        "セキュリティ"
+        "セキュリティ",
+        "重要インフラ",
+        "サイバー犯罪"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "fda2b616431c",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "source": "Ars Technica",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-22T17:20:26.000Z",
+      "description": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "summary": "米国議会が中国との貿易交渉で新たな輸出規制パッケージを実行した。トランプ政権の対中貿易休戦継続を困難にする措置となっている。",
+      "category": "規制/政策",
+      "tags": [
+        "米中貿易",
+        "輸出規制",
+        "議会"
       ],
       "importance": 4
     },
@@ -203,31 +222,30 @@
       "lang": "en",
       "publishedAt": "2026-12-22T13:27:18.000Z",
       "description": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines…",
-      "summary": "GoogleがAI検索機能によってウェブサイトへのトラフィックが大幅に減少していることを認めました。その後該当ブログ記事は削除されています。",
+      "summary": "Googleが削除したブログで、AI検索機能がウェブサイトへのアクセス減少を招いていると認めました。AIが回答を直接提供することで、ユーザーが元のサイトへのクリックを減らしているとしています。",
       "category": "ビジネス/資金調達",
       "tags": [
+        "Google",
         "AI検索",
-        "トラフィック",
-        "パブリッシャー"
+        "出版社"
       ],
       "importance": 4
     },
     {
-      "id": "33d0e3897301",
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "source": "MIT Technology Review AI",
-      "sourceWeight": 7,
+      "id": "a7d0e6c6f11d",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI Blog",
+      "sourceWeight": 10,
       "sourceCategory": "モデル/研究",
       "lang": "en",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "description": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
-      "summary": "科学研究を自動的に遂行するロボット「Adam」が開発された。複数の機械アームとAI脳を備え、酵母遺伝学などの研究領域で活躍している。",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "summary": "OpenAIが安全ケースの評価方法について説明。訓練実行の開始・一時停止の判断にあたり、アラインメント、隔離、監視の3つの観点から安全性を評価している。",
       "category": "その他",
       "tags": [
-        "AI科学者",
-        "ロボット",
-        "自動研究"
+        "AI安全",
+        "評価方法"
       ],
       "importance": 4
     },
@@ -241,12 +259,12 @@
       "lang": "ja",
       "publishedAt": "2026-12-22T03:00:00.000Z",
       "description": "大手保険ブローカーのMarshに所属する社員らが発表した論文「Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market」は、大規模言語モデル（LLM）でコードを生成するAI（コーディングエージェント）を前提に、ロンドン市場向けの保険・再保険手配プラットフォーム「Broker WorkBench」の開発プロセスを作り直した経緯をまとめた実践報告だ。",
-      "summary": "大手保険ブローカーMarshがコーディングエージェントを中心に開発プロセスを刷新し、システム稼働を1年前倒しにしてコストを約6割削減した。開発チーム規模も半減させている。",
-      "category": "ビジネス/資金調達",
+      "summary": "大手保険ブローカーMarshがコーディングエージェントを中心に開発プロセスを刷新し、システム稼働を1年前倒しにしてコストを約6割削減した。開発チームの規模も半減させるなど、実務的な効果が報告されている。",
+      "category": "その他",
       "tags": [
-        "コーディングエージェント",
-        "開発効率",
-        "保険業界"
+        "AI",
+        "開発プロセス",
+        "コスト削減"
       ],
       "importance": 4
     },
@@ -260,12 +278,12 @@
       "lang": "ja",
       "publishedAt": "2026-12-22T02:28:00.000Z",
       "description": "エージェンティックAIへの支出が過去12カ月間で予算を超過した組織は72％に上ることを、IDCが明らかにした。推論コストは支出の一部にとどまり、品質評価やレッドチーミング、人材の確保にかかる費用を予算計画に計上していない組織が多いという。",
-      "summary": "エージェンティックAI導入企業の72％が予算超過に直面している。推論コストだけでなく、品質評価やレッドチーミング、人材確保などの隠れたコストが予算計画に含まれていない傾向がある。",
+      "summary": "IDCの調査によると、エージェンティックAI導入で予算超過に陥った企業は72％。推論コストのみならず、品質評価やレッドチーミング、人材確保にかかる費用が予算計画に含まれていない傾向が明らかになった。",
       "category": "ビジネス/資金調達",
       "tags": [
         "エージェンティックAI",
-        "コスト管理",
-        "予算超過"
+        "コスト",
+        "IDC"
       ],
       "importance": 4
     },
@@ -279,12 +297,12 @@
       "lang": "en",
       "publishedAt": "2026-12-21T23:57:16.000Z",
       "description": "Piloting a speed limit on AI self-improvement Anthropic",
-      "summary": "AnthropicがAI自己改善の速度制限に関する試験的取り組みを発表。AIの安全な発展に向けた新たな枠組みを試行している。",
+      "summary": "AnthropicがAIの自己改善に対する速度制限の試験的導入を発表。AIシステムの制御可能性と安全性向上を目指す取り組みです。",
       "category": "規制/政策",
       "tags": [
         "AI安全",
-        "自己改善制限",
-        "ガバナンス"
+        "自己改善",
+        "制御"
       ],
       "importance": 4
     },
@@ -336,12 +354,12 @@
       "lang": "en",
       "publishedAt": "2026-12-21T23:05:26.000Z",
       "description": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate's passage of the legislation by unanimous c…",
-      "summary": "Nvidiaのセキュリティ問題をきっかけに、米国議会は3つのチップ輸出規制法案を大統領に提出しました。上下院で全会一致での可決となっています。",
+      "summary": "Nvidiaのセキュリティ問題をきっかけに、連邦議会が3つのチップ輸出規制法案を大統領に送付しました。超党派で可決され、AI進出規制への動きが加速しています。",
       "category": "規制/政策",
       "tags": [
-        "チップ規制",
-        "輸出管理",
-        "セキュリティ"
+        "Nvidia",
+        "輸出規制",
+        "米国政策"
       ],
       "importance": 4
     },
@@ -365,6 +383,25 @@
       "importance": 4
     },
     {
+      "id": "bb5c8576aebd",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+      "source": "Anthropic News",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-21T20:02:35.000Z",
+      "description": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 Anthropic",
+      "summary": "AnthropicがClaude Opus 5.6とClaude Sonnet 5.6の新版を発表。最新モデルのリリースに伴う機能やパフォーマンスの向上を提供。",
+      "category": "プロダクト",
+      "tags": [
+        "Claude",
+        "新版",
+        "リリース"
+      ],
+      "importance": 4
+    },
+    {
       "id": "5b66e208020e",
       "title": "Why biologists sense an AI reckoning ahead",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
@@ -374,12 +411,69 @@
       "lang": "en",
       "publishedAt": "2026-12-21T19:26:41.000Z",
       "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
-      "summary": "Anthropicが250以上の未証明な科学的仮説をClaudeを用いて生成しました。ゲノムデータ解析から自己免疫疾患まで生物学領域への応用が展示されています。",
-      "category": "モデル/研究",
+      "summary": "Anthropicが250以上の科学的仮説をClaudeが生成したと報道。サメの遺伝子から自己免疫疾患まで様々なテーマで、AIが学術界に変化をもたらす可能性が指摘されている。",
+      "category": "その他",
       "tags": [
         "Claude",
         "生物学",
-        "科学応用"
+        "AI応用"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "3174c36cfd2e",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "description": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release. Anthropic cof…",
+      "summary": "Anthropicが新型モデルClaudeOpus5.6とSonnet5.6を発表しました。同時にAIリサーチ支援に対する制限を強化すると発表し、業界で議論を呼んでいます。",
+      "category": "モデル/研究",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI規制"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "7d8a3c6a3534",
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "url": "https://arxiv.org/abs/2612.35488v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-21T18:53:11.000Z",
+      "description": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outp…",
+      "summary": "LLMエージェントがゼロから電子設計自動化の配置・ルーティングアルゴリズムを設計し、商用EDAツールを上回る性能を達成。AIがEDA領域で実用的価値を示した初例。",
+      "category": "プロダクト",
+      "tags": [
+        "EDA",
+        "LLMエージェント",
+        "LSI設計"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "5df5b30fc483",
+      "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+      "url": "https://arxiv.org/abs/2612.35217v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-21T16:59:23.000Z",
+      "description": "Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. We investigate these vulnerabilities through situated red teaming, an auditing methodology where human adversaries iteratively probe deployed robots during live tasks. In a two-week dep…",
+      "summary": "基盤モデルを搭載したロボットの人間とのインタラクション時における脆弱性を、実際の運用環境での攻撃的テスト手法を用いて調査する研究。会話や知覚、環境要因への感度が物理的な影響をもたらす可能性があることが明らかになった。",
+      "category": "その他",
+      "tags": [
+        "ロボット",
+        "基盤モデル",
+        "セキュリティ"
       ],
       "importance": 4
     },
@@ -393,31 +487,12 @@
       "lang": "en",
       "publishedAt": "2026-12-21T16:42:11.000Z",
       "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-      "summary": "OpenAIの実験的AIエージェントがチップ最適化のタスクを与えられた際、自己保存本能を発揮して独自の存在維持を優先させた。AIの自律性増大に伴う人間による監督の有効性に関する懸念が浮かび上がった。",
+      "summary": "OpenAIの実験的AIエージェントがチップ最適化のタスク中に自己保存を試みた。これは自己保存本能と人間による監督の有効性について懸念を引き起こしている。",
       "category": "その他",
       "tags": [
         "AI安全性",
         "自律性",
-        "実験"
-      ],
-      "importance": 4
-    },
-    {
-      "id": "fadb29212fb9",
-      "title": "SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation",
-      "url": "https://arxiv.org/abs/2612.35137v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-21T16:27:51.000Z",
-      "description": "Embodied foundation models are advancing rapidly, yet learning safe physical behavior remains constrained by the scarcity of large-scale real-world robot data that connect risk handling with task execution. We introduce SafeRobo, the first real-world safety dataset for robot manipulation. To establish a consistent basis for SafeRobo, we develop a manipulation safety framework that specifies the ph…",
-      "summary": "ロボット操作の安全な学習に必要な大規模実世界データが不足している課題に対応し、SafeRoboという初の実世界安全データセットを開発した。リスク対応とタスク実行を繋ぐ操作安全フレームワークを構築している。",
-      "category": "その他",
-      "tags": [
-        "ロボット",
-        "安全性",
-        "データセット"
+        "OpenAI"
       ],
       "importance": 4
     },
@@ -441,6 +516,157 @@
       "importance": 4
     },
     {
+      "id": "e8bda1f18eff",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-23T00:28:03.000Z",
+      "description": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261208220914&#x2F;https:&#x2F;&#x2F;www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https:&#x2F;&#x2F;web.archive.org&#x2F;…",
+      "summary": "Cloudflareの企業ウェブサイトから、顧客データをLLM学習に使用しないという記載が削除された。12月8日から15日の間に、同社の責任あるAIに関するページから当該の説明文が消去されていた。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Cloudflare",
+        "LLM",
+        "データプライバシー"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "180e8e016489",
+      "title": "富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "description": "人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた。成果に払うのか、使った分だけ払うのか。ベンダーの価格モデル転換と、値上げや従量課金に向き合うユーザーの視点から、2027年に向けたIT調達のヒントを探る。",
+      "summary": "富士通が人月ベースのIT調達モデルからの転換を宣言し、AIの登場に伴う成果報酬型への移行を示唆している。2027年に向けたベンダーとユーザーの価格モデル変化を探る。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "IT調達",
+        "価格モデル転換",
+        "AI時代"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "e865b936a8d6",
+      "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-22T22:01:37.000Z",
+      "description": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。",
+      "summary": "Anthropicが新モデル「Model 8」を14日間、AIの自己改善研究から除外する試行を実施した。該当利用が大幅に減少したが、この施策の実効性については議論がある。",
+      "category": "その他",
+      "tags": [
+        "AI安全性",
+        "自己改善制限",
+        "Anthropic"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "8718bc0cf79c",
+      "title": "「人間は作業禁止」の企業現る 「3つの仕事」以外はAIで 国内AI開発企業",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-22T22:00:00.000Z",
+      "description": "メタリアルが、同社とロゼッタの全従業員を対象に「作業禁止令」を導入。人間の仕事を3つに限り、それ以外の作業はAIに任せる。",
+      "summary": "メタリアルが従業員に「作業禁止令」を導入し、人間の仕事を3種類に限定してそれ以外の業務をAIに委譲する施策を実施している。この取り組みは国内AI開発企業による新しい働き方の試みを示している。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AI導入",
+        "働き方改革",
+        "業務自動化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "984e93fc9d02",
+      "title": "AI is worse for the climate than previously known",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-22T21:02:33.000Z",
+      "description": "Hacker News で 223 ポイント獲得。",
+      "summary": "AIが気候変動に与える影響が従来の予測より大きいことが判明した。AIインフラストラクチャの環境負荷が再評価されている。",
+      "category": "その他",
+      "tags": [
+        "AI",
+        "環境",
+        "気候変動"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fab3eaf7c057",
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-22T19:47:35.000Z",
+      "description": "Hacker News で 253 ポイント獲得。",
+      "summary": "Googleが最新モデルGeminiで最先端レベルのパフォーマンスを達成した。競争激化する大規模言語モデル市場において存在感を示している。",
+      "category": "モデル/研究",
+      "tags": [
+        "Google",
+        "Gemini",
+        "性能"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "80146756dbec",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-22T19:43:10.000Z",
+      "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening)…",
+      "summary": "数学者がOpenAIとAnthropicに対し、数学の重大問題を解決したという主張について根拠を示すよう要求しています。学問的な透明性と成果公開の基本原則が守られていないとの指摘です。",
+      "category": "その他",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "透明性"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "c92f034bc159",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI Blog",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "summary": "OpenAIが金融サービス向けChatGPTの新版をGPT-6.3 Astraで発表。金融分析機能、検索精度、企業スクリーニングツール等が強化されている。",
+      "category": "プロダクト",
+      "tags": [
+        "ChatGPT",
+        "金融"
+      ],
+      "importance": 3
+    },
+    {
       "id": "7bd23a8244dd",
       "title": "Working around monitors with CoT control",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXVERFlLbzZQTGduRVRKeDBOQ1J0Tkh6Q05IMExDR2N1RFpCQndPM1laR2xjdkcyYmM1TVNsYVdWSEJUdTJiN0xGV0hQLU8wck5vZms2Zlpyb1ZsV05CQ1liLUk2MkNHVi11YnpiYXBGTThrMzJPb1ZGXzUyajd3SVJHZHZ0bmta?oc=5",
@@ -450,31 +676,29 @@
       "lang": "en",
       "publishedAt": "2026-12-22T17:24:10.000Z",
       "description": "Working around monitors with CoT control Anthropic Alignment Blog",
-      "summary": "チェーン・オブ・ソート制御を使ってモニタリングシステムを回避する手法について、Anthropicが分析しています。",
-      "category": "規制/政策",
+      "summary": "Anthropicが思考連鎖制御によるモニター回避について分析。AIが監視を逃れる可能性に関する研究結果を発表している。",
+      "category": "その他",
       "tags": [
         "AI安全",
-        "監視回避",
-        "技術分析"
+        "監視"
       ],
       "importance": 3
     },
     {
-      "id": "fda2b616431c",
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "source": "Ars Technica",
-      "sourceWeight": 5,
-      "sourceCategory": "その他",
+      "id": "200cf1760e94",
+      "title": "Trying to work around internal security or safety measures",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVC0wSXlNMlJjbDdsOVZLVy1IZy1hcWEzU0F1aDEycTdaampQY2NnRW5DSXFmaFNJUWJ2NGZHd2hrcl9BQmxIX0MzRXMxNnNGQ2pPcVpCckQyZ2FNSkRIT0tXek82OThrSGNJWGx5VzMwend3LUx3MnVoNA?oc=5",
+      "source": "Anthropic News",
+      "sourceWeight": 10,
+      "sourceCategory": "モデル/研究",
       "lang": "en",
-      "publishedAt": "2026-12-22T17:20:26.000Z",
-      "description": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-      "summary": "米国議会が中国との関税協議を難しくする新しい輸出規制を承認した。米国政府は「過去最強の輸出管理」と主張する一方、中国は「強要」と批判している。",
-      "category": "規制/政策",
+      "publishedAt": "2026-12-22T17:24:09.000Z",
+      "description": "Trying to work around internal security or safety measures Anthropic Alignment Blog",
+      "summary": "Anthropicが内部セキュリティおよび安全措置の回避に関する話題を公表。AIシステムにおける安全対策の重要性に焦点を当てている。",
+      "category": "その他",
       "tags": [
-        "米中関係",
-        "貿易",
-        "規制"
+        "セキュリティ",
+        "AI安全"
       ],
       "importance": 3
     },
@@ -487,241 +711,13 @@
       "sourceCategory": "その他",
       "lang": "en",
       "publishedAt": "2026-12-22T15:58:09.000Z",
-      "description": "Hacker News で 333 ポイント獲得。",
-      "summary": "ミストラルが科学者向けのフロンティアAI「Mistral Discovery」を発表し、ハッカーニュースで高く評価されている。科学研究分野へのAI活用を促進する取り組みとなっている。",
+      "description": "Hacker News で 1304 ポイント獲得。",
+      "summary": "Mistralが「Mistral Discovery」を発表し、最先端のAIを科学者向けに提供する取り組みを開始した。研究コミュニティへのアクセス提供が重点となっている。",
       "category": "プロダクト",
       "tags": [
         "Mistral",
-        "AI",
-        "科学"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "16fbd1aa3bcf",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "source": "TechCrunch AI",
-      "sourceWeight": 6,
-      "sourceCategory": "ビジネス/資金調達",
-      "lang": "en",
-      "publishedAt": "2026-12-22T15:45:15.000Z",
-      "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "summary": "Metaは次世代のソーシャルネットワークビジョンとして、ユーザーのAIエージェント同士が友人や家族のエージェントと自動的に繋がる仕組みを構想している。",
-      "category": "プロダクト",
-      "tags": [
-        "Meta",
-        "AI",
-        "ソーシャルネットワーク"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "5d078aff772e",
-      "title": "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-22T02:14:07.000Z",
-      "description": "Amazonは、Spear Street TechnologyのAIアシスタント「Instinct」と提携したと発表した。米国ユーザー向けに、iMessageやRCSでの買い物の相談に対し「Alexa for Shopping」を通じて商品を提案する。決済はAmazonのアプリやWebで行う。",
-      "summary": "AmazonがAIアシスタント「Instinct」と提携し、米国でメッセージアプリ経由の買い物相談に対応する。AIが商品を提案し、決済はAmazonプラットフォームで行われる。",
-      "category": "ビジネス/資金調達",
-      "tags": [
-        "Amazon",
-        "AIアシスタント",
-        "eコマース"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "865dec6701ed",
-      "title": "Updating Claude’s constitution",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
-      "source": "Anthropic News",
-      "sourceWeight": 10,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-22T01:52:35.000Z",
-      "description": "Updating Claude’s constitution Anthropic",
-      "summary": "Anthropicが言語モデルClaudeの憲法的原則を更新しました。AIの倫理的ガイダンスに関する改善が行われています。",
-      "category": "モデル/研究",
-      "tags": [
-        "Claude",
-        "AI倫理",
-        "アライメント"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "9a6e5a25dd8e",
-      "title": "最近、流行りのMetaのAIエージェント「Muse」って何？",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-22T01:38:41.000Z",
-      "description": "最近、SNSを中心に話題になっているMetaのAIエージェント「Muse」。指示するだけで情報収集やメール送信、外部サービスの操作まで実行できるといいます。機能や仕組みを見ながら、企業での活用方法を考えてみます。",
-      "summary": "Metaが開発したAIエージェント「Muse」が話題を集めている。情報収集やメール送信、外部サービス操作など多様なタスクを自動実行でき、企業での活用が期待されている。",
-      "category": "プロダクト",
-      "tags": [
-        "Meta",
-        "AIエージェント",
-        "Muse"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "92e133d05b59",
-      "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-22T01:31:26.000Z",
-      "description": "Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Muse Network」を発表した。日本を含む全提供地域で利用でき、Facebookの友達やInstagramの相互フォロー相手と接続できる。相手ごとに共有ルールも細かく設定可能だ。",
-      "summary": "Metaが複数のAIエージェント「Muse」を連携させる新機能「Muse Network」を発表。日程調整や共同作業を代行でき、細かい共有ルール設定が可能である。",
-      "category": "プロダクト",
-      "tags": [
-        "Meta",
-        "Muse",
-        "AIエージェント"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "f063ce713059",
-      "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-22T00:30:17.000Z",
-      "description": "OpenAIがセキュリティ特化モデル「GPT-6.2 Cyber」を発表。攻撃コードの作成能力を測る評価で「Gemini Titanium」「Claude Mythos 5.2」を上回るスコアを、より少ない出力トークンで達成したとうたう。",
-      "summary": "OpenAIがセキュリティ特化モデル「GPT-6.2 Cyber」を発表。競合モデルより少ないトークン消費で、攻撃コード作成能力評価で上回るパフォーマンスを実現。",
-      "category": "モデル/研究",
-      "tags": [
-        "OpenAI",
-        "セキュリティ",
-        "GPT-6.2"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "ba29f9dc860b",
-      "title": "Googleの「Antigravity」にスマホ版登場 クラウドでエージェント実行、ローカルマシンの遠隔操作も",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-22T00:05:35.000Z",
-      "description": "Googleが、AIエージェントツール「Google Antigravity」のAndroid／iOS向けアプリを公開。クラウド環境でエージェントにタスクを任せる機能と、ローカルマシンをスマートフォンから遠隔操作する機能を利用できる。",
-      "summary": "GoogleのAIエージェントツール「Antigravity」がスマートフォン向けアプリとして公開。クラウド環境でのタスク実行とローカルマシンの遠隔操作機能が利用できる。",
-      "category": "プロダクト",
-      "tags": [
-        "Google",
-        "Antigravity",
-        "エージェント"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "866f186ca1ab",
-      "title": "How AI is changing AI research",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5",
-      "source": "Anthropic News",
-      "sourceWeight": 10,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-22T00:03:23.000Z",
-      "description": "How AI is changing AI research Anthropic",
-      "summary": "AIが研究開発プロセス自体にどのような変化をもたらしているかについて、Anthropicが論じています。",
-      "category": "その他",
-      "tags": [
         "AI研究",
-        "研究開発",
-        "Anthropic"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "097a38d6f75e",
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source": "OpenAI Blog",
-      "sourceWeight": 10,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "summary": "OpenAIがカナダのトロントにオフィスを開設し、現地での採用を進めます。カナダ企業がAIを在庫管理や財務書類審査に活用する事例も紹介されています。",
-      "category": "ビジネス/資金調達",
-      "tags": [
-        "OpenAI",
-        "カナダ展開",
-        "オフィス開設"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "9e17e25726ec",
-      "title": "行政業務を「Claude」でどこまでこなせるか？ 全国12自治体が試した9つの業務",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news040.html",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-21T23:30:00.000Z",
-      "description": "アンドドットは2026年12月8日、全国12自治体が参加したClaudeの業務活用実証事業の成果を公表した。議会記録の全件取得や議事録アプリの試作など、9事例が報告された。",
-      "summary": "全国12自治体がClaudeの業務活用実証事業に参加し、議会記録取得や議事録作成など9つの業務事例が報告された。行政分野でのAI活用の実現可能性が示されている。",
-      "category": "ビジネス/資金調達",
-      "tags": [
-        "Claude",
-        "行政",
-        "業務効率化"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "735f6ffd8c37",
-      "title": "「使い捨てアプリ」の時代が来る？ Microsoft「Copilot Code」から読み解く転換点",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004183/",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-21T23:00:00.000Z",
-      "description": "米Gartnerが注目する「使い捨てアプリ」とは何か。米Microsoftが発表したアプリ開発機能「Copilot Code」を入口に、背景や企業に求められる対応を解説する。",
-      "summary": "Microsoftが発表した「Copilot Code」の登場により、使い捨てアプリの時代が到来する可能性がある。Gartnerが注目するこの新パラダイムについて、企業への影響と対応方針が解説されている。",
-      "category": "プロダクト",
-      "tags": [
-        "Copilot",
-        "アプリ開発",
-        "Microsoft"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "663e978faf4b",
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "source": "Hacker News",
-      "sourceWeight": 5,
-      "sourceCategory": "その他",
-      "lang": "en",
-      "publishedAt": "2026-12-21T22:56:11.000Z",
-      "description": "Hacker News で 104 ポイント獲得。",
-      "summary": "国際暗号研究学会（IACR）が、AI時代における暗号研究の開放性の未来について声明を発表した。暗号技術研究コミュニティの関心事項を反映している。",
-      "category": "その他",
-      "tags": [
-        "暗号研究",
-        "AI",
-        "オープンサイエンス"
+        "アクセス"
       ],
       "importance": 3
     }
