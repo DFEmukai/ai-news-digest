@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-26T16:09:54.029Z",
+  "count": 5,
+  "stats": {
+    "fetched": 5,
+    "afterDedupe": 5,
+    "published": 5,
+    "removedByUrl": 0,
+    "removedByTitle": 0,
+    "failedSources": [
+      {
+        "name": "Google DeepMind",
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "name": "VentureBeat AI",
+        "error": "Status code 429"
+      }
+    ],
+    "emptySources": [],
+    "absentFromDigest": [
+      "Anthropic News",
+      "OpenAI Blog",
+      "Google AI Blog",
+      "Google DeepMind",
+      "Meta AI",
+      "Hugging Face Blog",
+      "VentureBeat AI",
+      "MIT Technology Review AI",
+      "Ars Technica",
+      "Publickey",
+      "arXiv cs.AI"
+    ],
+    "summarized": 5,
+    "summaryFailures": 0,
+    "sources": [
+      {
+        "name": "Anthropic News",
+        "weight": 10,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 314
+      },
+      {
+        "name": "OpenAI Blog",
+        "weight": 10,
+        "itemsInFeed": 1492,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 262
+      },
+      {
+        "name": "Google AI Blog",
+        "weight": 9,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 623
+      },
+      {
+        "name": "Google DeepMind",
+        "weight": 9,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f",
+        "durationMs": 269
+      },
+      {
+        "name": "Meta AI",
+        "weight": 8,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 446
+      },
+      {
+        "name": "Hugging Face Blog",
+        "weight": 7,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 266
+      },
+      {
+        "name": "TechCrunch AI",
+        "weight": 6,
+        "itemsInFeed": 20,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 322
+      },
+      {
+        "name": "VentureBeat AI",
+        "weight": 5,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Status code 429",
+        "durationMs": 382
+      },
+      {
+        "name": "The Verge AI",
+        "weight": 6,
+        "itemsInFeed": 10,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 317
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "weight": 7,
+        "itemsInFeed": 10,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 360
+      },
+      {
+        "name": "Ars Technica",
+        "weight": 5,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 504
+      },
+      {
+        "name": "ITmedia AI+",
+        "weight": 7,
+        "itemsInFeed": 20,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 1124
+      },
+      {
+        "name": "Publickey",
+        "weight": 6,
+        "itemsInFeed": 15,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 576
+      },
+      {
+        "name": "arXiv cs.AI",
+        "weight": 4,
+        "itemsInFeed": 60,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 619
+      },
+      {
+        "name": "Hacker News",
+        "weight": 5,
+        "itemsInFeed": 100,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 878
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "3d153afb50e5",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "summary": "AI研究者が開発速度と安全性のバランスを理由に業界を離れる動きが増加している。規制強化への推進力となり、今後の開発競争に影響を与える可能性がある。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全性",
+        "研究者離脱",
+        "規制"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "ab567d912239",
+      "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-25T23:00:00.000Z",
+      "description": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+      "summary": "AIエージェント導入企業の多くが人間による過剰な承認プロセスに直面し、ROI向上を阻害されている。強いリターンを生む組織に共通する5つの取り組みが紹介されている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AIエージェント",
+        "ROI",
+        "ワークフロー最適化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "bcbc0761d22e",
+      "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-25T22:00:00.000Z",
+      "description": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。",
+      "summary": "NEC社長がフィジカルAIと企業の事業転換を語った。顔認証技術と自社での実装を軸に、AI・DX事業で1兆円を目指す戦略と実現への課題について述べている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "フィジカルAI",
+        "顔認証",
+        "NEC"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5559aabe3bc2",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-25T15:34:21.000Z",
+      "description": "Just read through Anthropic’s privacy policy https:&#x2F;&#x2F;www.anthropic.com&#x2F;legal&#x2F;privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environme…",
+      "summary": "Anthropicのプライバシーポリシーに関して、オプトアウト後のユーザーデータの利用方法が不明確であるという質問が提起されている。",
+      "category": "規制/政策",
+      "tags": [
+        "プライバシー",
+        "Anthropic",
+        "利用規約"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "6039f96706e0",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper…",
+      "summary": "Nvidia創業者ジェンセン・フアンの復帰に関する評論。ボード決定と創業者神話の側面について議論している。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Nvidia",
+        "ジェンセン・フアン",
+        "経営"
+      ],
+      "importance": 2
+    }
+  ]
+}
