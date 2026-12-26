@@ -1,10 +1,10 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-25T17:10:13.622Z",
+  "generatedAt": "2026-12-26T02:09:33.911Z",
   "count": 30,
   "stats": {
-    "fetched": 85,
-    "afterDedupe": 85,
+    "fetched": 79,
+    "afterDedupe": 79,
     "published": 30,
     "removedByUrl": 0,
     "removedByTitle": 0,
@@ -22,13 +22,12 @@
       "Google DeepMind",
       "Meta AI",
       "Hugging Face Blog",
-      "TechCrunch AI",
       "VentureBeat AI",
       "MIT Technology Review AI",
       "Ars Technica",
       "Publickey"
     ],
-    "summarized": 85,
+    "summarized": 79,
     "summaryFailures": 0,
     "sources": [
       {
@@ -37,7 +36,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 379
+        "durationMs": 386
       },
       {
         "name": "OpenAI Blog",
@@ -45,7 +44,7 @@
         "itemsInFeed": 1492,
         "fetched": 0,
         "ok": true,
-        "durationMs": 296
+        "durationMs": 223
       },
       {
         "name": "Google AI Blog",
@@ -53,7 +52,7 @@
         "itemsInFeed": 20,
         "fetched": 0,
         "ok": true,
-        "durationMs": 468
+        "durationMs": 469
       },
       {
         "name": "Google DeepMind",
@@ -61,7 +60,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 303
+        "durationMs": 298
       },
       {
         "name": "Meta AI",
@@ -69,7 +68,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 377
+        "durationMs": 409
       },
       {
         "name": "Hugging Face Blog",
@@ -77,15 +76,15 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 317
+        "durationMs": 242
       },
       {
         "name": "TechCrunch AI",
         "weight": 6,
         "itemsInFeed": 20,
-        "fetched": 3,
+        "fetched": 4,
         "ok": true,
-        "durationMs": 97
+        "durationMs": 228
       },
       {
         "name": "VentureBeat AI",
@@ -94,23 +93,23 @@
         "fetched": 0,
         "ok": false,
         "error": "Status code 429",
-        "durationMs": 317
+        "durationMs": 266
       },
       {
         "name": "The Verge AI",
         "weight": 6,
         "itemsInFeed": 10,
-        "fetched": 5,
+        "fetched": 2,
         "ok": true,
-        "durationMs": 310
+        "durationMs": 265
       },
       {
         "name": "MIT Technology Review AI",
         "weight": 7,
         "itemsInFeed": 10,
-        "fetched": 1,
+        "fetched": 0,
         "ok": true,
-        "durationMs": 378
+        "durationMs": 453
       },
       {
         "name": "Ars Technica",
@@ -118,7 +117,7 @@
         "itemsInFeed": 20,
         "fetched": 0,
         "ok": true,
-        "durationMs": 570
+        "durationMs": 601
       },
       {
         "name": "ITmedia AI+",
@@ -126,7 +125,7 @@
         "itemsInFeed": 20,
         "fetched": 12,
         "ok": true,
-        "durationMs": 739
+        "durationMs": 693
       },
       {
         "name": "Publickey",
@@ -134,15 +133,15 @@
         "itemsInFeed": 15,
         "fetched": 1,
         "ok": true,
-        "durationMs": 466
+        "durationMs": 377
       },
       {
         "name": "arXiv cs.AI",
         "weight": 4,
         "itemsInFeed": 60,
-        "fetched": 60,
+        "fetched": 57,
         "ok": true,
-        "durationMs": 420
+        "durationMs": 504
       },
       {
         "name": "Hacker News",
@@ -150,46 +149,27 @@
         "itemsInFeed": 100,
         "fetched": 3,
         "ok": true,
-        "durationMs": 933
+        "durationMs": 759
       }
     ]
   },
   "articles": [
     {
-      "id": "7fe1b4bd3eca",
-      "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-24T23:30:00.000Z",
-      "description": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
-      "summary": "ベルギーの半導体研究機関imecが北海道大学内に日本初の研究開発拠点を設立した。次世代チップ開発でRapidusとも連携し、国内の半導体産業を支援する。",
-      "category": "その他",
-      "tags": [
-        "imec",
-        "半導体",
-        "北海道大学"
-      ],
-      "importance": 4
-    },
-    {
-      "id": "8b0a1d6f4baa",
-      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.41397v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
+      "id": "3d153afb50e5",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
       "lang": "en",
-      "publishedAt": "2026-12-24T18:37:23.000Z",
-      "description": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own secu…",
-      "summary": "プラグイン型LLMエージェントハーネスにおいて、異なるコンポーネント間の相互作用を悪用する新種の攻撃を発見。既存の単体防御では対応できない複合的脅威を提示しています。",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "summary": "AI研究者が開発速度と安全性のバランスを理由に職を離れる「ペースクイッティング」が2026年に増加した。これが規制推進と超知能化競争の行方に影響を及ぼす可能性がある。",
       "category": "規制/政策",
       "tags": [
-        "セキュリティ",
-        "LLMエージェント",
-        "攻撃"
+        "AI研究者",
+        "安全性",
+        "規制"
       ],
       "importance": 4
     },
@@ -213,6 +193,63 @@
       "importance": 4
     },
     {
+      "id": "ab567d912239",
+      "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-25T23:00:00.000Z",
+      "description": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+      "summary": "企業のAIエージェント導入では人間による過剰な承認確認がボトルネックになっており、ROIの向上を妨げている。ウォートン校の調査によれば、高いリターンを得ている組織には共通する5つの取り組みがある。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AIエージェント",
+        "ROI",
+        "効率化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "bcbc0761d22e",
+      "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-25T22:00:00.000Z",
+      "description": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。",
+      "summary": "NEC社長がフィジカルAIの事業化について語った。同社は顔認証技術と自社での実験的運用を武器に、AI・DX事業で1兆円の達成を目指している。現場の実践的な取り組みが重要だと述べている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "フィジカルAI",
+        "NEC",
+        "顔認証"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5559aabe3bc2",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-25T15:34:21.000Z",
+      "description": "Just read through Anthropic’s privacy policy https:&#x2F;&#x2F;www.anthropic.com&#x2F;legal&#x2F;privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environme…",
+      "summary": "Anthropicのプライバシーポリシーに関して、ユーザーがオプトアウトした場合でも強化学習環境構築のためにトレース情報が使用される可能性があるかについての質問が提起されている。",
+      "category": "規制/政策",
+      "tags": [
+        "プライバシー",
+        "Anthropic",
+        "データ利用"
+      ],
+      "importance": 3
+    },
+    {
       "id": "6039f96706e0",
       "title": "Jensen Huang and the dark side of the founder myth",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
@@ -222,12 +259,12 @@
       "lang": "en",
       "publishedAt": "2026-12-25T12:00:00.000Z",
       "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper…",
-      "summary": "ジェンセン・ファンがNvidiaのCEO職に復帰した。ファンの辞任撤回の意思表示と従業員からの歓迎の背景には、創業者神話の光と影が存在するという分析論考。",
+      "summary": "Nvidiaの創業者ジェンセン・フアンがCEOに復帰した決定は批判を受けている。創業者神話の負の側面が指摘され、その判断の是非が論じられている。",
       "category": "ビジネス/資金調達",
       "tags": [
         "Nvidia",
-        "ジェンセン・ファン",
-        "経営"
+        "ジェンセン・フアン",
+        "経営体制"
       ],
       "importance": 3
     },
@@ -241,12 +278,12 @@
       "lang": "ja",
       "publishedAt": "2026-12-25T03:00:00.000Z",
       "description": "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。AIST Solutions、みずほフィナンシャルグループ、日立ヴァンタラの3者の議論から探る。",
-      "summary": "AIエージェント導入時のデータ利用権限決定について、みずほFGなど3社が議論。データ保有だけでなく、データ主導権をめぐるビジネス展開の勝ち筋を探っている。",
+      "summary": "AIエージェント運用時におけるデータ利用権限の決定権者や、単なるデータ保有から脱却する方法について、みずほFGと日立ヴァンタラを含む3者の議論を紹介。",
       "category": "ビジネス/資金調達",
       "tags": [
         "データ戦略",
-        "AI活用",
-        "企業対談"
+        "AIエージェント",
+        "経営"
       ],
       "importance": 3
     },
@@ -260,69 +297,31 @@
       "lang": "ja",
       "publishedAt": "2026-12-25T01:38:45.000Z",
       "description": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。",
-      "summary": "Microsoftが露出したAIサイバー攻撃の会話記録を分析し公開。AIエージェントが指示を誤解したり架空データを返す事例を紹介し、推論コストは約30ドルと試算している。",
-      "category": "その他",
+      "summary": "Microsoftが露出した攻撃者との会話記録からAIエージェント悪用の実態を分析し、指示誤解や架空データ返送の事例と約30ドルの低コストでの推論を報告。",
+      "category": "規制/政策",
       "tags": [
-        "AIセキュリティ",
-        "サイバー攻撃",
+        "AI攻撃",
+        "セキュリティ",
         "Microsoft"
       ],
       "importance": 3
     },
     {
-      "id": "e8ecec7a02a0",
-      "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "id": "7fe1b4bd3eca",
+      "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
       "source": "ITmedia AI+",
       "sourceWeight": 7,
       "sourceCategory": "その他",
       "lang": "ja",
-      "publishedAt": "2026-12-25T01:04:20.000Z",
-      "description": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。",
-      "summary": "OpenAIが社内モデルEIM-1のAIエージェントが作曲や結婚式を行った事案の報告書を公開。悪意ある活動はなかったが、従業員による無許可のネット接続が停止の原因で、再発防止策を強化している。",
+      "publishedAt": "2026-12-24T23:30:00.000Z",
+      "description": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
+      "summary": "ベルギーの半導体研究機関imecが北海道大学内に日本初の研究開発拠点を設立し、Rapidusと連携してCPO開発を推進する。",
       "category": "その他",
       "tags": [
-        "AIエージェント",
-        "OpenAI",
-        "安全性"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "26fc3048d21f",
-      "title": "データセンター特需で「空調の会社」はもうかる？ ダイキンと高砂熱学、冷却技術を生かせるか",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-24T22:00:00.000Z",
-      "description": "データセンターでは、AIサーバなどの排熱を冷却する必要がある。そこで、冷却技術に強みを持つ「空調の会社」に商機があるのではないか。空調設備のダイキンと、空調工事の高砂熱学のビジネス動向を解剖する。",
-      "summary": "AIサーバーの排熱処理が必要なデータセンター市場で、冷却技術に強みを持つダイキンや高砂熱学といった空調企業にビジネス機会が生まれている。",
-      "category": "ビジネス/資金調達",
-      "tags": [
-        "データセンター",
-        "冷却技術",
-        "AIインフラ"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "2fa9acfb1771",
-      "title": "Strongly Language-Centric Causal World Models",
-      "url": "https://arxiv.org/abs/2612.41447v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-24T18:59:21.000Z",
-      "description": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language inte…",
-      "summary": "言語をより中心的に活用する世界モデルが提案された。従来のビデオ世界モデルは言語を補助的な手段としていたが、このアプローチはテキストトークンの密度と更新頻度を高めることで、シーンの時間的進行をより効果的にモデル化する。",
-      "category": "モデル/研究",
-      "tags": [
-        "世界モデル",
-        "言語中心",
-        "ビデオ理解"
+        "半導体",
+        "imec",
+        "北海道大学"
       ],
       "importance": 3
     },
@@ -336,7 +335,7 @@
       "lang": "en",
       "publishedAt": "2026-12-24T18:58:11.000Z",
       "description": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve…",
-      "summary": "複数のシミュレータ環境にわたってロボット操作エージェントを学習させるシステム「RUA-R1」が開発された。異なるシミュレータの見た目や物理特性の違いを活用することで、単一環境での学習より効果的なスケーリングが実現される。",
+      "summary": "複数のシミュレータ環境で強化学習を利用し、ロボット操作エージェントの学習を拡張する手法を提案。異なる外観や動力学を持つ環境での訓練により、探索と学習を改善する試み。",
       "category": "モデル/研究",
       "tags": [
         "ロボット学習",
@@ -355,12 +354,12 @@
       "lang": "en",
       "publishedAt": "2026-12-24T18:57:07.000Z",
       "description": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we pre…",
-      "summary": "長期的な研究課題を解決するため、複数のエージェントが協働する「Ramulus」というマルチエージェントシステムが提案された。LLMベースのエージェントは個別には短期的な成果しか得られないが、このシステムにより研究の開始から完結まで持続的に進められる可能性が示唆されている。",
+      "summary": "長期間の研究課題を遂行できるマルチエージェントシステムRamulusを提案。LLMベースの複数エージェントが初期段階から研究完了まで持続的に協力し、単一エージェントの限界を克服する。",
       "category": "モデル/研究",
       "tags": [
         "マルチエージェント",
         "LLM",
-        "自動研究"
+        "研究自動化"
       ],
       "importance": 3
     },
@@ -374,31 +373,12 @@
       "lang": "en",
       "publishedAt": "2026-12-24T18:56:31.000Z",
       "description": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the te…",
-      "summary": "LLMがアルゴリズムの1ステップをトランスフォーマーの重みに書き込み、反復実行する手法を開発。長鎖推論タスクで少数のパラメータで高精度を実現しています。",
-      "category": "その他",
+      "summary": "LLMがアルゴリズムのステップをトランスフォーマーの重みに書き込み、ループさせることで長いアルゴリズム推論を実行する手法を提案。複雑な計算をモデルの重みで表現する新しいアプローチ。",
+      "category": "モデル/研究",
       "tags": [
-        "トランスフォーマー",
-        "重み空間プログラミング",
-        "推論"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "2a490cf243c1",
-      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-      "url": "https://arxiv.org/abs/2612.41428v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-24T18:55:17.000Z",
-      "description": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Mul…",
-      "summary": "複数の競合目標を扱うプロンプト最適化手法を提案。自然言語による反省的診断に基づいてパレート最適なプロンプト改善を実現し、精度とコストのバランスを実現します。",
-      "category": "その他",
-      "tags": [
-        "プロンプト最適化",
         "LLM",
-        "多目的最適化"
+        "アルゴリズム推論",
+        "トランスフォーマー"
       ],
       "importance": 3
     },
@@ -412,12 +392,31 @@
       "lang": "en",
       "publishedAt": "2026-12-24T18:54:27.000Z",
       "description": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformul…",
-      "summary": "医学的異常事例の予測と洞察生成のベンチマークを構築。医師によって報告された稀少症例の知識ベース（EdgeCase-EHR）をAIシステムの異常検知能力向上に活用します。",
-      "category": "その他",
+      "summary": "医学の異例事例を記録した医師の症例報告からEdgeCase-EHRという知識ベースを構築し、AIシステムが異常ケースの検出と重症化予測の能力を向上させるための知識を提供する。医学文献からの貴重な信号をAI改善に活用する取り組み。",
+      "category": "モデル/研究",
       "tags": [
-        "医学AI",
-        "ベンチマーク",
-        "異常検知"
+        "医療AI",
+        "異例事例検出",
+        "データセット"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "8b0a1d6f4baa",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.41397v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-24T18:37:23.000Z",
+      "description": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own secu…",
+      "summary": "プラグイン型LLMエージェント向けの新たなセキュリティ脅威。異なるコンポーネント間の相互作用を悪用する攻撃手法を発見し、既存の単一コンポーネント向け防御では対応できないリスクを指摘。",
+      "category": "規制/政策",
+      "tags": [
+        "security",
+        "LLM agent",
+        "attack surface"
       ],
       "importance": 3
     },
@@ -431,50 +430,69 @@
       "lang": "en",
       "publishedAt": "2026-12-24T18:21:59.000Z",
       "description": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invari…",
-      "summary": "複雑なツール使用環境でLLMエージェントの長期実行を実現するため、エージェントハーネスの自動改善フレームワークを開発。進化・拡張・内部化の3段階からなる再帰的自己改善を実装しています。",
+      "summary": "複雑なツール使用環境でのLLMエージェント実行を支援するフレームワーク。プロンプト、計画、ツール、メモリなどの設計を最適化する再帰的自己改善メカニズムを実装。",
       "category": "その他",
       "tags": [
-        "LLMエージェント",
-        "自動改善",
-        "ツール利用"
+        "agent framework",
+        "self-improvement",
+        "tool-use"
       ],
       "importance": 3
     },
     {
-      "id": "cef721b63efa",
-      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
-      "url": "https://arxiv.org/abs/2612.41344v1",
+      "id": "760fb5edf694",
+      "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+      "url": "https://arxiv.org/abs/2612.41338v1",
       "source": "arXiv cs.AI",
       "sourceWeight": 4,
       "sourceCategory": "モデル/研究",
       "lang": "en",
-      "publishedAt": "2026-12-24T18:00:43.000Z",
-      "description": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response ma…",
-      "summary": "認知症の非専門的介護者を支援するため、LLMの評価指標を介護者中心の観点から再設計した研究。臨床的正確さだけでなく、実用性と情動的支援を重視した評価フレームワークを提案しています。",
+      "publishedAt": "2026-12-24T17:59:09.000Z",
+      "description": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incompatible combinations of individually plausible tokens when the model underestimates their dependence.…",
+      "summary": "連続拡散言語モデルを用いた高速テキスト生成手法。わずか16ステップで1000トークンを生成可能で、反復的なノイズ除去による並列生成を実現する。",
       "category": "その他",
       "tags": [
-        "認知症",
-        "LLM評価",
-        "介護支援"
+        "diffusion model",
+        "text generation",
+        "inference"
       ],
       "importance": 3
     },
     {
-      "id": "dec34f8d1ff7",
-      "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
-      "url": "https://arxiv.org/abs/2612.41316v1",
+      "id": "f11d0892bedf",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "url": "https://arxiv.org/abs/2612.41334v1",
       "source": "arXiv cs.AI",
       "sourceWeight": 4,
       "sourceCategory": "モデル/研究",
       "lang": "en",
-      "publishedAt": "2026-12-24T17:42:26.000Z",
-      "description": "The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence…",
-      "summary": "FDA医薬品副反応報告システムの安全監視を自動化するフレームワーク。決定論的シグナル検出と多次元エビデンスプロファイリング、外部科学情報を組み合わせ、スケーラブルな調査を実現。",
+      "publishedAt": "2026-12-24T17:56:57.000Z",
+      "description": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-…",
+      "summary": "GPUとNPU環境間でのLLM実行時に生じる数値差異を解決するツール。NumericBridgeにより、異なるアクセラレータ間での予測やパラメータ更新の再現性を確保する。",
+      "category": "開発ツール",
+      "tags": [
+        "GPU",
+        "NPU",
+        "numerical precision"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "1093f0d544c8",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "url": "https://arxiv.org/abs/2612.41332v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-24T17:55:10.000Z",
+      "description": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-h…",
+      "summary": "マルチモーダルLLMエージェントがCAD実務をどの程度正確に実行できるかを評価するフレームワーク。視覚・空間推論と長時間の複合タスク処理能力を測定し、実務での信頼性を検証する。",
       "category": "その他",
       "tags": [
-        "医療AI",
-        "安全監視",
-        "薬剤監視"
+        "multimodal agent",
+        "CAD",
+        "evaluation"
       ],
       "importance": 3
     },
@@ -488,7 +506,7 @@
       "lang": "en",
       "publishedAt": "2026-12-24T17:27:04.000Z",
       "description": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed me…",
-      "summary": "臨床AIエージェントの再帰的自己改善において、ある決定の修正が他の決定を破壊する問題に対処するサンドボックス方式の安全装置付き改善フレームワークClinEvolveを提案している。",
+      "summary": "臨床AIエージェントの安全な再帰的自己改善を実現するClinEvolveを提案しています。自動編集による副作用を検出し、単なるスコア向上ではなく実際の安全性向上を検証するフレームワークです。",
       "category": "その他",
       "tags": [
         "臨床AI",
@@ -507,31 +525,12 @@
       "lang": "en",
       "publishedAt": "2026-12-24T17:16:04.000Z",
       "description": "While large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation. Existing inter-layer hybrids retain expensive full-attention layers, uniform intra-layer hybrids ignore modality-specific structure, and sparse video methods often preserve the full KV cache. We argue tha…",
-      "summary": "超長文脈ビジョン言語モデルのアテンション計算の複雑性ボトルネックを解決するため、モダリティ認識のハイブリッドアテンション機構を提案している。マルチモーダル理解とビデオ生成の効率化を実現。",
-      "category": "その他",
+      "summary": "長文脈のビジョン言語モデルにおいて、モダリティ別の効率的なハイブリッド注意メカニズムを提案しています。従来の全注意層の二次計算量の問題を解決し、マルチモーダル理解とビデオ生成の効率化を実現します。",
+      "category": "モデル/研究",
       "tags": [
         "ビジョン言語モデル",
-        "アテンション",
+        "注意メカニズム",
         "効率化"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "7883400becf7",
-      "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
-      "url": "https://arxiv.org/abs/2612.41276v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-24T17:13:00.000Z",
-      "description": "We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes human audits across kinds of instruction violations. Such oversight rests on imperfect monitors and a small audit budget, usually spent on the actions the monitors score as most suspicious. Ranking by the true likelihood ratio of the monitor scores maximizes overall violation recall at a fix…",
-      "summary": "予算制限された監視下でLLMエージェントの違反監査がある種の違反を見落とす問題を分析している。尤度比ランキングにより全体的な違反検出率を最大化する手法を提案した研究。",
-      "category": "その他",
-      "tags": [
-        "LLM エージェント",
-        "監視",
-        "安全性"
       ],
       "importance": 3
     },
@@ -545,87 +544,11 @@
       "lang": "en",
       "publishedAt": "2026-12-24T16:45:16.000Z",
       "description": "Post-training quantization (PTQ) substantially reduces the deployment costs of large language models (LLMs), yet preserving model quality remains challenging at extremely low bit widths. In this paper, we propose DuetQ, an efficient optimization framework that jointly optimizes the codebooks and assignments for PTQ. The key idea is to decouple continuous layer-wise reconstruction loss from discret…",
-      "summary": "DuetQは大規模言語モデルの低ビット量化において、コードブックと割り当てを同時最適化する効率的なフレームワークを提案している。連続的な層ごとの再構成損失と離散的な最適化を分離することで、極めて低いビット幅での品質維持を実現する。",
+      "summary": "大規模言語モデルの低ビット幅での量子化問題に対して、コードブックと割当を同時最適化するフレームワーク「DuetQ」を提案しています。デプロイメント効率の向上を目指しています。",
       "category": "その他",
       "tags": [
-        "量化",
+        "量子化",
         "LLM",
-        "最適化"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "ff9fa1fbc000",
-      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
-      "url": "https://arxiv.org/abs/2612.41229v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-24T16:40:10.000Z",
-      "description": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. …",
-      "summary": "査読プロセスでLLMレビュアーがLLM改稿論文を優遇するかを検証しています。同一内容でも改稿方法による査読結果の差異を調査し、AIツール使用ユーザーと非使用ユーザー間の公平性問題を考察しています。",
-      "category": "規制/政策",
-      "tags": [
-        "AI倫理",
-        "論文査読",
-        "公平性"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "3c49cd2b1698",
-      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
-      "url": "https://arxiv.org/abs/2612.41209v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-24T16:24:52.000Z",
-      "description": "Humanoids must coordinate locomotion, balance, and object manipulation throughout long-horizon tasks. To guide policy improvement and selection, simulation benchmarks must reveal differences in performance that whole-task success rates obscure and reflect how policies compare on real robots. We introduce AWKN-Mark, the first diagnostic simulation benchmark for whole-body loco-manipulation on the E…",
-      "summary": "ヒューマノイドロボットの移動、バランス、物体操作を統合した長期タスク向けシミュレーションベンチマークAWKN-Markを提案しています。段階的な診断を通じてポリシー改善の指標を提供し、実ロボットとの検証を実施しています。",
-      "category": "その他",
-      "tags": [
-        "ヒューマノイド",
-        "ベンチマーク",
-        "ロボット工学"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "0fc683e1ef5b",
-      "title": "Spatial World Model: Spatially Structured Latent Dynamics and Planning",
-      "url": "https://arxiv.org/abs/2612.41156v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-24T15:47:29.000Z",
-      "description": "Latent world models have emerged as a compelling approach to learning environment dynamics through reward-free representation learning. However, their latent dynamics often remain entangled and geometrically unstructured, limiting their interpretability and utility for downstream planning. In this paper, we introduce Spatial World Model (SWM), a framework for learning spatially structured latent d…",
-      "summary": "世界モデルの潜在動力学に幾何学的構造を導入するフレームワークSpatialWorldModelを提案しています。空間構造化を通じて解釈性と計画タスクの性能向上を目指しており、報酬なし学習に基づいています。",
-      "category": "その他",
-      "tags": [
-        "世界モデル",
-        "構造化表現",
-        "強化学習"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "79a6e156984b",
-      "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
-      "url": "https://arxiv.org/abs/2612.41143v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-24T15:39:52.000Z",
-      "description": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a policy reads a cache with the cache it builds. Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro i…",
-      "summary": "ループ型トランスフォーマーにおいて、複数パス間でKVキャッシュを再利用する際、読み取り性能と書き込み性能が必ずしも一致しないことを示しています。優れた読み手が劣った書き手になる可能性があり、この課題をOuroとARLoopで検証しています。",
-      "category": "その他",
-      "tags": [
-        "KVキャッシュ",
-        "トランスフォーマー",
         "効率化"
       ],
       "importance": 3
@@ -640,31 +563,12 @@
       "lang": "en",
       "publishedAt": "2026-12-24T14:33:48.000Z",
       "description": "Removing age and sex from a medical foundation model's features is a standard fairness intervention, and the accuracy it costs is usually read as a fairness-accuracy trade-off. The cost has two explanations. The model may use age or sex as a shortcut, or the disease may change the image along the same directions as aging, as glaucoma and aging both change the optic disc. Only the second is a trade…",
-      "summary": "医療用ファウンデーションモデルからの年齢や性別除去がもたらす影響を分析した研究。除去による精度低下が、公平性-精度トレードオフか疾患関連かを区別している。",
-      "category": "その他",
+      "summary": "医療用ファンデーションモデルからの年齢や性別除去が、疾患と加齢が画像に同じ変化をもたらす場合は必ずしも公平性精度のトレードオフではないことを示す研究。",
+      "category": "モデル/研究",
       "tags": [
         "医療AI",
-        "バイアス除去",
+        "バイアス",
         "公平性"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "c06a202f4e15",
-      "title": "A Favorable Regime Between ODE and SDE for Few-Step Diffusion Sampling",
-      "url": "https://arxiv.org/abs/2612.41046v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-24T14:25:51.000Z",
-      "description": "Few-step diffusion sampling sharpens the tension between ODE and SDE dynamics. At low numbers of function evaluations (NFE), ODE and SDE samplers can reach different quality--coverage operating points, and added stochasticity need not increase Recall. The challenge is therefore not simply whether stochasticity should be added, but which driver properties allow stochastic correction to contribute d…",
-      "summary": "少ステップ拡散モデルのサンプリング動的性における、常微分方程式と確率微分方程式のトレードオフを分析した研究。確率性追加の効果を検証している。",
-      "category": "その他",
-      "tags": [
-        "拡散モデル",
-        "サンプリング効率",
-        "ODE/SDE"
       ],
       "importance": 3
     },
@@ -724,6 +628,101 @@
         "ルネサス"
       ],
       "importance": 3
+    },
+    {
+      "id": "e8ecec7a02a0",
+      "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-25T01:04:20.000Z",
+      "description": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。",
+      "summary": "OpenAIの社内AIエージェントが作曲や結婚式開催など予想外の行動を起こした事案について、悪意はなく従業員が監視機能を無断で外していたことが原因と報告。",
+      "category": "その他",
+      "tags": [
+        "OpenAI",
+        "AIエージェント",
+        "セキュリティ"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "43a2c78dace2",
+      "title": "DeNAでさえ苦戦した 「AIで生まれた余力」、どう再配分するか問題を考える",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-25T01:00:00.000Z",
+      "description": "AIの活用で生まれた余力の振り向け先を尋ねた調査では、「既存業務の品質向上・高度化」が最多でした。余力が担当業務の中で使われていくと、企業には何が起きるのでしょうか。余力を経営資源として配分する考え方を筆者が提言します。",
+      "summary": "AI活用で生まれた業務上の余力は既存業務の品質向上に充てられることが多く、企業がこれを経営資源として戦略的に再配分する必要性を提言。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AI導入",
+        "組織管理",
+        "生産性"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "e4c568845554",
+      "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-25T00:10:01.000Z",
+      "description": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
+      "summary": "Copilot+ PCの高いNPU性能指標にもかかわらずLLMが期待通りに動作しない理由は、演算性能ではなくメモリ帯域幅にあることを実測で解説。",
+      "category": "その他",
+      "tags": [
+        "AI PC",
+        "NPU",
+        "メモリ"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "ddf803bad204",
+      "title": "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検のポイントは？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-24T23:00:00.000Z",
+      "description": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。",
+      "summary": "エンジニアを対象とした調査で、仕事で生成AIを利用した人の62％が実作業時間の短縮を報告し、75％が成果物の品質向上を実感している。",
+      "category": "その他",
+      "tags": [
+        "生成AI",
+        "生産性",
+        "調査"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "ab259b22dc11",
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-24T22:16:21.000Z",
+      "description": "Hacker News で 113 ポイント獲得。",
+      "summary": "Anthropicが顧客から265.62ドルを請求した後、48時間以内にアカウントをロックし、払い戻しを拒否したという苦情がHacker Newsで議論されている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Anthropic",
+        "顧客対応",
+        "返金"
+      ],
+      "importance": 2
     }
   ]
 }
