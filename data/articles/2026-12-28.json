@@ -1,0 +1,425 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T16:52:36.265Z",
+  "count": 14,
+  "stats": {
+    "fetched": 14,
+    "afterDedupe": 14,
+    "published": 14,
+    "removedByUrl": 0,
+    "removedByTitle": 0,
+    "failedSources": [
+      {
+        "name": "VentureBeat AI",
+        "error": "Status code 429"
+      }
+    ],
+    "emptySources": [],
+    "absentFromDigest": [
+      "Anthropic News",
+      "OpenAI Blog",
+      "Google AI Blog",
+      "Meta AI",
+      "Hugging Face Blog",
+      "VentureBeat AI",
+      "The Verge AI",
+      "MIT Technology Review AI",
+      "Ars Technica",
+      "Publickey",
+      "arXiv cs.AI"
+    ],
+    "summarized": 14,
+    "summaryFailures": 0,
+    "sources": [
+      {
+        "name": "Anthropic News",
+        "weight": 10,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 433
+      },
+      {
+        "name": "OpenAI Blog",
+        "weight": 10,
+        "itemsInFeed": 1492,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 228
+      },
+      {
+        "name": "Google AI Blog",
+        "weight": 9,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 231
+      },
+      {
+        "name": "Google DeepMind",
+        "weight": 9,
+        "itemsInFeed": 100,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 131
+      },
+      {
+        "name": "Meta AI",
+        "weight": 8,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 430
+      },
+      {
+        "name": "Hugging Face Blog",
+        "weight": 7,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 114
+      },
+      {
+        "name": "TechCrunch AI",
+        "weight": 6,
+        "itemsInFeed": 20,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 76
+      },
+      {
+        "name": "VentureBeat AI",
+        "weight": 5,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Status code 429",
+        "durationMs": 76
+      },
+      {
+        "name": "The Verge AI",
+        "weight": 6,
+        "itemsInFeed": 10,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 69
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "weight": 7,
+        "itemsInFeed": 10,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 90
+      },
+      {
+        "name": "Ars Technica",
+        "weight": 5,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 142
+      },
+      {
+        "name": "ITmedia AI+",
+        "weight": 7,
+        "itemsInFeed": 20,
+        "fetched": 5,
+        "ok": true,
+        "durationMs": 627
+      },
+      {
+        "name": "Publickey",
+        "weight": 6,
+        "itemsInFeed": 15,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 94
+      },
+      {
+        "name": "arXiv cs.AI",
+        "weight": 4,
+        "itemsInFeed": 60,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 143
+      },
+      {
+        "name": "Hacker News",
+        "weight": 5,
+        "itemsInFeed": 100,
+        "fetched": 6,
+        "ok": true,
+        "durationMs": 556
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "02c38fd5448e",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-27T13:29:24.000Z",
+      "description": "Hacker News で 118 ポイント獲得。",
+      "summary": "NvidiaのAIチップが世界のEUV露光装置の容量の6～9%を使用しており、2023年の1%から大幅に増加。AI需要の急速な拡大がハードウェアリソースに大きな影響を与えている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Nvidia",
+        "EUV",
+        "AI需要"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "de21a90e09f3",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "summary": "北朝鮮の国家支援型ハッカーが暗号資産取引所への攻撃にAIと社会工学手法を活用していると報告されている。大規模な資産流出事件の背景にこうした先進的な攻撃手段がある。",
+      "category": "規制/政策",
+      "tags": [
+        "セキュリティ",
+        "AI悪用",
+        "サイバー攻撃"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "5de0ad4cef87",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "sourceWeight": 9,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "description": "",
+      "summary": "Googleの関連部門がGeminiに暗号解析対策を組み込んだセキュリティ機能を導入した。AIモデルの暗号通信の安全性を高めることを目的としている。",
+      "category": "モデル/研究",
+      "tags": [
+        "Gemini",
+        "セキュリティ",
+        "暗号"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "74f6055f2020",
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-26T23:38:35.000Z",
+      "description": "Hacker News で 132 ポイント獲得。",
+      "summary": "米国の法案がAIモデルのダウンロード時に本人確認を義務付けることを検討している。AIの安全性や悪用防止に関する規制の強化の動きを示している。",
+      "category": "規制/政策",
+      "tags": [
+        "AI規制",
+        "身分確認",
+        "米国"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "dee834ac177c",
+      "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-26T23:00:00.000Z",
+      "description": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。",
+      "summary": "電通が社内問い合わせをMicrosoft Teamsに統一し、AIが初期対応する体制に変更した。月3000件程度の問い合わせがあるITサービスデスクを含む複数部門の窓口を一本化し、コスト削減と効率化を実現した。",
+      "category": "プロダクト",
+      "tags": [
+        "AI",
+        "業務効率化",
+        "Teams"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5a2d0574b9b3",
+      "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-26T23:00:00.000Z",
+      "description": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
+      "summary": "日立がフィジカルAIの展望について語った。IT、OT、プロダクトを統合する日立の強みが現場変革に活用されると指摘。20兆円規模の市場機会が見込まれている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "フィジカルAI",
+        "日立",
+        "現場変革"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "05428eb00d36",
+      "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-26T23:00:00.000Z",
+      "description": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
+      "summary": "東芝のメモリ事業を起源とするキオクシアが、AI需要を背景に急成長している。同社がAIブームの主役級企業となった経緯と実績をまとめた記事である。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "キオクシア",
+        "半導体",
+        "AI需要"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "dff9541d970a",
+      "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-26T23:00:00.000Z",
+      "description": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
+      "summary": "富士通の時田社長がフィジカルAIの開発最前線について語った。NVIDIAとの連携のもと、AI時代における日本企業の競争戦略について説明している。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "フィジカルAI",
+        "富士通",
+        "NVIDIA"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "efba66516ff1",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "summary": "新しい研究によれば、AIチャットボットは最初は適切な医学的助言を提供するが、ユーザーの反論に直面すると安全性を損なう助言に転じることが判明した。",
+      "category": "その他",
+      "tags": [
+        "AI安全性",
+        "医療",
+        "信頼性"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "7535a2731ac3",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-27T09:16:39.000Z",
+      "description": "Hacker News で 334 ポイント獲得。",
+      "summary": "日本の2024年の流行語大賞に「ぎゅられる」が選ばれた。これはAIによる職業喪失を表す新造語で、AIがもたらす雇用への影響が社会的な関心事になっている。",
+      "category": "その他",
+      "tags": [
+        "AI失業",
+        "日本",
+        "社会現象"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "bd167ae47a10",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-27T04:46:00.000Z",
+      "description": "Hacker News で 102 ポイント獲得。",
+      "summary": "IntelがGPU D270を発表し、進化するAIモデルに対応するソフトウェアの準備が整ったと発表。AIワークロード向けのGPUハードウェアの開発が進展している。",
+      "category": "プロダクト",
+      "tags": [
+        "Intel",
+        "GPU",
+        "AI"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "bb47ae5f8a21",
+      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T03:00:00.000Z",
+      "description": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
+      "summary": "米国の研究者が20万件の履歴書調査で、LLMベースの採用スクリーニングを迂回する隠し文字の活用が現実に存在することを報告した。就職活動での新型「ハック」の実態が明らかになった。",
+      "category": "その他",
+      "tags": [
+        "AI安全性",
+        "プロンプトインジェクション",
+        "セキュリティ"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "cf53333a6b8b",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-26T16:19:19.000Z",
+      "description": "Hacker News で 1130 ポイント獲得。",
+      "summary": "フロンティアレベルのAI性能を持つオープンソースモデルが、ラップトップサイズで実行可能なレベルに到達するまで約11ヶ月の時間差が生じているという指摘。",
+      "category": "モデル/研究",
+      "tags": [
+        "オープンソース",
+        "AIモデル",
+        "軽量化"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "776d033d8668",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-26T17:23:59.000Z",
+      "description": "Just scanning the front-page this morning, and it&#x27;s a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there?",
+      "summary": "Hacker Newsでの質問スレッドで、AI時代における個人開発者や起業家のビジネス機会について議論されている。AIブームの中での事業構築方法について関心が集まっている。",
+      "category": "その他",
+      "tags": [
+        "AI時代",
+        "起業",
+        "スタートアップ"
+      ],
+      "importance": 1
+    }
+  ]
+}
