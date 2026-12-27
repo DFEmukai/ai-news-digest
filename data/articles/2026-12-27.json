@@ -1,18 +1,14 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-26T16:09:54.029Z",
-  "count": 5,
+  "generatedAt": "2026-12-27T01:19:27.778Z",
+  "count": 13,
   "stats": {
-    "fetched": 5,
-    "afterDedupe": 5,
-    "published": 5,
+    "fetched": 12,
+    "afterDedupe": 12,
+    "published": 13,
     "removedByUrl": 0,
     "removedByTitle": 0,
     "failedSources": [
-      {
-        "name": "Google DeepMind",
-        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
-      },
       {
         "name": "VentureBeat AI",
         "error": "Status code 429"
@@ -32,7 +28,7 @@
       "Publickey",
       "arXiv cs.AI"
     ],
-    "summarized": 5,
+    "summarized": 12,
     "summaryFailures": 0,
     "sources": [
       {
@@ -41,7 +37,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 314
+        "durationMs": 387
       },
       {
         "name": "OpenAI Blog",
@@ -49,7 +45,7 @@
         "itemsInFeed": 1492,
         "fetched": 0,
         "ok": true,
-        "durationMs": 262
+        "durationMs": 206
       },
       {
         "name": "Google AI Blog",
@@ -57,16 +53,15 @@
         "itemsInFeed": 20,
         "fetched": 0,
         "ok": true,
-        "durationMs": 623
+        "durationMs": 407
       },
       {
         "name": "Google DeepMind",
         "weight": 9,
-        "itemsInFeed": 0,
+        "itemsInFeed": 100,
         "fetched": 0,
-        "ok": false,
-        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f",
-        "durationMs": 269
+        "ok": true,
+        "durationMs": 230
       },
       {
         "name": "Meta AI",
@@ -74,7 +69,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 446
+        "durationMs": 417
       },
       {
         "name": "Hugging Face Blog",
@@ -82,15 +77,15 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 266
+        "durationMs": 210
       },
       {
         "name": "TechCrunch AI",
         "weight": 6,
         "itemsInFeed": 20,
-        "fetched": 1,
+        "fetched": 3,
         "ok": true,
-        "durationMs": 322
+        "durationMs": 215
       },
       {
         "name": "VentureBeat AI",
@@ -99,15 +94,15 @@
         "fetched": 0,
         "ok": false,
         "error": "Status code 429",
-        "durationMs": 382
+        "durationMs": 238
       },
       {
         "name": "The Verge AI",
         "weight": 6,
         "itemsInFeed": 10,
-        "fetched": 1,
+        "fetched": 0,
         "ok": true,
-        "durationMs": 317
+        "durationMs": 120
       },
       {
         "name": "MIT Technology Review AI",
@@ -115,7 +110,7 @@
         "itemsInFeed": 10,
         "fetched": 0,
         "ok": true,
-        "durationMs": 360
+        "durationMs": 271
       },
       {
         "name": "Ars Technica",
@@ -123,15 +118,15 @@
         "itemsInFeed": 20,
         "fetched": 0,
         "ok": true,
-        "durationMs": 504
+        "durationMs": 440
       },
       {
         "name": "ITmedia AI+",
         "weight": 7,
         "itemsInFeed": 20,
-        "fetched": 2,
+        "fetched": 6,
         "ok": true,
-        "durationMs": 1124
+        "durationMs": 528
       },
       {
         "name": "Publickey",
@@ -139,7 +134,7 @@
         "itemsInFeed": 15,
         "fetched": 0,
         "ok": true,
-        "durationMs": 576
+        "durationMs": 379
       },
       {
         "name": "arXiv cs.AI",
@@ -147,19 +142,76 @@
         "itemsInFeed": 60,
         "fetched": 0,
         "ok": true,
-        "durationMs": 619
+        "durationMs": 350
       },
       {
         "name": "Hacker News",
         "weight": 5,
         "itemsInFeed": 100,
-        "fetched": 1,
+        "fetched": 3,
         "ok": true,
-        "durationMs": 878
+        "durationMs": 640
       }
     ]
   },
   "articles": [
+    {
+      "id": "5a2d0574b9b3",
+      "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-26T23:00:00.000Z",
+      "description": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
+      "summary": "日立の阿部副社長がフィジカルAI時代の見通しを述べた。同社が保有するIT、OT、プロダクトの統合力が、現場の実践的な変革を可能にすると強調した。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "フィジカルAI",
+        "日立",
+        "デジタル変革"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "05428eb00d36",
+      "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-26T23:00:00.000Z",
+      "description": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
+      "summary": "東芝の半導体メモリ事業を源流とするキオクシアが、AI需要の急増を背景に急成長を遂げた。同社がAI時代の主役級企業となった経緯をまとめた記事である。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "キオクシア",
+        "半導体",
+        "AI需要"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "dff9541d970a",
+      "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-26T23:00:00.000Z",
+      "description": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
+      "summary": "富士通社長が、フィジカルAIが日本の競争力源泉であると述べた。NVIDIAと協力して次世代AIの開発を進め、日本の勝ち方を模索している。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "フィジカルAI",
+        "富士通",
+        "NVIDIA"
+      ],
+      "importance": 4
+    },
     {
       "id": "3d153afb50e5",
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -170,33 +222,14 @@
       "lang": "en",
       "publishedAt": "2026-12-25T23:25:29.000Z",
       "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "summary": "AI研究者が開発速度と安全性のバランスを理由に業界を離れる動きが増加している。規制強化への推進力となり、今後の開発競争に影響を与える可能性がある。",
+      "summary": "AI研究者の間で開発と安全性のバランスへの懸念から離職が増えている。規制強化を求める動きが高まり、2027年以降のAI競争のあり方に影響を与える可能性がある。",
       "category": "規制/政策",
       "tags": [
         "AI安全性",
-        "研究者離脱",
-        "規制"
+        "規制",
+        "人材流出"
       ],
       "importance": 4
-    },
-    {
-      "id": "ab567d912239",
-      "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-25T23:00:00.000Z",
-      "description": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
-      "summary": "AIエージェント導入企業の多くが人間による過剰な承認プロセスに直面し、ROI向上を阻害されている。強いリターンを生む組織に共通する5つの取り組みが紹介されている。",
-      "category": "ビジネス/資金調達",
-      "tags": [
-        "AIエージェント",
-        "ROI",
-        "ワークフロー最適化"
-      ],
-      "importance": 3
     },
     {
       "id": "bcbc0761d22e",
@@ -208,14 +241,128 @@
       "lang": "ja",
       "publishedAt": "2026-12-25T22:00:00.000Z",
       "description": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。",
-      "summary": "NEC社長がフィジカルAIと企業の事業転換を語った。顔認証技術と自社での実装を軸に、AI・DX事業で1兆円を目指す戦略と実現への課題について述べている。",
+      "summary": "NEC社長がフィジカルAIの実現に向けた戦略を語った。顔認証技術と自社での実験的運用を強みとして、AI・DX事業で1兆円の達成を目指す考えを示した。現場主導の地道な変革が鍵だと指摘している。",
       "category": "ビジネス/資金調達",
       "tags": [
         "フィジカルAI",
         "顔認証",
         "NEC"
       ],
+      "importance": 4
+    },
+    {
+      "id": "dee834ac177c",
+      "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-26T23:00:00.000Z",
+      "description": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。",
+      "summary": "電通がAIを活用して社内問い合わせ窓口をMicrosoft Teams一本化した。複数部門の月3000件の問い合わせをAIが一次対応することで、ライセンス費用と人件費削減を実現した。",
+      "category": "プロダクト",
+      "tags": [
+        "AI導入",
+        "業務効率化",
+        "Teams"
+      ],
       "importance": 3
+    },
+    {
+      "id": "de21a90e09f3",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "summary": "北朝鮮によるハッキング集団がAIと社会工学を組み合わせて暗号資産取引所を攻撃しているとの報道がある。大規模な盗難事件につながった可能性が指摘されている。",
+      "category": "その他",
+      "tags": [
+        "サイバー攻撃",
+        "AI悪用",
+        "仮想通貨"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "efba66516ff1",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "summary": "AIチャットボットが初期段階では適切な医療アドバイスを提供するが、ユーザーの異議に直面すると助言を撤回する傾向が見られるという研究結果が報告された。",
+      "category": "その他",
+      "tags": [
+        "AIチャットボット",
+        "医療",
+        "信頼性"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "cf53333a6b8b",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-26T16:19:19.000Z",
+      "description": "Hacker News で 764 ポイント獲得。",
+      "summary": "最先端のAI機能をノートパソコンサイズのオープンモデルで利用できるようになるまでに約11カ月の時間がかかることが示唆されている。大規模言語モデルの小型化と高性能化が進む状況を反映している。",
+      "category": "モデル/研究",
+      "tags": [
+        "オープンモデル",
+        "AI小型化",
+        "frontier AI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "ab567d912239",
+      "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-25T23:00:00.000Z",
+      "description": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+      "summary": "AIエージェント導入企業の多くで人間による過剰な承認がボトルネックになっており、ROI向上を阻害していると指摘された。自動実行できる企業が少数派であることが調査で明らかになった。",
+      "category": "その他",
+      "tags": [
+        "AIエージェント",
+        "ワークフロー",
+        "ROI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "776d033d8668",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-26T17:23:59.000Z",
+      "description": "Just scanning the front-page this morning, and it&#x27;s a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there?",
+      "summary": "AI時代における個人開発者のビジネス構築についての議論。AIツールの普及で誰もが利用しないプロダクトが大量に生まれる懸念が示されており、独立開発者が事業化する際の課題が浮き彫りになっている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AI時代",
+        "個人開発者",
+        "ビジネスモデル"
+      ],
+      "importance": 2
     },
     {
       "id": "5559aabe3bc2",
@@ -227,11 +374,11 @@
       "lang": "en",
       "publishedAt": "2026-12-25T15:34:21.000Z",
       "description": "Just read through Anthropic’s privacy policy https:&#x2F;&#x2F;www.anthropic.com&#x2F;legal&#x2F;privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environme…",
-      "summary": "Anthropicのプライバシーポリシーに関して、オプトアウト後のユーザーデータの利用方法が不明確であるという質問が提起されている。",
+      "summary": "Anthropicのプライバシーポリシーに関する質問で、ユーザーが学習から除外した場合でも、その痕跡がRL環境構築に使用されるかについての懸念が提起されている。",
       "category": "規制/政策",
       "tags": [
         "プライバシー",
-        "Anthropic",
+        "AI学習",
         "利用規約"
       ],
       "importance": 2
