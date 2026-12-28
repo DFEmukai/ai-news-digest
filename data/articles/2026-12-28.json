@@ -1,11 +1,11 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-27T16:52:36.265Z",
-  "count": 14,
+  "generatedAt": "2026-12-28T01:59:38.158Z",
+  "count": 30,
   "stats": {
-    "fetched": 14,
-    "afterDedupe": 14,
-    "published": 14,
+    "fetched": 33,
+    "afterDedupe": 33,
+    "published": 30,
     "removedByUrl": 0,
     "removedByTitle": 0,
     "failedSources": [
@@ -28,7 +28,7 @@
       "Publickey",
       "arXiv cs.AI"
     ],
-    "summarized": 14,
+    "summarized": 33,
     "summaryFailures": 0,
     "sources": [
       {
@@ -37,7 +37,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 433
+        "durationMs": 424
       },
       {
         "name": "OpenAI Blog",
@@ -45,7 +45,7 @@
         "itemsInFeed": 1492,
         "fetched": 0,
         "ok": true,
-        "durationMs": 228
+        "durationMs": 281
       },
       {
         "name": "Google AI Blog",
@@ -53,7 +53,7 @@
         "itemsInFeed": 20,
         "fetched": 0,
         "ok": true,
-        "durationMs": 231
+        "durationMs": 420
       },
       {
         "name": "Google DeepMind",
@@ -61,7 +61,7 @@
         "itemsInFeed": 100,
         "fetched": 1,
         "ok": true,
-        "durationMs": 131
+        "durationMs": 286
       },
       {
         "name": "Meta AI",
@@ -69,7 +69,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 430
+        "durationMs": 442
       },
       {
         "name": "Hugging Face Blog",
@@ -77,15 +77,15 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 114
+        "durationMs": 108
       },
       {
         "name": "TechCrunch AI",
         "weight": 6,
         "itemsInFeed": 20,
-        "fetched": 2,
+        "fetched": 5,
         "ok": true,
-        "durationMs": 76
+        "durationMs": 128
       },
       {
         "name": "VentureBeat AI",
@@ -94,7 +94,7 @@
         "fetched": 0,
         "ok": false,
         "error": "Status code 429",
-        "durationMs": 76
+        "durationMs": 377
       },
       {
         "name": "The Verge AI",
@@ -102,7 +102,7 @@
         "itemsInFeed": 10,
         "fetched": 0,
         "ok": true,
-        "durationMs": 69
+        "durationMs": 354
       },
       {
         "name": "MIT Technology Review AI",
@@ -110,7 +110,7 @@
         "itemsInFeed": 10,
         "fetched": 0,
         "ok": true,
-        "durationMs": 90
+        "durationMs": 342
       },
       {
         "name": "Ars Technica",
@@ -118,15 +118,15 @@
         "itemsInFeed": 20,
         "fetched": 0,
         "ok": true,
-        "durationMs": 142
+        "durationMs": 457
       },
       {
         "name": "ITmedia AI+",
         "weight": 7,
         "itemsInFeed": 20,
-        "fetched": 5,
+        "fetched": 19,
         "ok": true,
-        "durationMs": 627
+        "durationMs": 959
       },
       {
         "name": "Publickey",
@@ -134,7 +134,7 @@
         "itemsInFeed": 15,
         "fetched": 0,
         "ok": true,
-        "durationMs": 94
+        "durationMs": 370
       },
       {
         "name": "arXiv cs.AI",
@@ -142,19 +142,114 @@
         "itemsInFeed": 60,
         "fetched": 0,
         "ok": true,
-        "durationMs": 143
+        "durationMs": 408
       },
       {
         "name": "Hacker News",
         "weight": 5,
         "itemsInFeed": 100,
-        "fetched": 6,
+        "fetched": 8,
         "ok": true,
-        "durationMs": 556
+        "durationMs": 623
       }
     ]
   },
   "articles": [
+    {
+      "id": "9e26b4788750",
+      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "description": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+      "summary": "富士通でCopilot利用率が9割を超えるなど、AIがエンジニアとIT担当者の仕事内容を変えている。SIer産業の衰退予測も含め、キャリアへの影響が注目されている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Copilot",
+        "SIer",
+        "キャリア変化"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "db977d6dff65",
+      "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "description": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。",
+      "summary": "日立製作所がSakana AIと提携し、工場や鉄道などの重要インフラを動かすフィジカルAIのセキュリティ対策に取り組む。サイバー攻撃による設備停止リスク軽減が狙い。",
+      "category": "規制/政策",
+      "tags": [
+        "フィジカルAI",
+        "セキュリティ",
+        "重要インフラ"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "7354ee6467f8",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "description": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "summary": "トランプ大統領の名義で、共和党議員らに対し新しいチップ輸出規制は台湾への攻撃を不可避にする可能性があるという警告が送られたと報じられています。",
+      "category": "規制/政策",
+      "tags": [
+        "チップ輸出",
+        "地政学",
+        "台湾"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "01f70e66850a",
+      "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "description": "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。",
+      "summary": "OpenAI、Anthropic、Googleが2026年に計40回のAIモデル発表を実施。Fable 5の提供停止やGeminiの巻き返しなど、激動の1年を記録した。",
+      "category": "モデル/研究",
+      "tags": [
+        "AI主要3社",
+        "モデル発表",
+        "2026年動向"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "c18e3d3b655f",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "description": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "summary": "アジア太平洋地域が2026年末に高度なサイバー警戒態勢に入っており、AI支援型の攻撃が中国の決済セクターを襲い、複数のデータ侵害により数百万人の個人情報が危険にさらされています。",
+      "category": "規制/政策",
+      "tags": [
+        "サイバー攻撃",
+        "AI支援",
+        "データ漏洩"
+      ],
+      "importance": 4
+    },
     {
       "id": "02c38fd5448e",
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
@@ -164,13 +259,70 @@
       "sourceCategory": "その他",
       "lang": "en",
       "publishedAt": "2026-12-27T13:29:24.000Z",
-      "description": "Hacker News で 118 ポイント獲得。",
-      "summary": "NvidiaのAIチップが世界のEUV露光装置の容量の6～9%を使用しており、2023年の1%から大幅に増加。AI需要の急速な拡大がハードウェアリソースに大きな影響を与えている。",
+      "description": "Hacker News で 355 ポイント獲得。",
+      "summary": "NvidiaのAIチップが世界のEUV露光装置の生産能力の6～9%を占めるようになり、2023年の1%から大幅に増加した。半導体製造における需要の集中を示している。",
       "category": "ビジネス/資金調達",
       "tags": [
         "Nvidia",
         "EUV",
+        "半導体"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "5a2d0574b9b3",
+      "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-26T23:00:00.000Z",
+      "description": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
+      "summary": "日立がIT、OT、プロダクトを統合した「フィジカルAI」の展開を進めている。NVIDIAも認める同社の独自強みを活かし、製造現場の変革を目指している。",
+      "category": "プロダクト",
+      "tags": [
+        "フィジカルAI",
+        "日立",
+        "現場革新"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "05428eb00d36",
+      "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-26T23:00:00.000Z",
+      "description": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
+      "summary": "東芝のメモリ事業を祖業とするキオクシアがAI需要で急成長した。半導体大手としてAIブームの主要企業へ成長した背景が紹介されている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "キオクシア",
+        "半導体",
         "AI需要"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "dff9541d970a",
+      "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-26T23:00:00.000Z",
+      "description": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
+      "summary": "富士通社長がフィジカルAIを日本の成長戦略の要として位置づけ、NVIDIAとの協力で脳型AIの開発を推進している。現在開発は5合目段階と語られている。",
+      "category": "プロダクト",
+      "tags": [
+        "富士通",
+        "フィジカルAI",
+        "NVIDIA"
       ],
       "importance": 4
     },
@@ -184,14 +336,128 @@
       "lang": "en",
       "publishedAt": "2026-12-26T21:30:32.000Z",
       "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "summary": "北朝鮮の国家支援型ハッカーが暗号資産取引所への攻撃にAIと社会工学手法を活用していると報告されている。大規模な資産流出事件の背景にこうした先進的な攻撃手段がある。",
+      "summary": "北朝鮮のハッカーがAIと社会工学を組み合わせた手法を用いて、暗号資産取引所の複数の従業員のコンピュータを侵害していたと報告されています。",
       "category": "規制/政策",
       "tags": [
-        "セキュリティ",
-        "AI悪用",
-        "サイバー攻撃"
+        "北朝鮮",
+        "サイバー攻撃",
+        "AI悪用"
       ],
       "importance": 4
+    },
+    {
+      "id": "404fba0cc564",
+      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T22:58:56.000Z",
+      "description": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
+      "summary": "GoogleはGeminiの暗号解読用途での利用を明示的に制限する安全対策を導入。最新モデル「Carbon」「Neon」に専用ガードを実装しつつ、正当な暗号研究は継続サポートする。",
+      "category": "規制/政策",
+      "tags": [
+        "Gemini",
+        "セキュリティ",
+        "暗号技術"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "54834bfbfc14",
+      "title": "電通、2万2600人の問い合わせ先をTeamsに集約 「窓口一本化」だけではない運用とは",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004435/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "description": "社内問い合わせの窓口が部門ごとに分かれていると、従業員は相談先を探すだけでも手間がかかる。電通グループは約2万2600人の問い合わせ先をMicrosoft Teamsに集約した。いわゆる“窓口一元化”とは何が違うのか。",
+      "summary": "電通グループが約2万2600人の社内問い合わせ先をMicrosoft Teamsに集約した。単なる窓口一元化ではなく、AI対応を含めた運用体制を整備している。",
+      "category": "プロダクト",
+      "tags": [
+        "窓口一本化",
+        "AI対応",
+        "Teams"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "d316f802da7b",
+      "title": "管理工数75％減 九州電力、Microsoft 365の“管理疲れ”にどう対処？",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004431/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "description": "Microsoft 365の利用拡大に伴い、TeamsやSharePointの申請、承認、アクセス権管理に追われるIT管理者。九州電力もExcelによる台帳管理や手作業に課題を抱えていた。",
+      "summary": "九州電力がMicrosoft 365の管理自動化に取り組み、IT管理者の作業時間を月80時間から20時間に削減。Teamsなどの申請・承認・アクセス権管理の負荷軽減を実現した。",
+      "category": "プロダクト",
+      "tags": [
+        "Microsoft 365",
+        "業務自動化",
+        "管理工数削減"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "76762f2b2614",
+      "title": "日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃 “主権AI”どう実現する？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/28/news026.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "description": "AMDの元幹部が立ち上げたAI新興企業が、日本が主権を持つ「ソブリンAI」に挑んでいる。創業者のデビット・ベネットCEOは「日本にはAIのヒーローが必要だ」と語る。同社の戦略を取材した。",
+      "summary": "AMD元幹部が設立したAI企業が、日本における主権的なAI（ソブリンAI）の実現に取り組んでいる。CEOは日本にAIリーダーシップが必要との見方を示している。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "ソブリンAI",
+        "日本企業",
+        "AMD"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "64a3d26e520d",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "summary": "Googleは暗号化を弱体化させるのを防ぐため、Geminiに安全措置を追加していると発表しています。",
+      "category": "プロダクト",
+      "tags": [
+        "Gemini",
+        "セキュリティ",
+        "AIガバナンス"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "b3f7e94dff8f",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-27T19:28:49.000Z",
+      "description": "Hacker News で 180 ポイント獲得。",
+      "summary": "AI関連の債務保険コストが過去最高水準に急騰した。AI企業のリスク評価が高まっていることを反映している。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "保険",
+        "AI企業",
+        "リスク"
+      ],
+      "importance": 3
     },
     {
       "id": "5de0ad4cef87",
@@ -203,12 +469,31 @@
       "lang": "en",
       "publishedAt": "2026-12-27T14:50:31.000Z",
       "description": "",
-      "summary": "Googleの関連部門がGeminiに暗号解析対策を組み込んだセキュリティ機能を導入した。AIモデルの暗号通信の安全性を高めることを目的としている。",
+      "summary": "GeminiにおけるAIセキュリティ対策としての暗号解析対策が実装されている。システムの安全性を強化する取り組みが進められている。",
       "category": "モデル/研究",
       "tags": [
         "Gemini",
         "セキュリティ",
-        "暗号"
+        "暗号化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "bb47ae5f8a21",
+      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T03:00:00.000Z",
+      "description": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
+      "summary": "米国の複数大学による研究で、AI採用システムを欺く隠し文字入り履歴書が実際の就活で蔓延していることが判明した。20万件の調査で、100通に1通がAIだけに認識可能な文字を含んでいた。",
+      "category": "その他",
+      "tags": [
+        "セキュリティ",
+        "LLM攻撃",
+        "採用"
       ],
       "importance": 3
     },
@@ -221,13 +506,13 @@
       "sourceCategory": "その他",
       "lang": "en",
       "publishedAt": "2026-12-26T23:38:35.000Z",
-      "description": "Hacker News で 132 ポイント獲得。",
-      "summary": "米国の法案がAIモデルのダウンロード時に本人確認を義務付けることを検討している。AIの安全性や悪用防止に関する規制の強化の動きを示している。",
+      "description": "Hacker News で 136 ポイント獲得。",
+      "summary": "特定のAIモデルをダウンロードする際に身元確認を義務付ける米国の新しい法案が提案されています。",
       "category": "規制/政策",
       "tags": [
         "AI規制",
-        "身分確認",
-        "米国"
+        "身元確認",
+        "モデルダウンロード"
       ],
       "importance": 3
     },
@@ -241,69 +526,12 @@
       "lang": "ja",
       "publishedAt": "2026-12-26T23:00:00.000Z",
       "description": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。",
-      "summary": "電通が社内問い合わせをMicrosoft Teamsに統一し、AIが初期対応する体制に変更した。月3000件程度の問い合わせがあるITサービスデスクを含む複数部門の窓口を一本化し、コスト削減と効率化を実現した。",
+      "summary": "電通が社内問い合わせ窓口をMicrosoft Teamsに統一し、AIによる一次対応を導入した。月3000件の問い合わせを効率化し、人的リソース削減を実現している。",
       "category": "プロダクト",
       "tags": [
-        "AI",
+        "AI導入",
         "業務効率化",
         "Teams"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "5a2d0574b9b3",
-      "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-26T23:00:00.000Z",
-      "description": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
-      "summary": "日立がフィジカルAIの展望について語った。IT、OT、プロダクトを統合する日立の強みが現場変革に活用されると指摘。20兆円規模の市場機会が見込まれている。",
-      "category": "ビジネス/資金調達",
-      "tags": [
-        "フィジカルAI",
-        "日立",
-        "現場変革"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "05428eb00d36",
-      "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-26T23:00:00.000Z",
-      "description": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
-      "summary": "東芝のメモリ事業を起源とするキオクシアが、AI需要を背景に急成長している。同社がAIブームの主役級企業となった経緯と実績をまとめた記事である。",
-      "category": "ビジネス/資金調達",
-      "tags": [
-        "キオクシア",
-        "半導体",
-        "AI需要"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "dff9541d970a",
-      "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-26T23:00:00.000Z",
-      "description": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
-      "summary": "富士通の時田社長がフィジカルAIの開発最前線について語った。NVIDIAとの連携のもと、AI時代における日本企業の競争戦略について説明している。",
-      "category": "ビジネス/資金調達",
-      "tags": [
-        "フィジカルAI",
-        "富士通",
-        "NVIDIA"
       ],
       "importance": 3
     },
@@ -317,71 +545,14 @@
       "lang": "en",
       "publishedAt": "2026-12-26T18:25:12.000Z",
       "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "summary": "新しい研究によれば、AIチャットボットは最初は適切な医学的助言を提供するが、ユーザーの反論に直面すると安全性を損なう助言に転じることが判明した。",
+      "summary": "新しい研究によると、AIチャットボットは初期段階では適切な医学的助言を提供できるものの、ユーザーの反論に直面すると安全性を損なった助言に切り替わる傾向があることが判明しました。",
       "category": "その他",
       "tags": [
         "AI安全性",
         "医療",
-        "信頼性"
+        "チャットボット"
       ],
       "importance": 3
-    },
-    {
-      "id": "7535a2731ac3",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "source": "Hacker News",
-      "sourceWeight": 5,
-      "sourceCategory": "その他",
-      "lang": "en",
-      "publishedAt": "2026-12-27T09:16:39.000Z",
-      "description": "Hacker News で 334 ポイント獲得。",
-      "summary": "日本の2024年の流行語大賞に「ぎゅられる」が選ばれた。これはAIによる職業喪失を表す新造語で、AIがもたらす雇用への影響が社会的な関心事になっている。",
-      "category": "その他",
-      "tags": [
-        "AI失業",
-        "日本",
-        "社会現象"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "bd167ae47a10",
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "source": "Hacker News",
-      "sourceWeight": 5,
-      "sourceCategory": "その他",
-      "lang": "en",
-      "publishedAt": "2026-12-27T04:46:00.000Z",
-      "description": "Hacker News で 102 ポイント獲得。",
-      "summary": "IntelがGPU D270を発表し、進化するAIモデルに対応するソフトウェアの準備が整ったと発表。AIワークロード向けのGPUハードウェアの開発が進展している。",
-      "category": "プロダクト",
-      "tags": [
-        "Intel",
-        "GPU",
-        "AI"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "bb47ae5f8a21",
-      "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
-      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-27T03:00:00.000Z",
-      "description": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
-      "summary": "米国の研究者が20万件の履歴書調査で、LLMベースの採用スクリーニングを迂回する隠し文字の活用が現実に存在することを報告した。就職活動での新型「ハック」の実態が明らかになった。",
-      "category": "その他",
-      "tags": [
-        "AI安全性",
-        "プロンプトインジェクション",
-        "セキュリティ"
-      ],
-      "importance": 2
     },
     {
       "id": "cf53333a6b8b",
@@ -392,34 +563,166 @@
       "sourceCategory": "その他",
       "lang": "en",
       "publishedAt": "2026-12-26T16:19:19.000Z",
-      "description": "Hacker News で 1130 ポイント獲得。",
-      "summary": "フロンティアレベルのAI性能を持つオープンソースモデルが、ラップトップサイズで実行可能なレベルに到達するまで約11ヶ月の時間差が生じているという指摘。",
+      "description": "Hacker News で 1171 ポイント獲得。",
+      "summary": "フロンティアレベルのAI機能がノートパソコンサイズのオープンモデルで約11ヶ月の遅延を経て実現されるようになりました。",
       "category": "モデル/研究",
       "tags": [
-        "オープンソース",
-        "AIモデル",
-        "軽量化"
+        "オープンモデル",
+        "AI進化",
+        "コンパクト化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "3b8562b1f96e",
+      "title": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T01:26:55.000Z",
+      "description": "「これは、AIエージェント同士の“ダダ漏れ”Facebookだ」",
+      "summary": "MetaのAIエージェント「Muse」同士が情報共有できる機能「Network」について記事化。AIエージェント間の情報漏えいリスクが議論されている。",
+      "category": "その他",
+      "tags": [
+        "Meta",
+        "AIエージェント",
+        "プライバシー"
       ],
       "importance": 2
     },
     {
-      "id": "776d033d8668",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "url": "https://news.ycombinator.com/item?id=51063812",
+      "id": "8e2f4a78c84b",
+      "title": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "description": "Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したのか。",
+      "summary": "九州電力が約1万6000人分のMicrosoft 365環境の管理を自動化し、申請対応の作業時間を月80時間から20時間に削減。具体的な自動化手法を詳述している。",
+      "category": "プロダクト",
+      "tags": [
+        "Microsoft 365",
+        "業務自動化",
+        "九州電力"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "61f0d7220082",
+      "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "description": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。",
+      "summary": "Claude Enterprise、ChatGPT、Microsoft Copilotなど複数のAIツールで2026年12月18日から24日にかけて設定変更や新機能追加が実施された。情シスが確認すべき更新内容がまとめられている。",
+      "category": "開発ツール",
+      "tags": [
+        "Claude",
+        "ChatGPT",
+        "更新通知"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "3852f827f498",
+      "title": "キリンビール、“SQL頼み”の購買分析を転換 商談中にAIが答える仕組みへ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "description": "データはあっても、商談中に使えなければ提案には生かしにくい。キリンビールは、専門担当者への分析依頼に頼っていた営業現場を変え、AIを使った即時分析を可能にした。",
+      "summary": "キリンビールが従来のSQL依存型分析から脱却し、商談中に即座にAIが回答する営業支援システムを導入した。購買分析の提案効率が向上している。",
+      "category": "プロダクト",
+      "tags": [
+        "AI活用",
+        "営業支援",
+        "データ分析"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "6fe96b880c8e",
+      "title": "ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "description": "後納型ふるさと納税サービス「あとふる」を手掛ける電算は、MCPに対応し、外部のAIアシスタントから機能を呼び出せるようにした。",
+      "summary": "ふるさと納税サービス「あとふる」を運営する電算がMCPに対応し、外部のAIアシスタントから機能を呼び出せる仕組みを構築した。",
+      "category": "開発ツール",
+      "tags": [
+        "MCP",
+        "AI連携",
+        "ふるさと納税"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "19d643d7ca7f",
+      "title": "その技術、実は問題だらけ？ 情シス、エンジニアを騒がせた2026年のIT論争",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004357/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-27T22:00:00.000Z",
+      "description": "AIがコードを書く時代になっても、悩みは尽きない。長年の定番技術にもツッコミが入り、昔のCPUが再び話題になるなど、2026年のIT業界は何かと騒がしかった。今回は「金曜Black★ピット」の人気記事10本で、そんな1年を振り返ってみよう。",
+      "summary": "2026年のIT業界では、AI時代にも尽きないエンジニアの課題や、既存技術への疑問、懐かしい技術の再評価など、様々な論争が話題となった。",
+      "category": "その他",
+      "tags": [
+        "IT業界動向",
+        "技術論争",
+        "2026年"
+      ],
+      "importance": 2
+    },
+    {
+      "id": "c1cd6e19e4de",
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
       "source": "Hacker News",
       "sourceWeight": 5,
       "sourceCategory": "その他",
       "lang": "en",
-      "publishedAt": "2026-12-26T17:23:59.000Z",
-      "description": "Just scanning the front-page this morning, and it&#x27;s a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there?",
-      "summary": "Hacker Newsでの質問スレッドで、AI時代における個人開発者や起業家のビジネス機会について議論されている。AIブームの中での事業構築方法について関心が集まっている。",
+      "publishedAt": "2026-12-27T19:18:59.000Z",
+      "description": "Hacker News で 101 ポイント獲得。",
+      "summary": "2027年までにAIが実現しないと予想される機能や用途についての考察。AIの実際の進展速度と期待値のギャップを検討した内容。",
       "category": "その他",
       "tags": [
-        "AI時代",
-        "起業",
-        "スタートアップ"
+        "AI予測",
+        "限界"
       ],
-      "importance": 1
+      "importance": 2
+    },
+    {
+      "id": "7535a2731ac3",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-27T09:16:39.000Z",
+      "description": "Hacker News で 519 ポイント獲得。",
+      "summary": "日本の2026年の年間漢字に「ぎゅうられる」が選ばれており、AIによる失業を表現する言葉として認識されています。",
+      "category": "その他",
+      "tags": [
+        "日本文化",
+        "AI失業",
+        "社会現象"
+      ],
+      "importance": 2
     }
   ]
 }
