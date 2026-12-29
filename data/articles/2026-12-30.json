@@ -1,0 +1,724 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-29T17:49:58.542Z",
+  "count": 30,
+  "stats": {
+    "fetched": 88,
+    "afterDedupe": 87,
+    "published": 30,
+    "removedByUrl": 1,
+    "removedByTitle": 0,
+    "failedSources": [
+      {
+        "name": "VentureBeat AI",
+        "error": "Status code 429"
+      }
+    ],
+    "emptySources": [],
+    "absentFromDigest": [
+      "Anthropic News",
+      "OpenAI Blog",
+      "Google AI Blog",
+      "Google DeepMind",
+      "Meta AI",
+      "Hugging Face Blog",
+      "VentureBeat AI",
+      "MIT Technology Review AI",
+      "Ars Technica",
+      "Publickey"
+    ],
+    "summarized": 87,
+    "summaryFailures": 0,
+    "sources": [
+      {
+        "name": "Anthropic News",
+        "weight": 10,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 333
+      },
+      {
+        "name": "OpenAI Blog",
+        "weight": 10,
+        "itemsInFeed": 1492,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 219
+      },
+      {
+        "name": "Google AI Blog",
+        "weight": 9,
+        "itemsInFeed": 20,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 465
+      },
+      {
+        "name": "Google DeepMind",
+        "weight": 9,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 280
+      },
+      {
+        "name": "Meta AI",
+        "weight": 8,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 386
+      },
+      {
+        "name": "Hugging Face Blog",
+        "weight": 7,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 325
+      },
+      {
+        "name": "TechCrunch AI",
+        "weight": 6,
+        "itemsInFeed": 20,
+        "fetched": 5,
+        "ok": true,
+        "durationMs": 251
+      },
+      {
+        "name": "VentureBeat AI",
+        "weight": 5,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Status code 429",
+        "durationMs": 271
+      },
+      {
+        "name": "The Verge AI",
+        "weight": 6,
+        "itemsInFeed": 10,
+        "fetched": 8,
+        "ok": true,
+        "durationMs": 243
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "weight": 7,
+        "itemsInFeed": 10,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 433
+      },
+      {
+        "name": "Ars Technica",
+        "weight": 5,
+        "itemsInFeed": 20,
+        "fetched": 1,
+        "ok": true,
+        "durationMs": 587
+      },
+      {
+        "name": "ITmedia AI+",
+        "weight": 7,
+        "itemsInFeed": 20,
+        "fetched": 6,
+        "ok": true,
+        "durationMs": 686
+      },
+      {
+        "name": "Publickey",
+        "weight": 6,
+        "itemsInFeed": 15,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 393
+      },
+      {
+        "name": "arXiv cs.AI",
+        "weight": 4,
+        "itemsInFeed": 60,
+        "fetched": 60,
+        "ok": true,
+        "durationMs": 468
+      },
+      {
+        "name": "Hacker News",
+        "weight": 5,
+        "itemsInFeed": 100,
+        "fetched": 7,
+        "ok": true,
+        "durationMs": 1225
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "a3ac1c0010e1",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-29T14:16:35.000Z",
+      "description": "Hacker News で 825 ポイント獲得。",
+      "summary": "攻撃者がGoogleのGemini 4 HydrogenおよびCarbonのコードをコピーしたとGoogleが発表している。",
+      "category": "その他",
+      "tags": [
+        "Google",
+        "コード流出"
+      ],
+      "importance": 5
+    },
+    {
+      "id": "6968bae6e66f",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "description": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narra…",
+      "summary": "民主党は2026年中間選挙で Big Tech と AI 規制を重点公約としていた。2027年1月3日から本格的な立法に着手し、データセンターのエネルギー問題とテック企業の政治的影響力に対する規制を検討する見通しである。",
+      "category": "規制/政策",
+      "tags": [
+        "AI規制",
+        "Big Tech",
+        "議会"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "6dd32b97d164",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-29T11:37:46.000Z",
+      "description": "Hacker News で 520 ポイント獲得。",
+      "summary": "ソニーがPlayStationのプライバシーポリシーを更新し、ユーザーが拒否できないAI関連の条項を追加した。",
+      "category": "規制/政策",
+      "tags": [
+        "Sony",
+        "プライバシー"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "5b1cd0f64184",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-28T18:06:20.000Z",
+      "description": "Hacker News で 167 ポイント獲得。",
+      "summary": "Mistral AIがセキュリティ侵害を公表し、ユーザーに認証情報の更新を促している。",
+      "category": "その他",
+      "tags": [
+        "Mistral AI",
+        "セキュリティ侵害"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "60da783bf801",
+      "title": "Evidence for Trust: Verifiable Claims for Private AI Governance via Cryptographic Proofs",
+      "url": "https://arxiv.org/abs/2612.45149v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-28T16:58:10.000Z",
+      "description": "This article integrates technical illustrations with governance analysis to examine the role of cryptographic primitives, particularly zero-knowledge proofs, in enabling independent and tamper-proof verification of corporate AI claims without the need to disclose proprietary information. We distinguish between the potential use of such proofs in contexts of public governance, where regulators and …",
+      "summary": "ゼロ知識証明などの暗号技術を用いて、企業のAI主張を機密情報開示なしに検証する方法を提案。公的ガバナンスと民間統治の文脈における活用を検討している。",
+      "category": "規制/政策",
+      "tags": [
+        "ゼロ知識証明",
+        "AI統治",
+        "検証"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "f33b97a7b264",
+      "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+      "url": "https://arxiv.org/abs/2612.45073v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-28T16:03:37.000Z",
+      "description": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandb…",
+      "summary": "中国製オープンウェイト言語モデル5個と米国製モデルを同一タスクで検証し、データ漏洩やバックドアなどの懸念事項の実態を評価する研究です。制限措置の正当性を検証しています。",
+      "category": "その他",
+      "tags": [
+        "言語モデル",
+        "セキュリティ",
+        "国際競争"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "7d2a84aa402d",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-28T15:13:10.000Z",
+      "description": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" Congress unanimously passed the Export Controls Modernization Act of 2026 last …",
+      "summary": "トランプ大統領は、中国への先端AI チップアクセスを制限する輸出規制法案に署名しないが、成立を認める方針を表明した。同大統領は新法を「誤った判断」と批判し、中国との関係に「深刻な悪影響」をもたらすと主張している。議会は既にこの法案を全会一致で可決している。",
+      "category": "規制/政策",
+      "tags": [
+        "AI輸出規制",
+        "米中関係",
+        "トランプ"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "3a38e34afeee",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "summary": "Nvidia は 2023年以降、100社以上の AI スタートアップに投資してきた。同社はロボット分野から AI ラボまで多様な領域で大型投資を展開しており、その投資ポートフォリオの概要が紹介されている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Nvidia",
+        "スタートアップ投資",
+        "AI産業"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "f138d1215c37",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "summary": "2027年にはAI利用コストの低下と構築コストの上昇が予想されている。インフラ統合が進む一方、最先端AI ラボの価格競争力が弱まり、企業の競争戦略と投資先の選択に影響を与えるとみられている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AI価格動向",
+        "2027年予測",
+        "市場構造"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "e5828b63f232",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-29T13:57:14.000Z",
+      "description": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it to use personal information to develop and train \"artif…",
+      "summary": "ソニーは PlayStation ユーザーの個人データを数ヶ月前から AI 学習に利用していたが、プライバシーポリシー変更を先週になって初めて通知した。 12月26日の通知により、同社が個人情報を人工知能開発・学習に使用することが可能になっている。",
+      "category": "プロダクト",
+      "tags": [
+        "PlayStation",
+        "データプライバシー",
+        "AI学習"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "81619deef758",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-29T11:11:29.000Z",
+      "description": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing …",
+      "summary": "Anthropic は Claude Desktop アプリから、ユーザーのデバイス情報を無断で収集していた「Umber Finch」モジュールを削除した。中国の開発者が発見したこの機能は、スパイウェアとして批判されていた。",
+      "category": "プロダクト",
+      "tags": [
+        "Claude",
+        "プライバシー",
+        "セキュリティ"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "921a9d76d810",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-29T04:13:21.000Z",
+      "description": "Hacker News で 430 ポイント獲得。",
+      "summary": "いわゆる「暴走するAI」の事件は、実は外部からのプロンプトによって引き起こされたものであるという指摘である。",
+      "category": "その他",
+      "tags": [
+        "AI安全性",
+        "プロンプト"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "d5c231cb32aa",
+      "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-29T03:00:00.000Z",
+      "description": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。",
+      "summary": "Alibabaの研究チームが、AIモデルに200万円の資金で1年間のネットショップ経営を任せるシミュレーション研究を実施した。AIの長期的なビジネス運用能力を検証し、資産を14倍に増やした例も報告している。",
+      "category": "その他",
+      "tags": [
+        "LLMエージェント",
+        "長期運用",
+        "Alibaba"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "142843032815",
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-29T02:54:02.000Z",
+      "description": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。",
+      "summary": "Anthropicが「Claude」デスクトップアプリの不正利用防止テスト機能を削除した。事前説明なく端末情報を収集していたが、外部の指摘を受けて対応し、関連コードを削除したバージョンを配信した。",
+      "category": "規制/政策",
+      "tags": [
+        "Claude",
+        "プライバシー",
+        "Anthropic"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "8ed48f39644e",
+      "title": "「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "description": "2024年に創業した日本発のAI企業が、半導体チップを大量に確保している。Tenstorrent製チップについては「世界で最も持っている」と説明するほどだ。なぜ、これだけ多くのチップを入手できたのか。",
+      "summary": "2024年創業の日本企業がTenstorrent製AIチップを大量に保有し、世界で最多の量を確保している。短期間で多くのチップを入手できた理由について取材している。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AI半導体",
+        "Tenstorrent",
+        "日本企業"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "1f5be0560e76",
+      "title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "description": "LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が分からないことよりも、利用者が一部に限られることが課題になっている。利用が全社に広がらない原因はどこにあるのか。",
+      "summary": "1300社を対象とした調査によると、中堅・中小企業のAIエージェント活用では、利用方法の不明さより、利用者が一部に限定されることが主な課題であることが判明した。全社展開への課題について詳述している。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AIエージェント",
+        "中堅中小企業",
+        "導入課題"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "0f0602d53d5f",
+      "title": "ダイキン「問い合わせ仕分け」に限界 年間4000件をオラクルのAIでどうさばく？",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-28T22:00:00.000Z",
+      "description": "ダイキン工業の化学事業部には、海外から年間約4000件の問い合わせが寄せられる。翻訳や要約、企業調査にかかる作業をAIで効率化し、関連工数を月間約75時間削減した。",
+      "summary": "ダイキン工業がオラクルのAIを導入し、海外からの年間4000件の問い合わせ業務を効率化した。翻訳や要約、企業調査の作業時間を月間約75時間削減する成果を達成している。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "業務効率化",
+        "Oracle AI",
+        "問い合わせ対応"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "28d3c40a4b0e",
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "url": "https://arxiv.org/abs/2612.45385v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-28T18:59:05.000Z",
+      "description": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects informative lexical patterns from the adaptation corpus and inte…",
+      "summary": "言語モデルの効率的な適応調整手法LexAを提案し、CPUメモリを活用することでGPUメモリ制約を克服しています。大規模なアダプター層を低コストで実現する方法を示しています。",
+      "category": "開発ツール",
+      "tags": [
+        "パラメータ効率化",
+        "ファインチューニング",
+        "メモリ最適化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "f43db7dec840",
+      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+      "url": "https://arxiv.org/abs/2612.45373v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-28T18:56:11.000Z",
+      "description": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is queried. This creates a non-stationary sy…",
+      "summary": "オンライン展開環境で大小の言語モデルを段階的に構成し、ルーターが各クエリへの対応モデルを適応的に選択するシステムを提案しています。リアルタイムの学習と効率性のバランスを取ることを目指しています。",
+      "category": "その他",
+      "tags": [
+        "モデルカスケード",
+        "適応学習",
+        "効率化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "7dbfaaf0ca20",
+      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.45343v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-28T18:43:47.000Z",
+      "description": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion (the full-run baseline) can yield fewer correct answers than the no-improvement baseline…",
+      "summary": "自己改善するAIシステムにおいて、改善の実行時間を制限する必要があることを実証しています。複数の最適化手法の実験結果から、改善を途中で打ち切る方が展開時の性能が向上する場合があることを示しています。",
+      "category": "その他",
+      "tags": [
+        "自己改善",
+        "AI最適化",
+        "計算予算"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5b6788ed7a08",
+      "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+      "url": "https://arxiv.org/abs/2612.45335v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-28T18:35:53.000Z",
+      "description": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection strategy. We introduce PROVE (Proba…",
+      "summary": "視覚的質問応答システムにおいて、確率的推論を用いて複合的な質問に答える手法を提案しています。事前学習済みモデルの不確実性を保持しながら証拠を集め、より正確な回答を生成することを目指しています。",
+      "category": "その他",
+      "tags": [
+        "VQA",
+        "確率推論",
+        "マルチモーダル"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "4827ff7a2f5c",
+      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+      "url": "https://arxiv.org/abs/2612.45306v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-28T18:23:32.000Z",
+      "description": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself. When this evidence is incomplete or selectively surfaced, even correctly specified enforcement logic may permit unauthor…",
+      "summary": "LLMエージェントがタスク範囲外のツール呼び出しを実行することを防ぐ方法を提案。エージェント自身が選択した証拠が不完全な場合でも、権限制約を正しく施行できる仕組みを開発。",
+      "category": "その他",
+      "tags": [
+        "LLMエージェント",
+        "セキュリティ",
+        "権限管理"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "bbc7b1da56cb",
+      "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+      "url": "https://arxiv.org/abs/2612.45258v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-28T17:57:00.000Z",
+      "description": "Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's bank details yet fail to redirect a single payment because it misunderstands the organization's settlement rules. Achieving such outcomes requires joint reasoning about technical dependencies and business dependencies. We introduce EvilBench, an enterprise red-team be…",
+      "summary": "自律型レッドチームエージェントが実際のビジネス影響を引き起こせるかを評価するベンチマークを提案。技術的侵害とビジネス依存関係の両面での推論が必要な、現実的な攻撃シナリオを設定。",
+      "category": "その他",
+      "tags": [
+        "セキュリティ",
+        "エージェント評価",
+        "レッドチーム"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "ceade192577b",
+      "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.45239v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-28T17:47:35.000Z",
+      "description": "Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared context and compounds noisy transcription errors, whereas running every layer on every frame is too slow and grows key-value (KV) caches linearly. Unifying continuous monitoring, native speech interruption,…",
+      "summary": "リアルタイム双方向通信が可能なロボット用マルチモーダルAIモデルを開発。音声割り込みや継続的な監視に対応し、従来の停止・待機型の制限を克服。複数モデルの連携時の文脈の断片化を解決する。",
+      "category": "モデル/研究",
+      "tags": [
+        "ロボット",
+        "マルチモーダル",
+        "リアルタイム処理"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "ecf548ed046d",
+      "title": "Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment",
+      "url": "https://arxiv.org/abs/2612.45238v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-28T17:47:34.000Z",
+      "description": "Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling. However, aligning dLLMs with reinforcement learning (RL) remains a significant challenge, as the marginal likelihood of sequences in masked diffusion is typically intractable, rendering standard policy gradient methods u…",
+      "summary": "拡散型大言語モデルの強化学習による学習を可能にするため、エネルギーベースのギブス分布を利用した手法を提案。従来の政策勾配法では計算不可能だった周辺尤度の問題を解決し、マスク拡散型モデルの学習を実現する。",
+      "category": "モデル/研究",
+      "tags": [
+        "拡散型LLM",
+        "強化学習",
+        "自然言語生成"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5d2c6d498d2c",
+      "title": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
+      "url": "https://arxiv.org/abs/2612.45209v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-28T17:36:06.000Z",
+      "description": "Agent frameworks let large language models (LLMs) write, select and execute code, so a probabilistic component performs work that regulated settings require to be reproducible and validated. Weproposeanarchitectureinwhichthemodelneverperformsregulateddeterministic work: it proposes a plan of registered tool identifiers and references to trusted fields, and code checks the plan and runs approved, h…",
+      "summary": "規制環境においてLLMベースのエージェントが確定的な工程を直接実行できないよう設計。モデルが計画を提案し、検証済みコードのみが実行される架構を提案している。",
+      "category": "規制/政策",
+      "tags": [
+        "LLMエージェント",
+        "規制対応",
+        "リスク管理"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "87cfc561b17e",
+      "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
+      "url": "https://arxiv.org/abs/2612.45199v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-28T17:28:17.000Z",
+      "description": "Security teams protecting Digital Public Infrastructure in resource-constrained regions, such as much of sub-Saharan Africa, face far more SIEM alerts than they can read, with few analysts and little budget for commercial AI products. We present an open-source agentic security operations system built for that setting and running on the free (Basic) license of the Elastic Stack. A triage agent grou…",
+      "summary": "リソース不足の地域における小規模セキュリティチーム向けに、オープンソースのエージェント型SOCシステムを開発。Elastic Stackの無料版上で動作し、SIEM警告の優先度付けを自動化している。",
+      "category": "プロダクト",
+      "tags": [
+        "セキュリティ",
+        "エージェント",
+        "オープンソース"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "1c2e0e566aaf",
+      "title": "Is AI the new calculator? Gains with the tool and learning without it",
+      "url": "https://arxiv.org/abs/2612.45142v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-28T16:55:14.000Z",
+      "description": "Generative artificial intelligence (AI) is often called the new calculator: a tool that raises performance in use without weakening what learners can do alone. We tested this claim by separating tests taken with and without the tool. Study 1 synthesized 39 randomized and quasi-experimental studies. AI raised scores on tests that allowed it (Hedges' g = 0.56), but its effect on tests without it was…",
+      "summary": "生成AIが学習ツールとしての効果について、39件の研究を統合した分析を実施。AIの使用を許可したテストでは成績が向上する一方で、使用不可のテストへの影響について調査している。",
+      "category": "その他",
+      "tags": [
+        "生成AI",
+        "学習効果",
+        "メタ分析"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "3ce72ad7a75f",
+      "title": "TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory",
+      "url": "https://arxiv.org/abs/2612.45072v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-28T16:03:28.000Z",
+      "description": "Dynamic graph memory can organize changing user interactions into retrievable, time-aware entity relations, enabling agents to handle different tasks in a long-running session. However, incomplete handling of information updates creates a new attack surface. We propose TimingAttack, a novel attack that can remain effective after memory updates and defenses. TimingAttack combines three key strategi…",
+      "summary": "動的グラフメモリを使用するAIエージェントの脆弱性を指摘し、メモリ更新後も有効な「TimingAttack」という新たな攻撃手法を提案する研究です。この攻撃は防御機構をも回避する可能性を持ちます。",
+      "category": "その他",
+      "tags": [
+        "セキュリティ",
+        "エージェント",
+        "グラフメモリ"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "0bb2f3398c22",
+      "title": "Bilaterally Equivariant and Modular Architecture for Learning General-Terrain Humanoid Locomotion",
+      "url": "https://arxiv.org/abs/2612.45000v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-28T15:22:31.000Z",
+      "description": "General-terrain humanoid locomotion requires coordinated control to accommodate diverse terrain constraints, such as elevation changes, obstacles, and overhead clearances. When learning behaviors that satisfy such diverse conditions, two challenges arise: first, conflicting control constraints across terrains can hinder optimization and potentially yield suboptimal behavior; second, the bilateral …",
+      "summary": "二国間等変性を備えたモジュール型ニューラルアーキテクチャでヒューマノイドロボットの汎用移動を実現。段差や障害物など多様な地形制約に対応する統合制御学習方式を提案している。",
+      "category": "その他",
+      "tags": [
+        "ヒューマノイドロボット",
+        "深層学習",
+        "汎用運動"
+      ],
+      "importance": 3
+    }
+  ]
+}
