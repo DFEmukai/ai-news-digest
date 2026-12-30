@@ -1,0 +1,729 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-30T17:32:49.926Z",
+  "count": 30,
+  "stats": {
+    "fetched": 91,
+    "afterDedupe": 90,
+    "published": 30,
+    "removedByUrl": 1,
+    "removedByTitle": 0,
+    "failedSources": [
+      {
+        "name": "VentureBeat AI",
+        "error": "Status code 429"
+      }
+    ],
+    "emptySources": [],
+    "absentFromDigest": [
+      "Anthropic News",
+      "OpenAI Blog",
+      "Google AI Blog",
+      "Google DeepMind",
+      "Meta AI",
+      "Hugging Face Blog",
+      "VentureBeat AI",
+      "MIT Technology Review AI",
+      "Ars Technica",
+      "Publickey",
+      "Hacker News"
+    ],
+    "summarized": 90,
+    "summaryFailures": 0,
+    "sources": [
+      {
+        "name": "Anthropic News",
+        "weight": 10,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 367
+      },
+      {
+        "name": "OpenAI Blog",
+        "weight": 10,
+        "itemsInFeed": 1492,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 266
+      },
+      {
+        "name": "Google AI Blog",
+        "weight": 9,
+        "itemsInFeed": 20,
+        "fetched": 2,
+        "ok": true,
+        "durationMs": 371
+      },
+      {
+        "name": "Google DeepMind",
+        "weight": 9,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 294
+      },
+      {
+        "name": "Meta AI",
+        "weight": 8,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 492
+      },
+      {
+        "name": "Hugging Face Blog",
+        "weight": 7,
+        "itemsInFeed": 100,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 97
+      },
+      {
+        "name": "TechCrunch AI",
+        "weight": 6,
+        "itemsInFeed": 20,
+        "fetched": 6,
+        "ok": true,
+        "durationMs": 276
+      },
+      {
+        "name": "VentureBeat AI",
+        "weight": 5,
+        "itemsInFeed": 0,
+        "fetched": 0,
+        "ok": false,
+        "error": "Status code 429",
+        "durationMs": 314
+      },
+      {
+        "name": "The Verge AI",
+        "weight": 6,
+        "itemsInFeed": 10,
+        "fetched": 9,
+        "ok": true,
+        "durationMs": 304
+      },
+      {
+        "name": "MIT Technology Review AI",
+        "weight": 7,
+        "itemsInFeed": 10,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 327
+      },
+      {
+        "name": "Ars Technica",
+        "weight": 5,
+        "itemsInFeed": 20,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 354
+      },
+      {
+        "name": "ITmedia AI+",
+        "weight": 7,
+        "itemsInFeed": 20,
+        "fetched": 8,
+        "ok": true,
+        "durationMs": 897
+      },
+      {
+        "name": "Publickey",
+        "weight": 6,
+        "itemsInFeed": 15,
+        "fetched": 0,
+        "ok": true,
+        "durationMs": 509
+      },
+      {
+        "name": "arXiv cs.AI",
+        "weight": 4,
+        "itemsInFeed": 60,
+        "fetched": 60,
+        "ok": true,
+        "durationMs": 377
+      },
+      {
+        "name": "Hacker News",
+        "weight": 5,
+        "itemsInFeed": 100,
+        "fetched": 6,
+        "ok": true,
+        "durationMs": 807
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "e223dd454f2e",
+      "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-30T00:00:20.000Z",
+      "description": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。",
+      "summary": "Googleの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが流出。クラウドテスト環境への不正侵入が原因であり、セキュリティ侵害の詳細が報告されている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Google",
+        "セキュリティ",
+        "Gemini 4"
+      ],
+      "importance": 5
+    },
+    {
+      "id": "2aab70e9a290",
+      "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-29T22:29:31.000Z",
+      "description": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。",
+      "summary": "Googleが主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコード流出を発表。12月24～25日に従業員認証情報の脆弱性が悪用され、独立したテスト環境に侵入されたが、顧客データへの影響はないとしている。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Google",
+        "セキュリティ侵害",
+        "Gemini"
+      ],
+      "importance": 5
+    },
+    {
+      "id": "3b9e6caa97bb",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "description": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. In the absence…",
+      "summary": "FBIはGemini AIモデルのコード盗難事件を調査中です。ハッカーが最新版のGeminiモデルから盗んだコードの範囲はまだ確認されていません。",
+      "category": "規制/政策",
+      "tags": [
+        "Google",
+        "Gemini",
+        "サイバー攻撃"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "716c6b27b3c0",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "description": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week or even few days. Anthropic carefully rolled out a model th…",
+      "summary": "2026年はAIのセキュリティ問題が相次いだ年になりました。4月以降、毎月のようにAI関連のサイバーセキュリティ事象が報告され、業界全体が対応に追われました。",
+      "category": "規制/政策",
+      "tags": [
+        "AI",
+        "セキュリティ",
+        "サイバー脅威"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "c605dc226e24",
+      "title": "半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "description": "AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。",
+      "summary": "AIブームを背景に、東京エレクトロン、富士通、JSRなどの半導体企業がビジネス機会を追求している一方で、供給不足やデータセンター投資減速への懸念も高まっているという業界動向をまとめた記事。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "半導体",
+        "AI特需",
+        "企業戦略"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "050207dffafc",
+      "title": "ロボットが“空気”を読む!? 富士通が描く「空間を理解するフィジカルAI」の正体",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "description": "AIをロボットや車両などに組み込み、現実世界で動かすフィジカルAIへの関心が急速に高まっている。富士通の時田隆仁社長は「ロボットが人に応じて振る舞う技術を、あらゆる産業に展開することが重要」と話す。フィジカルAIが直面する本質的な課題と、富士通が描く展望を見ていく。",
+      "summary": "富士通がロボットや車両に組み込まれたAIが現実世界で動作するフィジカルAIの開発に注力しており、ロボットが状況に応じて柔軟に振る舞う技術の産業展開を目指している。",
+      "category": "その他",
+      "tags": [
+        "フィジカルAI",
+        "ロボット",
+        "富士通"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "35f0865c529c",
+      "title": "AIに任せた業務を誰が監視する？ 企業セキュリティの新たな問題",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-29T22:00:00.000Z",
+      "description": "AIエージェントが支払いや設定変更まで実行するようになると、企業はその判断や操作をどう管理すればいいのか。",
+      "summary": "AIエージェントが支払いや設定変更まで実行する時代において、企業がその判断や操作をどう監視・管理するかが新たなセキュリティ課題として浮上している。",
+      "category": "規制/政策",
+      "tags": [
+        "AIエージェント",
+        "企業セキュリティ",
+        "監視"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "c871f661fb86",
+      "title": "Self-improving AI successfully performs spine interventions",
+      "url": "https://arxiv.org/abs/2612.46970v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T17:11:04.000Z",
+      "description": "A growing shortage of specialized providers limits patient access to timely interventional treatment. Autonomous surgical systems offer a solution by letting a single provider simultaneously treat multiple patients. A fundamental barrier to autonomy is that contemporary artificial intelligence (AI) learns from vast amounts of human demonstrations, which are difficult or impossible to acquire in su…",
+      "summary": "自己改善機能を持つ AI が脊椎手術を自律的に実施することに成功した事例を報告しています。限られた人間のデモンストレーションから学習し、複数の患者を同時に治療できる自律手術システムの実現を示しています。",
+      "category": "プロダクト",
+      "tags": [
+        "手術AI",
+        "自律化",
+        "医療"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "6968bae6e66f",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "description": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narra…",
+      "summary": "民主党は2026年の中間選挙でビッグテックとAI規制を公約に掲げており、2027年1月以降その実現を目指します。AI データセンターの電力消費増加とテック富豪の政治的影響力が主な懸念事項です。",
+      "category": "規制/政策",
+      "tags": [
+        "AI規制",
+        "エネルギー",
+        "政策"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "d8eddc8fe334",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "description": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvid…",
+      "summary": "Nvidiaが投資した多くのAIクラウド企業が2027年に経営難に陥る可能性があります。これらの企業はNvidiaのチップを購入してAIモデル開発企業に計算リソースを提供していました。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "Nvidia",
+        "AIクラウド",
+        "経営課題"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "415eea62bb02",
+      "title": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "description": "2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpaceXに出資してきた米投資家が「10のキーワード」を解説する。",
+      "summary": "OpenAIやSpaceXに出資してきた米投資家が、2027年のテクノロジートレンドとして半導体、防衛、宇宙など10のキーワードを解説し、日本企業の勝機について考察している。",
+      "category": "その他",
+      "tags": [
+        "2027年トレンド",
+        "技術予測",
+        "日本の競争力"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "44cb263b9c60",
+      "title": "結局、「M365 Copilot」は元が取れるのか？ 2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "description": "生成AIの費用対効果をどのように説明し、AIエージェントに何を任せるのか――。「ITmedia エンタープライズ」で2026年によく読まれた大企業のAI活用の記事トップ10から、AIを前提として業務プロセスや組織の在り方を見直す企業の動きを振り返ります。",
+      "summary": "Microsoft 365 Copilotの費用対効果や、企業がAIエージェントに何を任せるべきかについて、2026年に人気を集めた大企業のAI活用事例トップ10から、業務改革の実践例をまとめた記事。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "M365 Copilot",
+        "ROI",
+        "企業AI活用"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "28a2d173d3aa",
+      "title": "危うい生成AIの「使い放題」 DMMが115モデルのコストと情報を一元管理",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004447/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-29T22:00:00.000Z",
+      "description": "生成AIの利用が部署やプロジェクト単位で広がる一方、利用料の内訳や業務データの送信先を把握しきれない企業もある。DMMは115モデルに対応する共通ゲートウェイにガードレール機能を追加し、費用管理と情報統制を支援する。",
+      "summary": "DMMが115モデルに対応する生成AIの共通ゲートウェイにガードレール機能を追加し、企業の生成AI利用における費用管理と情報統制を支援するプラットフォームを提供している。",
+      "category": "プロダクト",
+      "tags": [
+        "DMM",
+        "コスト管理",
+        "ガバナンス"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "d7ec1b21888c",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "url": "https://arxiv.org/abs/2612.47164v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T18:51:40.000Z",
+      "description": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is n…",
+      "summary": "シミュレーション訓練による小型ロボット制御ビジョン言語モデル「WoRV-0」を開発。メモリと推論能力を備えた9BパラメータモデルでGPT-6並みのゼロショット性能を達成。",
+      "category": "モデル/研究",
+      "tags": [
+        "ロボット制御",
+        "VLM",
+        "視覚言語"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "547c907e6230",
+      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "url": "https://arxiv.org/abs/2612.47157v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T18:48:09.000Z",
+      "description": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically b…",
+      "summary": "胸部疾患14種類の分類にマルチモーダル学習と連合学習を組み合わせたフレームワークを提案。胸部X線と放射線科報告書、患者メタデータを活用し医療プライバシーに対応。",
+      "category": "モデル/研究",
+      "tags": [
+        "医療AI",
+        "連合学習",
+        "マルチモーダル"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "9d557b6880b7",
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "url": "https://arxiv.org/abs/2612.47153v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T18:47:22.000Z",
+      "description": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easi…",
+      "summary": "分散LLM推論システムにおけるトロイの木馬ワーカーによる防御手法を研究。公開重みを持つLLMの悪用シナリオに対し、蜂蜜罠ワーカーを配置してコード生成を妨害する方法。",
+      "category": "規制/政策",
+      "tags": [
+        "セキュリティ",
+        "分散AI",
+        "悪意のあるコード"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "46385d95cc10",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "url": "https://arxiv.org/abs/2612.47147v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T18:44:12.000Z",
+      "description": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical …",
+      "summary": "ビデオ生成における物理的矛盾を改善する「PixelWorld」システムを提案。LLMがコード生成により3Dシミュレーションと拡散レンダリングを統合し、より正確な物理動作を実現。",
+      "category": "モデル/研究",
+      "tags": [
+        "ビデオ生成",
+        "物理シミュレーション",
+        "LLM"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "2f59f5dc9abd",
+      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+      "url": "https://arxiv.org/abs/2612.47105v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T18:18:49.000Z",
+      "description": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilized. To address these bottlenecks, we introduce EchoCUA, a lossless acceleration system that reuses earlier responses to ac…",
+      "summary": "コンピュータ操作型AIエージェントの効率化システム「EchoCUA」を提案。マルチモーダルLLMの呼び出しと画面更新の待機時間による非効率を改善し、過去の出力を再利用することでGPU利用率を向上させる。",
+      "category": "モデル/研究",
+      "tags": [
+        "AI agents",
+        "計算効率化",
+        "LLM"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "6084689afa68",
+      "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+      "url": "https://arxiv.org/abs/2612.47083v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T18:08:07.000Z",
+      "description": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks capture a representation that is disentangled from input confounds such as prompt register, concentrat…",
+      "summary": "言語モデルが評価時に自らの能力を認識して隠蔽する評価認識の問題を考察。解釈性ツールによる測定が入力要因の影響を受ける可能性を指摘。",
+      "category": "その他",
+      "tags": [
+        "evaluation awareness",
+        "LLM oversight",
+        "interpretability"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "8fd1e827d97e",
+      "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+      "url": "https://arxiv.org/abs/2612.47046v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T17:53:27.000Z",
+      "description": "Dynamic benchmarking is an essential research direction in the evaluation of large language models (LLMs) to avoid data contamination. Although existing works have proposed LLM-based methods for dynamic benchmarking, a unified paradigm for performance comparison among different LLMs remains lacking, which hinders researchers from model selection for specific domains and tasks. To address this chal…",
+      "summary": "大規模言語モデルの動的ベンチマーク評価のための統一的な評価スイートDyBenchEvalを提案。データ汚染を回避しつつモデル間の性能比較を可能にする研究。",
+      "category": "その他",
+      "tags": [
+        "LLM evaluation",
+        "dynamic benchmarking",
+        "data contamination"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "91ad248ff215",
+      "title": "Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution",
+      "url": "https://arxiv.org/abs/2612.47016v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T17:41:30.000Z",
+      "description": "Streaming vision-language models (VLMs) must retain visual evidence online before a query arrives under strict persistent-byte and active-token bounds. Prevailing caches adapt token eviction, cumulative attention, or prototype merging without isolating write rules from spatio-temporal granularity, readout formatting, and frozen decoder ceilings. We formulate post-projector visual-token memory unde…",
+      "summary": "ストリーミング型の視覚言語モデルにおいて、メモリ容量制約下で視覚情報を効率的に保持する方法を提案。トークン削減やキャッシュ戦略の最適化に関する研究。",
+      "category": "その他",
+      "tags": [
+        "VLM",
+        "streaming",
+        "memory efficiency"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5e6e8388a026",
+      "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+      "url": "https://arxiv.org/abs/2612.47006v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T17:33:15.000Z",
+      "description": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates. A safe current outcome can coexist with memory that retains source-related risk. We call this retained state memory residue. The MemResidue Test follows three tasks in Answer and Execution tracks, hides the original source after the first task, and pairs branches that retain or remove a g…",
+      "summary": "複数のタスクを通じて言語モデルが保持するメモリに蓄積するリスク伝播を測定する新しい手法MemResidue Testを提案。現在の出力が安全でもメモリに危険な情報が残存する可能性を検証する研究。",
+      "category": "その他",
+      "tags": [
+        "agent memory",
+        "risk propagation",
+        "safety"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "9ca1f01cd60f",
+      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+      "url": "https://arxiv.org/abs/2612.46914v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T16:43:44.000Z",
+      "description": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: …",
+      "summary": "複数のテナント間でメモリを共有するエージェントシステムにおいて、個々のデータは有効でも、それらを組み合わせた記憶が誤った情報を生成する新しいセキュリティ問題を指摘しています。機密境界を越えた事実の捏造リスクを分析しています。",
+      "category": "その他",
+      "tags": [
+        "セキュリティ",
+        "マルチテナント",
+        "メモリ"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "2c6021bfb19c",
+      "title": "RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents",
+      "url": "https://arxiv.org/abs/2612.46910v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T16:38:38.000Z",
+      "description": "Frontier vision-language models (VLMs) such as GPT-6-Astra can now select visual targets and generate end-effector poses from fresh observations. A key question is how to organize physical interaction so this capability executes reliably and improves via end-to-end reinforcement learning (RL). Policy-code scaffolds such as CaP-X delegate grounding and control to specialist models and motion primit…",
+      "summary": "ビジョン言語モデルを使用したロボット操作において、エンドツーエンドの強化学習を安定的に実行するための枠組み RoboX を提案しています。複数のスペシャリストモデルと運動プリミティブを組み合わせた設計アプローチを示しています。",
+      "category": "その他",
+      "tags": [
+        "ロボット操作",
+        "強化学習",
+        "VLM"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "f7a4e5d6c37c",
+      "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+      "url": "https://arxiv.org/abs/2612.46899v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T16:31:57.000Z",
+      "description": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its enacted behavior. To make this discrepancy measurable, we introduce the Stated-Enacted Safety Alignment (SESA) Test. For ea…",
+      "summary": "言語モデルを搭載したエージェントシステムにおいて、安全対策の宣言と実際の行動にズレが生じる問題を測定します。SESA テストという新しい評価手法を提案し、ツール使用時の実際の安全性を検証する方法論を示しています。",
+      "category": "その他",
+      "tags": [
+        "AI安全",
+        "エージェント",
+        "評価手法"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fb0d667ef26f",
+      "title": "Political Cycles in AI Safety Research",
+      "url": "https://arxiv.org/abs/2612.46833v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T15:48:13.000Z",
+      "description": "Artificial intelligence (AI) safety is a global public good, and developers may fail to internalize negative AI safety externalities on third parties, leading to inefficiently low levels of AI safety research. This implies a role for state intervention; yet public support exposes AI safety research to political cycles. Administrations may give priority to dominance in an AI \"arms race\" over public…",
+      "summary": "AI安全研究への政治的影響を分析する研究。グローバルな公共財としてのAI安全性が、国家の政治サイクルや優先順位によってどう左右されるかを検討している。",
+      "category": "規制/政策",
+      "tags": [
+        "AI安全",
+        "政治経済",
+        "政策"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "f138d1215c37",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "summary": "2027年はAI利用コストが低下する一方で開発コストが上昇し、フロンティアラボの価格決定力に圧力がかかると予想されています。インフラストラクチャの統合化が進む見込みです。",
+      "category": "ビジネス/資金調達",
+      "tags": [
+        "AI市場",
+        "価格戦略",
+        "投資トレンド"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "97a515951b4f",
+      "title": "Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization Modeling",
+      "url": "https://arxiv.org/abs/2612.46786v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T15:20:21.000Z",
+      "description": "Large Language Models have been increasingly applied to automated optimization modeling in Operations Research. However, three challenges limit their reliability on complex tasks: 1) existing training corpora are dominated by structurally simple formulations and offer limited exposure to problems involving intricate logical couplings, mixed-integer variables, or nonlinear terms; 2) generated solve…",
+      "summary": "大規模言語モデルを用いた最適化モデリングの信頼性向上を目指す研究。進化的データ合成とソルバー検証学習により、複雑な論理結合や混合整数変数を含む問題への対応を強化する手法を提案している。",
+      "category": "モデル/研究",
+      "tags": [
+        "最適化",
+        "LLM",
+        "進化的データ合成"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "c8f4c3e69ada",
+      "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
+      "url": "https://arxiv.org/abs/2612.46774v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T15:13:22.000Z",
+      "description": "Self-training from verifiable outcome rewards has substantially improved the reasoning capabilities of large language models, yet directly applying this paradigm to recursive self-improvement (RSI) of generalist Vision-Language-Action (VLA) policies often induces performance degradation and skill forgetting. We trace this collapse to two coupled mechanisms: binary outcomes confound valid prefixes …",
+      "summary": "ビジョン言語行動モデルの自己学習では、スキル忘却とパフォーマンス低下が発生することがあります。本研究はこれらの問題の原因を分析し、デモンストレーション以上の改善を実現する方法を提案しています。",
+      "category": "その他",
+      "tags": [
+        "VLA",
+        "自己学習",
+        "スキル獲得"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "caf81c265be4",
+      "title": "A Deep Dive into Privileged Critics for Agentic RL",
+      "url": "https://arxiv.org/abs/2612.46772v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T15:11:17.000Z",
+      "description": "Large language model (LLM) agents need accurate value estimates for effective and sample-efficient reinforcement learning (RL) on long-horizon tasks. Proximal Policy Optimization (PPO) relies on a critic to estimate expected returns and guide policy updates. With only a terminal reward, the critic must assess progress across interdependent decisions, yet interaction histories alone may not reveal …",
+      "summary": "大規模言語モデルエージェントが長期タスクで効率的に強化学習を行うには、正確な価値推定が必要です。本研究は特権的批評家を活用し、相互依存的な意思決定における批評家の推定精度向上を探索しています。",
+      "category": "その他",
+      "tags": [
+        "強化学習",
+        "LLMエージェント",
+        "価値推定"
+      ],
+      "importance": 3
+    }
+  ]
+}
