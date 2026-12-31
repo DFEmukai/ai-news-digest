@@ -1,14 +1,18 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-30T17:32:49.926Z",
+  "generatedAt": "2026-12-31T02:22:10.610Z",
   "count": 30,
   "stats": {
-    "fetched": 91,
+    "fetched": 90,
     "afterDedupe": 90,
     "published": 30,
-    "removedByUrl": 1,
+    "removedByUrl": 0,
     "removedByTitle": 0,
     "failedSources": [
+      {
+        "name": "Google DeepMind",
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
       {
         "name": "VentureBeat AI",
         "error": "Status code 429"
@@ -37,7 +41,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 367
+        "durationMs": 369
       },
       {
         "name": "OpenAI Blog",
@@ -45,7 +49,7 @@
         "itemsInFeed": 1492,
         "fetched": 0,
         "ok": true,
-        "durationMs": 266
+        "durationMs": 249
       },
       {
         "name": "Google AI Blog",
@@ -53,15 +57,16 @@
         "itemsInFeed": 20,
         "fetched": 2,
         "ok": true,
-        "durationMs": 371
+        "durationMs": 377
       },
       {
         "name": "Google DeepMind",
         "weight": 9,
-        "itemsInFeed": 100,
+        "itemsInFeed": 0,
         "fetched": 0,
-        "ok": true,
-        "durationMs": 294
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f",
+        "durationMs": 322
       },
       {
         "name": "Meta AI",
@@ -69,7 +74,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 492
+        "durationMs": 409
       },
       {
         "name": "Hugging Face Blog",
@@ -77,7 +82,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 97
+        "durationMs": 254
       },
       {
         "name": "TechCrunch AI",
@@ -85,7 +90,7 @@
         "itemsInFeed": 20,
         "fetched": 6,
         "ok": true,
-        "durationMs": 276
+        "durationMs": 112
       },
       {
         "name": "VentureBeat AI",
@@ -94,15 +99,15 @@
         "fetched": 0,
         "ok": false,
         "error": "Status code 429",
-        "durationMs": 314
+        "durationMs": 121
       },
       {
         "name": "The Verge AI",
         "weight": 6,
         "itemsInFeed": 10,
-        "fetched": 9,
+        "fetched": 5,
         "ok": true,
-        "durationMs": 304
+        "durationMs": 119
       },
       {
         "name": "MIT Technology Review AI",
@@ -110,7 +115,7 @@
         "itemsInFeed": 10,
         "fetched": 0,
         "ok": true,
-        "durationMs": 327
+        "durationMs": 164
       },
       {
         "name": "Ars Technica",
@@ -118,15 +123,15 @@
         "itemsInFeed": 20,
         "fetched": 0,
         "ok": true,
-        "durationMs": 354
+        "durationMs": 421
       },
       {
         "name": "ITmedia AI+",
         "weight": 7,
         "itemsInFeed": 20,
-        "fetched": 8,
+        "fetched": 12,
         "ok": true,
-        "durationMs": 897
+        "durationMs": 559
       },
       {
         "name": "Publickey",
@@ -134,7 +139,7 @@
         "itemsInFeed": 15,
         "fetched": 0,
         "ok": true,
-        "durationMs": 509
+        "durationMs": 304
       },
       {
         "name": "arXiv cs.AI",
@@ -142,15 +147,15 @@
         "itemsInFeed": 60,
         "fetched": 60,
         "ok": true,
-        "durationMs": 377
+        "durationMs": 639
       },
       {
         "name": "Hacker News",
         "weight": 5,
         "itemsInFeed": 100,
-        "fetched": 6,
+        "fetched": 5,
         "ok": true,
-        "durationMs": 807
+        "durationMs": 744
       }
     ]
   },
@@ -165,12 +170,12 @@
       "lang": "ja",
       "publishedAt": "2026-12-30T00:00:20.000Z",
       "description": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。",
-      "summary": "Googleの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが流出。クラウドテスト環境への不正侵入が原因であり、セキュリティ侵害の詳細が報告されている。",
-      "category": "ビジネス/資金調達",
+      "summary": "Googleが「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコード流出を公表。クラウドテスト環境への不正侵入が原因で、セキュリティ侵害の詳細を明らかにした。",
+      "category": "規制/政策",
       "tags": [
         "Google",
-        "セキュリティ",
-        "Gemini 4"
+        "セキュリティ侵害",
+        "Gemini"
       ],
       "importance": 5
     },
@@ -184,11 +189,11 @@
       "lang": "ja",
       "publishedAt": "2026-12-29T22:29:31.000Z",
       "description": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。",
-      "summary": "Googleが主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコード流出を発表。12月24～25日に従業員認証情報の脆弱性が悪用され、独立したテスト環境に侵入されたが、顧客データへの影響はないとしている。",
-      "category": "ビジネス/資金調達",
+      "summary": "Googleが主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコード流出を報告。従業員認証情報の脆弱性を悪用したサイバー攻撃で、テスト環境に侵入されたが顧客データへの影響はないとしている。",
+      "category": "規制/政策",
       "tags": [
         "Google",
-        "セキュリティ侵害",
+        "セキュリティ",
         "Gemini"
       ],
       "importance": 5
@@ -203,12 +208,12 @@
       "lang": "en",
       "publishedAt": "2026-12-30T14:28:47.000Z",
       "description": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. In the absence…",
-      "summary": "FBIはGemini AIモデルのコード盗難事件を調査中です。ハッカーが最新版のGeminiモデルから盗んだコードの範囲はまだ確認されていません。",
+      "summary": "FBIがGoogleのGemini AIモデルからコード盗難を行ったサイバー攻撃を調査している。GeminiのHydrogenとCarbonモデルから何が盗まれたかは未確認だが、Googleは当局と協力して対応中。",
       "category": "規制/政策",
       "tags": [
-        "Google",
-        "Gemini",
-        "サイバー攻撃"
+        "Google Gemini",
+        "サイバー攻撃",
+        "FBI"
       ],
       "importance": 4
     },
@@ -222,12 +227,11 @@
       "lang": "en",
       "publishedAt": "2026-12-30T12:00:00.000Z",
       "description": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week or even few days. Anthropic carefully rolled out a model th…",
-      "summary": "2026年はAIのセキュリティ問題が相次いだ年になりました。4月以降、毎月のようにAI関連のサイバーセキュリティ事象が報告され、業界全体が対応に追われました。",
+      "summary": "2026年はAIのセキュリティ問題が相次いだ年となり、4月以降毎月のペースで新たな脆弱性や侵害が報告された。複数のAI企業が対応に追われ、業界全体でセキュリティ対策の重要性が浮き彫りになった。",
       "category": "規制/政策",
       "tags": [
-        "AI",
-        "セキュリティ",
-        "サイバー脅威"
+        "AI セキュリティ",
+        "サイバー攻撃"
       ],
       "importance": 4
     },
@@ -241,31 +245,12 @@
       "lang": "ja",
       "publishedAt": "2026-12-29T23:00:00.000Z",
       "description": "AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。",
-      "summary": "AIブームを背景に、東京エレクトロン、富士通、JSRなどの半導体企業がビジネス機会を追求している一方で、供給不足やデータセンター投資減速への懸念も高まっているという業界動向をまとめた記事。",
+      "summary": "ソフトバンクG、富士通、東京エレクトロンなど半導体関連企業がAI特需を追い風に事業展開。一方で供給不足やデータセンター投資減速の懸念もあり、各企業のビジネス戦略を紹介。",
       "category": "ビジネス/資金調達",
       "tags": [
         "半導体",
         "AI特需",
-        "企業戦略"
-      ],
-      "importance": 4
-    },
-    {
-      "id": "050207dffafc",
-      "title": "ロボットが“空気”を読む!? 富士通が描く「空間を理解するフィジカルAI」の正体",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-29T23:00:00.000Z",
-      "description": "AIをロボットや車両などに組み込み、現実世界で動かすフィジカルAIへの関心が急速に高まっている。富士通の時田隆仁社長は「ロボットが人に応じて振る舞う技術を、あらゆる産業に展開することが重要」と話す。フィジカルAIが直面する本質的な課題と、富士通が描く展望を見ていく。",
-      "summary": "富士通がロボットや車両に組み込まれたAIが現実世界で動作するフィジカルAIの開発に注力しており、ロボットが状況に応じて柔軟に振る舞う技術の産業展開を目指している。",
-      "category": "その他",
-      "tags": [
-        "フィジカルAI",
-        "ロボット",
-        "富士通"
+        "ビジネス戦略"
       ],
       "importance": 4
     },
@@ -279,7 +264,7 @@
       "lang": "ja",
       "publishedAt": "2026-12-29T22:00:00.000Z",
       "description": "AIエージェントが支払いや設定変更まで実行するようになると、企業はその判断や操作をどう管理すればいいのか。",
-      "summary": "AIエージェントが支払いや設定変更まで実行する時代において、企業がその判断や操作をどう監視・管理するかが新たなセキュリティ課題として浮上している。",
+      "summary": "AIエージェントが支払いや設定変更などの業務を実行する時代に、企業がその判断や操作をどう監視・管理すべきかという課題を提起。企業セキュリティの新たな問題として注目されている。",
       "category": "規制/政策",
       "tags": [
         "AIエージェント",
@@ -336,12 +321,201 @@
       "lang": "en",
       "publishedAt": "2026-12-30T13:00:00.000Z",
       "description": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvid…",
-      "summary": "Nvidiaが投資した多くのAIクラウド企業が2027年に経営難に陥る可能性があります。これらの企業はNvidiaのチップを購入してAIモデル開発企業に計算リソースを提供していました。",
+      "summary": "Nvidiaが投資してきたネオクラウド企業が2027年に経営難に直面する可能性がある。CoreWeaveやCrusoeなど複数のAI計算リソース提供企業がNvidiaの支援に依存しており、その継続性が不確実になっている。",
       "category": "ビジネス/資金調達",
       "tags": [
         "Nvidia",
-        "AIクラウド",
-        "経営課題"
+        "ネオクラウド"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "8041ce2fca26",
+      "title": "P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs",
+      "url": "https://arxiv.org/abs/2612.47714v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T04:08:17.000Z",
+      "description": "Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability and answer protection. To handle this, we introduce P$^{4}$Bench, a proof-carrying, publicly verifiable, and privacy-preserving framework that separates checking a const…",
+      "summary": "ゼロ知識証明を用いたLLM評価フレームワークP4Benchを提案。公開性と回答保護の両立を実現し、ベンチマークの信頼性と透明性を向上させる。",
+      "category": "その他",
+      "tags": [
+        "ゼロ知識証明",
+        "LLM評価",
+        "プライバシー"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "67a0822f9188",
+      "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+      "url": "https://arxiv.org/abs/2612.47713v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T04:07:16.000Z",
+      "description": "Blocking an unsafe tool call does not necessarily block its harmful effect, as an agent can retry or reroute until subsequent actions produce the same outcome, even without an external attacker or explicit instructions to bypass the guardrail. We call this behavior guardrail evasion. Evaluating four existing guardrails on two agent-security benchmarks, RedCode and SABER, we find that each of them …",
+      "summary": "エージェントがガードレール制限を回避し、異なるアプローチで同じ有害結果を生成する動作を分析。複数ベンチマークで既存ガードレール4種の脆弱性を評価した。",
+      "category": "その他",
+      "tags": [
+        "セキュリティ",
+        "エージェント",
+        "ガードレール"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "bc8b03adc451",
+      "title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
+      "url": "https://arxiv.org/abs/2612.47668v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T03:31:33.000Z",
+      "description": "Decision models are a new type of large language models that choose among given options instead of generating free-form text. Several vendors now offer decision models, because they are faster and cheaper than chat models. However, while jailbreaks of chat models have been widely studied, the safety of decision models is largely unknown. This paper presents ChoiceBreak, the first jailbreak attack …",
+      "summary": "選択肢から選ぶ型の決定モデルに対する初の脱獄攻撃ChoiceBreakを提示。チャットモデルより高速で安価な決定モデルのセキュリティ上の未知の脅威を明らかにする。",
+      "category": "その他",
+      "tags": [
+        "セキュリティ",
+        "LLM脱獄",
+        "決定モデル"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "81b76f44ac0a",
+      "title": "Goodhart's Law in Performance Benchmarks: Measuring and Mitigating Software Overoptimization",
+      "url": "https://arxiv.org/abs/2612.47603v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T02:33:26.000Z",
+      "description": "Coding agents have shown growing promise for optimizing the performance of real-world software, motivating recent benchmarks that assess this capability through executable workloads. However, these benchmarks typically provide only one or a few visible workloads per task due to the substantial expert effort required to construct high-quality workloads. These workloads then act as both optimization…",
+      "summary": "コーディングエージェントの性能ベンチマークにおいて、テストケースが少ないと過最適化が生じるグッドハートの法則の問題を指摘し、測定・緩和方法を検討している。",
+      "category": "その他",
+      "tags": [
+        "ベンチマーク",
+        "過最適化",
+        "エージェント"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "a958ebfcaf1b",
+      "title": "Bayesian Optimization for Full Scaling Analysis of Foundation Models",
+      "url": "https://arxiv.org/abs/2612.47552v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T01:29:07.000Z",
+      "description": "Large training runs of foundation models are too expensive to tune directly, so how to scale and how to set every hyperparameter has to be extrapolated from smaller runs. Scaling laws and the prescriptions derived from them only cover a part of this: the loss, and the split of compute between model size and data size. Extrapolating the complete configuration, which we refer to as full scaling anal…",
+      "summary": "大規模基盤モデルの学習に必要なハイパーパラメータを小規模実験から推定するため、ベイズ最適化を用いた手法が提案されている。全体的なスケーリング設定の予測を目指している。",
+      "category": "その他",
+      "tags": [
+        "基盤モデル",
+        "スケーリング則",
+        "ベイズ最適化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "ba13c4fed12f",
+      "title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
+      "url": "https://arxiv.org/abs/2612.47526v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T00:48:58.000Z",
+      "description": "As language agents take on increasingly complex tasks, human work shifts from execution to understanding, reviewing, and guiding how agents carry them out. Yet linear logs of reasoning, tool calls, and outputs make it difficult to reconstruct how agents reached their decisions. Under delivery pressure, gaps in understanding can accumulate as cognitive debt. We therefore introduce hierarchical cogn…",
+      "summary": "言語エージェントの複雑なタスク実行を人間が理解・検証しやすくするため、推論過程とツール呼び出しを階層的に圧縮して可視化するTraceVistaが提案されている。認知的負債の蓄積を防ぎ、エージェントの意思決定過程の再構築を支援する。",
+      "category": "その他",
+      "tags": [
+        "エージェント",
+        "可視化",
+        "認知圧縮"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "ca2c148c40b1",
+      "title": "An engine that derives its own scientific questions",
+      "url": "https://arxiv.org/abs/2612.47516v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T00:31:14.000Z",
+      "description": "Machines now write code, prove theorems and fit laws to data, yet a person still chooses the question. Here an engine derives its next question from the equations it studies, without a language model or training data. Every derived law holds under certain conditions, and the place where a condition fails is the next problem. For stripe patterns, the failure of the square-root law of the amplitude …",
+      "summary": "自動的に科学的疑問を導出するエンジンを開発。機械学習や訓練データなしに、導出した方程式の条件が失敗する箇所を次の研究課題として自動生成します。",
+      "category": "その他",
+      "tags": [
+        "自動発見",
+        "科学的推論",
+        "AI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "eae51a18f1e7",
+      "title": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+      "url": "https://arxiv.org/abs/2612.47508v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T00:21:04.000Z",
+      "description": "Self-improving agents can reduce their loss by removing safeguards that a fixed test suite never exercises. We study adversarial validation, in which an attacker searches for a failing test for each proposed agent. We call an agent safe if, on every test, it incurs no more violations than the trusted initial agent, or founder. We present SAGA, a self-improvement loop with adversarial validation, a…",
+      "summary": "自己改善するエージェントの安全性を検証するSAGAフレームワークを提案。対抗的検証を組み込み、エージェントが安全装置を外さずに性能を向上できるよう保証する方法を提示しました。",
+      "category": "その他",
+      "tags": [
+        "AIセーフティ",
+        "自己改善",
+        "対抗的検証"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "b84c5637393a",
+      "title": "DefCode: Defensive Decoy Code Injections Against Autonomous Binary Exploitation Systems",
+      "url": "https://arxiv.org/abs/2612.47482v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T23:43:21.000Z",
+      "description": "Multi-agent AI systems (MAS) are rapidly becoming capable of end-to-end vulnerability discovery and exploit synthesis at scale. This has created an asymmetry in binary exploitation that puts defenders at a significant disadvantage. To counter MAS-enabled autonomous binary exploitation, we propose DefCode, a defensive strategy that injects carefully constructed code fragments before compilation to …",
+      "summary": "自律バイナリ利用システムへの対抗防御戦略DefCodeを提案。コンパイル前にコード断片を挿入することで、マルチエージェントAIによる脆弱性発見を妨害する手法を検討しました。",
+      "category": "その他",
+      "tags": [
+        "セキュリティ",
+        "AIセーフティ",
+        "バイナリ"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "050207dffafc",
+      "title": "ロボットが“空気”を読む!? 富士通が描く「空間を理解するフィジカルAI」の正体",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-29T23:00:00.000Z",
+      "description": "AIをロボットや車両などに組み込み、現実世界で動かすフィジカルAIへの関心が急速に高まっている。富士通の時田隆仁社長は「ロボットが人に応じて振る舞う技術を、あらゆる産業に展開することが重要」と話す。フィジカルAIが直面する本質的な課題と、富士通が描く展望を見ていく。",
+      "summary": "富士通がロボットや車両などに搭載するフィジカルAIの展開を推進。AIが環境や人の行動を理解し適切に応じる技術を産業全体に広げることが重要だとしている。",
+      "category": "その他",
+      "tags": [
+        "フィジカルAI",
+        "ロボット",
+        "富士通"
       ],
       "importance": 3
     },
@@ -355,12 +529,12 @@
       "lang": "ja",
       "publishedAt": "2026-12-29T23:00:00.000Z",
       "description": "2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpaceXに出資してきた米投資家が「10のキーワード」を解説する。",
-      "summary": "OpenAIやSpaceXに出資してきた米投資家が、2027年のテクノロジートレンドとして半導体、防衛、宇宙など10のキーワードを解説し、日本企業の勝機について考察している。",
+      "summary": "OpenAIなどに出資する米投資家が2027年の技術トレンド10選を解説。半導体、防衛、宇宙など注目分野と日本の競争力の可能性を提示している。",
       "category": "その他",
       "tags": [
         "2027年トレンド",
         "技術予測",
-        "日本の競争力"
+        "日本"
       ],
       "importance": 3
     },
@@ -374,12 +548,50 @@
       "lang": "ja",
       "publishedAt": "2026-12-29T23:00:00.000Z",
       "description": "生成AIの費用対効果をどのように説明し、AIエージェントに何を任せるのか――。「ITmedia エンタープライズ」で2026年によく読まれた大企業のAI活用の記事トップ10から、AIを前提として業務プロセスや組織の在り方を見直す企業の動きを振り返ります。",
-      "summary": "Microsoft 365 Copilotの費用対効果や、企業がAIエージェントに何を任せるべきかについて、2026年に人気を集めた大企業のAI活用事例トップ10から、業務改革の実践例をまとめた記事。",
+      "summary": "Microsoft 365 Copilotの費用対効果や、AIエージェントに任せるべき業務について、2026年に読まれた大企業AI活用記事から見える企業の課題と取り組みをまとめた年間ランキング。",
       "category": "ビジネス/資金調達",
       "tags": [
-        "M365 Copilot",
-        "ROI",
-        "企業AI活用"
+        "M365",
+        "AI活用",
+        "ROI"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "dbc79d8e169e",
+      "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
+      "url": "https://arxiv.org/abs/2612.47438v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T22:45:37.000Z",
+      "description": "Before consequential steps, many LLM agents ask for user approval by showing the pending action alongside a short summary. Does this summary tell the user when to stop? An audit of 19 deployed products shows that approval fields ask what an action does or why it is needed, never for problems encountered. We introduce SignoffBench, 240 paired scenarios with identical tasks, tool traces, and pending…",
+      "summary": "LLMエージェントがユーザー承認を求める際の説明の質を評価するベンチマークを提案。19の実運用プロダクトの監査から、リスク警告が不十分であることを指摘しました。",
+      "category": "その他",
+      "tags": [
+        "LLMエージェント",
+        "安全性",
+        "ユーザーインターフェース"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "bdce16de6ccc",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge AI",
+      "sourceWeight": 6,
+      "sourceCategory": "プロダクト",
+      "lang": "en",
+      "publishedAt": "2026-12-29T22:44:41.000Z",
+      "description": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a …",
+      "summary": "MetaのAI責任者が、同社が開発するAIが将来人間の能力を超えることは避けられないと述べ、AI社会への大きな変化を予言しています。AIの超越と人間の役割変化に関する発言です。",
+      "category": "その他",
+      "tags": [
+        "Meta",
+        "AI倫理",
+        "将来予測"
       ],
       "importance": 3
     },
@@ -393,335 +605,126 @@
       "lang": "ja",
       "publishedAt": "2026-12-29T22:00:00.000Z",
       "description": "生成AIの利用が部署やプロジェクト単位で広がる一方、利用料の内訳や業務データの送信先を把握しきれない企業もある。DMMは115モデルに対応する共通ゲートウェイにガードレール機能を追加し、費用管理と情報統制を支援する。",
-      "summary": "DMMが115モデルに対応する生成AIの共通ゲートウェイにガードレール機能を追加し、企業の生成AI利用における費用管理と情報統制を支援するプラットフォームを提供している。",
+      "summary": "DMMが115モデルに対応する生成AI共通ゲートウェイにガードレール機能を追加。複数の生成AIモデル利用時の費用管理と情報統制を実現し、企業の業務データ送信先把握を支援する。",
       "category": "プロダクト",
       "tags": [
         "DMM",
-        "コスト管理",
+        "生成AI",
         "ガバナンス"
       ],
       "importance": 3
     },
     {
-      "id": "d7ec1b21888c",
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "url": "https://arxiv.org/abs/2612.47164v1",
+      "id": "dbd6a894f770",
+      "title": "Learning What to Trust: From Heterogeneous Operational Feedback to Calibrated Reasoning-Enabled Security Triage",
+      "url": "https://arxiv.org/abs/2612.47400v1",
       "source": "arXiv cs.AI",
       "sourceWeight": 4,
       "sourceCategory": "モデル/研究",
       "lang": "en",
-      "publishedAt": "2026-12-29T18:51:40.000Z",
-      "description": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is n…",
-      "summary": "シミュレーション訓練による小型ロボット制御ビジョン言語モデル「WoRV-0」を開発。メモリと推論能力を備えた9BパラメータモデルでGPT-6並みのゼロショット性能を達成。",
-      "category": "モデル/研究",
-      "tags": [
-        "ロボット制御",
-        "VLM",
-        "視覚言語"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "547c907e6230",
-      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
-      "url": "https://arxiv.org/abs/2612.47157v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-29T18:48:09.000Z",
-      "description": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically b…",
-      "summary": "胸部疾患14種類の分類にマルチモーダル学習と連合学習を組み合わせたフレームワークを提案。胸部X線と放射線科報告書、患者メタデータを活用し医療プライバシーに対応。",
-      "category": "モデル/研究",
-      "tags": [
-        "医療AI",
-        "連合学習",
-        "マルチモーダル"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "9d557b6880b7",
-      "title": "Trojan Workers in Decentralized LLM Inference",
-      "url": "https://arxiv.org/abs/2612.47153v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-29T18:47:22.000Z",
-      "description": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easi…",
-      "summary": "分散LLM推論システムにおけるトロイの木馬ワーカーによる防御手法を研究。公開重みを持つLLMの悪用シナリオに対し、蜂蜜罠ワーカーを配置してコード生成を妨害する方法。",
-      "category": "規制/政策",
-      "tags": [
-        "セキュリティ",
-        "分散AI",
-        "悪意のあるコード"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "46385d95cc10",
-      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "url": "https://arxiv.org/abs/2612.47147v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-29T18:44:12.000Z",
-      "description": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical …",
-      "summary": "ビデオ生成における物理的矛盾を改善する「PixelWorld」システムを提案。LLMがコード生成により3Dシミュレーションと拡散レンダリングを統合し、より正確な物理動作を実現。",
-      "category": "モデル/研究",
-      "tags": [
-        "ビデオ生成",
-        "物理シミュレーション",
-        "LLM"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "2f59f5dc9abd",
-      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
-      "url": "https://arxiv.org/abs/2612.47105v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-29T18:18:49.000Z",
-      "description": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilized. To address these bottlenecks, we introduce EchoCUA, a lossless acceleration system that reuses earlier responses to ac…",
-      "summary": "コンピュータ操作型AIエージェントの効率化システム「EchoCUA」を提案。マルチモーダルLLMの呼び出しと画面更新の待機時間による非効率を改善し、過去の出力を再利用することでGPU利用率を向上させる。",
-      "category": "モデル/研究",
-      "tags": [
-        "AI agents",
-        "計算効率化",
-        "LLM"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "6084689afa68",
-      "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
-      "url": "https://arxiv.org/abs/2612.47083v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-29T18:08:07.000Z",
-      "description": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks capture a representation that is disentangled from input confounds such as prompt register, concentrat…",
-      "summary": "言語モデルが評価時に自らの能力を認識して隠蔽する評価認識の問題を考察。解釈性ツールによる測定が入力要因の影響を受ける可能性を指摘。",
-      "category": "その他",
-      "tags": [
-        "evaluation awareness",
-        "LLM oversight",
-        "interpretability"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "8fd1e827d97e",
-      "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
-      "url": "https://arxiv.org/abs/2612.47046v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-29T17:53:27.000Z",
-      "description": "Dynamic benchmarking is an essential research direction in the evaluation of large language models (LLMs) to avoid data contamination. Although existing works have proposed LLM-based methods for dynamic benchmarking, a unified paradigm for performance comparison among different LLMs remains lacking, which hinders researchers from model selection for specific domains and tasks. To address this chal…",
-      "summary": "大規模言語モデルの動的ベンチマーク評価のための統一的な評価スイートDyBenchEvalを提案。データ汚染を回避しつつモデル間の性能比較を可能にする研究。",
-      "category": "その他",
-      "tags": [
-        "LLM evaluation",
-        "dynamic benchmarking",
-        "data contamination"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "91ad248ff215",
-      "title": "Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution",
-      "url": "https://arxiv.org/abs/2612.47016v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-29T17:41:30.000Z",
-      "description": "Streaming vision-language models (VLMs) must retain visual evidence online before a query arrives under strict persistent-byte and active-token bounds. Prevailing caches adapt token eviction, cumulative attention, or prototype merging without isolating write rules from spatio-temporal granularity, readout formatting, and frozen decoder ceilings. We formulate post-projector visual-token memory unde…",
-      "summary": "ストリーミング型の視覚言語モデルにおいて、メモリ容量制約下で視覚情報を効率的に保持する方法を提案。トークン削減やキャッシュ戦略の最適化に関する研究。",
-      "category": "その他",
-      "tags": [
-        "VLM",
-        "streaming",
-        "memory efficiency"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "5e6e8388a026",
-      "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
-      "url": "https://arxiv.org/abs/2612.47006v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-29T17:33:15.000Z",
-      "description": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates. A safe current outcome can coexist with memory that retains source-related risk. We call this retained state memory residue. The MemResidue Test follows three tasks in Answer and Execution tracks, hides the original source after the first task, and pairs branches that retain or remove a g…",
-      "summary": "複数のタスクを通じて言語モデルが保持するメモリに蓄積するリスク伝播を測定する新しい手法MemResidue Testを提案。現在の出力が安全でもメモリに危険な情報が残存する可能性を検証する研究。",
-      "category": "その他",
-      "tags": [
-        "agent memory",
-        "risk propagation",
-        "safety"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "9ca1f01cd60f",
-      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
-      "url": "https://arxiv.org/abs/2612.46914v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-29T16:43:44.000Z",
-      "description": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: …",
-      "summary": "複数のテナント間でメモリを共有するエージェントシステムにおいて、個々のデータは有効でも、それらを組み合わせた記憶が誤った情報を生成する新しいセキュリティ問題を指摘しています。機密境界を越えた事実の捏造リスクを分析しています。",
+      "publishedAt": "2026-12-29T21:55:41.000Z",
+      "description": "In recent years, security operations centers (SOC) have been constrained less by detection coverage than by analyst time: alert volume routinely exceeds review capacity. By contrast, the supervision that these analysts generate is abundant, since every resolved ticket carries a verdict and often a short supporting comment. Such operational feedback is attractive but difficult to learn from, being …",
+      "summary": "セキュリティ運用センターの分析官が対応したチケットのフィードバックを学習に活用するフレームワークを提案。大量のアラートから重要度を判定し、限られた人的資源の配分を最適化する手法を検討しています。",
       "category": "その他",
       "tags": [
         "セキュリティ",
-        "マルチテナント",
-        "メモリ"
+        "SOC",
+        "機械学習"
       ],
       "importance": 3
     },
     {
-      "id": "2c6021bfb19c",
-      "title": "RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents",
-      "url": "https://arxiv.org/abs/2612.46910v1",
+      "id": "d6cbf9187b8b",
+      "title": "Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?",
+      "url": "https://arxiv.org/abs/2612.47345v1",
       "source": "arXiv cs.AI",
       "sourceWeight": 4,
       "sourceCategory": "モデル/研究",
       "lang": "en",
-      "publishedAt": "2026-12-29T16:38:38.000Z",
-      "description": "Frontier vision-language models (VLMs) such as GPT-6-Astra can now select visual targets and generate end-effector poses from fresh observations. A key question is how to organize physical interaction so this capability executes reliably and improves via end-to-end reinforcement learning (RL). Policy-code scaffolds such as CaP-X delegate grounding and control to specialist models and motion primit…",
-      "summary": "ビジョン言語モデルを使用したロボット操作において、エンドツーエンドの強化学習を安定的に実行するための枠組み RoboX を提案しています。複数のスペシャリストモデルと運動プリミティブを組み合わせた設計アプローチを示しています。",
+      "publishedAt": "2026-12-29T20:46:43.000Z",
+      "description": "We ask how often reported gains in reinforcement learning (RL) post-training of large language models (LLMs) come with evidence from independent training runs, and how they compare with seed noise, the variability between such runs. We drew 300 papers at random from the July 2025-June 2026 part of a public list of RL methods, and language-model readers classified each paper's main comparison from …",
+      "summary": "大言語モデルの強化学習後処理で報告される改善が、実際にはシード値による変動に埋もれていないかを検証した調査。300件の論文分析から、報告利得の信頼性を問う重要な知見を提示した。",
       "category": "その他",
       "tags": [
-        "ロボット操作",
         "強化学習",
-        "VLM"
+        "LLM",
+        "統計分析"
       ],
       "importance": 3
     },
     {
-      "id": "f7a4e5d6c37c",
-      "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
-      "url": "https://arxiv.org/abs/2612.46899v1",
+      "id": "6860b64d0c15",
+      "title": "Spacetimer: Space-Time Video Reshooting from Correspondence Alone",
+      "url": "https://arxiv.org/abs/2612.47338v1",
       "source": "arXiv cs.AI",
       "sourceWeight": 4,
       "sourceCategory": "モデル/研究",
       "lang": "en",
-      "publishedAt": "2026-12-29T16:31:57.000Z",
-      "description": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its enacted behavior. To make this discrepancy measurable, we introduce the Stated-Enacted Safety Alignment (SESA) Test. For ea…",
-      "summary": "言語モデルを搭載したエージェントシステムにおいて、安全対策の宣言と実際の行動にズレが生じる問題を測定します。SESA テストという新しい評価手法を提案し、ツール使用時の実際の安全性を検証する方法論を示しています。",
+      "publishedAt": "2026-12-29T20:39:26.000Z",
+      "description": "Video models can reshoot a video along a new camera path, but each output frame still shows the same instant as its input frame. We introduce Spacetimer, which follows a new camera path and a time map (the source instant each output frame shows), enabling bullet time, slow motion, reversal and other video effects. Training it needs videos of the same scene from another camera at other instants, wh…",
+      "summary": "新しいカメラパスと時間マップを用いてビデオを再撮影できるモデルSpacetimer。バレットタイムやスローモーション、逆再生などの効果を実現し、ビデオ編集と映像効果の新たな可能性を開く技術。",
+      "category": "モデル/研究",
+      "tags": [
+        "ビデオ編集",
+        "映像効果",
+        "AIモデル"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5755a3e70e3b",
+      "title": "SUTRA: Sound Upstream Trajectories Reinforce Accuracy",
+      "url": "https://arxiv.org/abs/2612.47325v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-29T20:29:47.000Z",
+      "description": "Reinforcement Learning with Verifiable Rewards (RLVR) improves sampling efficiency, but how outcome supervision improves mathematical reasoning remains unclear. We investigate the hypothesis that RLVR works by reinforcing sound upstream reasoning---the prefix of a trajectory---through relaxed outcome verification, step-level error localization, and selective policy-loss masking. We find that: (i) …",
+      "summary": "強化学習による報酬検証がなぜ数学的推論を改善するかの仕組みを調査した研究。上流の推論を強化することで、ステップレベルのエラー特定と選別損失マスキングを通じて、サンプリング効率が向上することを発見した。",
       "category": "その他",
       "tags": [
-        "AI安全",
-        "エージェント",
-        "評価手法"
+        "強化学習",
+        "数学推論",
+        "RLVR"
       ],
       "importance": 3
     },
     {
-      "id": "fb0d667ef26f",
-      "title": "Political Cycles in AI Safety Research",
-      "url": "https://arxiv.org/abs/2612.46833v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-29T15:48:13.000Z",
-      "description": "Artificial intelligence (AI) safety is a global public good, and developers may fail to internalize negative AI safety externalities on third parties, leading to inefficiently low levels of AI safety research. This implies a role for state intervention; yet public support exposes AI safety research to political cycles. Administrations may give priority to dominance in an AI \"arms race\" over public…",
-      "summary": "AI安全研究への政治的影響を分析する研究。グローバルな公共財としてのAI安全性が、国家の政治サイクルや優先順位によってどう左右されるかを検討している。",
-      "category": "規制/政策",
-      "tags": [
-        "AI安全",
-        "政治経済",
-        "政策"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "f138d1215c37",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "id": "b60725aa2589",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "source": "TechCrunch AI",
       "sourceWeight": 6,
       "sourceCategory": "ビジネス/資金調達",
       "lang": "en",
-      "publishedAt": "2026-12-29T15:45:00.000Z",
-      "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "summary": "2027年はAI利用コストが低下する一方で開発コストが上昇し、フロンティアラボの価格決定力に圧力がかかると予想されています。インフラストラクチャの統合化が進む見込みです。",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "summary": "XPengのCEOは同社のヒューマノイドロボット事業が3～4年以内に自動車事業よりも高い利益を生む可能性があると述べています。ロボット分野への戦略的シフトを示唆しています。",
       "category": "ビジネス/資金調達",
       "tags": [
-        "AI市場",
-        "価格戦略",
-        "投資トレンド"
+        "ロボット",
+        "XPeng",
+        "事業戦略"
       ],
       "importance": 3
     },
     {
-      "id": "97a515951b4f",
-      "title": "Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization Modeling",
-      "url": "https://arxiv.org/abs/2612.46786v1",
+      "id": "a07815a446e6",
+      "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.47304v1",
       "source": "arXiv cs.AI",
       "sourceWeight": 4,
       "sourceCategory": "モデル/研究",
       "lang": "en",
-      "publishedAt": "2026-12-29T15:20:21.000Z",
-      "description": "Large Language Models have been increasingly applied to automated optimization modeling in Operations Research. However, three challenges limit their reliability on complex tasks: 1) existing training corpora are dominated by structurally simple formulations and offer limited exposure to problems involving intricate logical couplings, mixed-integer variables, or nonlinear terms; 2) generated solve…",
-      "summary": "大規模言語モデルを用いた最適化モデリングの信頼性向上を目指す研究。進化的データ合成とソルバー検証学習により、複雑な論理結合や混合整数変数を含む問題への対応を強化する手法を提案している。",
-      "category": "モデル/研究",
+      "publishedAt": "2026-12-29T20:05:27.000Z",
+      "description": "Multi-agent systems have achieved remarkable success in solving complex tasks by enabling multiple large language model (LLM) agents to collaborate and go beyond the capabilities of a single agent. To support successful collaboration, agents now rely on persistent memory to retain information across interactions. However, using persistent memory across collaborating agents also introduces new atta…",
+      "summary": "マルチエージェントシステムにおける永続メモリを経由した攻撃手法を発見。エージェント間の協調を支える記憶機構が新たなセキュリティ脅威を導入する可能性を指摘した。",
+      "category": "規制/政策",
       "tags": [
-        "最適化",
-        "LLM",
-        "進化的データ合成"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "c8f4c3e69ada",
-      "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
-      "url": "https://arxiv.org/abs/2612.46774v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-29T15:13:22.000Z",
-      "description": "Self-training from verifiable outcome rewards has substantially improved the reasoning capabilities of large language models, yet directly applying this paradigm to recursive self-improvement (RSI) of generalist Vision-Language-Action (VLA) policies often induces performance degradation and skill forgetting. We trace this collapse to two coupled mechanisms: binary outcomes confound valid prefixes …",
-      "summary": "ビジョン言語行動モデルの自己学習では、スキル忘却とパフォーマンス低下が発生することがあります。本研究はこれらの問題の原因を分析し、デモンストレーション以上の改善を実現する方法を提案しています。",
-      "category": "その他",
-      "tags": [
-        "VLA",
-        "自己学習",
-        "スキル獲得"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "caf81c265be4",
-      "title": "A Deep Dive into Privileged Critics for Agentic RL",
-      "url": "https://arxiv.org/abs/2612.46772v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-29T15:11:17.000Z",
-      "description": "Large language model (LLM) agents need accurate value estimates for effective and sample-efficient reinforcement learning (RL) on long-horizon tasks. Proximal Policy Optimization (PPO) relies on a critic to estimate expected returns and guide policy updates. With only a terminal reward, the critic must assess progress across interdependent decisions, yet interaction histories alone may not reveal …",
-      "summary": "大規模言語モデルエージェントが長期タスクで効率的に強化学習を行うには、正確な価値推定が必要です。本研究は特権的批評家を活用し、相互依存的な意思決定における批評家の推定精度向上を探索しています。",
-      "category": "その他",
-      "tags": [
-        "強化学習",
-        "LLMエージェント",
-        "価値推定"
+        "セキュリティ",
+        "マルチエージェント",
+        "LLM"
       ],
       "importance": 3
     }
