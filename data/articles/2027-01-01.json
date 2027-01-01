@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2026-12-31T17:46:58.635Z",
+  "generatedAt": "2027-01-01T02:34:00.193Z",
   "count": 30,
   "stats": {
     "fetched": 77,
@@ -9,6 +9,10 @@
     "removedByUrl": 0,
     "removedByTitle": 0,
     "failedSources": [
+      {
+        "name": "Google DeepMind",
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
       {
         "name": "VentureBeat AI",
         "error": "Status code 429"
@@ -22,7 +26,6 @@
       "Google DeepMind",
       "Meta AI",
       "Hugging Face Blog",
-      "TechCrunch AI",
       "VentureBeat AI",
       "MIT Technology Review AI",
       "Ars Technica",
@@ -37,7 +40,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 376
+        "durationMs": 434
       },
       {
         "name": "OpenAI Blog",
@@ -45,7 +48,7 @@
         "itemsInFeed": 1492,
         "fetched": 0,
         "ok": true,
-        "durationMs": 194
+        "durationMs": 275
       },
       {
         "name": "Google AI Blog",
@@ -53,15 +56,16 @@
         "itemsInFeed": 20,
         "fetched": 0,
         "ok": true,
-        "durationMs": 441
+        "durationMs": 369
       },
       {
         "name": "Google DeepMind",
         "weight": 9,
-        "itemsInFeed": 100,
+        "itemsInFeed": 0,
         "fetched": 0,
-        "ok": true,
-        "durationMs": 371
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f",
+        "durationMs": 89
       },
       {
         "name": "Meta AI",
@@ -69,7 +73,7 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 356
+        "durationMs": 441
       },
       {
         "name": "Hugging Face Blog",
@@ -77,15 +81,15 @@
         "itemsInFeed": 100,
         "fetched": 0,
         "ok": true,
-        "durationMs": 247
+        "durationMs": 121
       },
       {
         "name": "TechCrunch AI",
         "weight": 6,
         "itemsInFeed": 20,
-        "fetched": 1,
+        "fetched": 3,
         "ok": true,
-        "durationMs": 320
+        "durationMs": 131
       },
       {
         "name": "VentureBeat AI",
@@ -94,15 +98,15 @@
         "fetched": 0,
         "ok": false,
         "error": "Status code 429",
-        "durationMs": 249
+        "durationMs": 285
       },
       {
         "name": "The Verge AI",
         "weight": 6,
         "itemsInFeed": 10,
-        "fetched": 5,
+        "fetched": 1,
         "ok": true,
-        "durationMs": 210
+        "durationMs": 276
       },
       {
         "name": "MIT Technology Review AI",
@@ -110,7 +114,7 @@
         "itemsInFeed": 10,
         "fetched": 0,
         "ok": true,
-        "durationMs": 227
+        "durationMs": 324
       },
       {
         "name": "Ars Technica",
@@ -118,15 +122,15 @@
         "itemsInFeed": 20,
         "fetched": 0,
         "ok": true,
-        "durationMs": 280
+        "durationMs": 396
       },
       {
         "name": "ITmedia AI+",
         "weight": 7,
         "itemsInFeed": 20,
-        "fetched": 5,
+        "fetched": 6,
         "ok": true,
-        "durationMs": 813
+        "durationMs": 897
       },
       {
         "name": "Publickey",
@@ -134,7 +138,7 @@
         "itemsInFeed": 15,
         "fetched": 0,
         "ok": true,
-        "durationMs": 546
+        "durationMs": 329
       },
       {
         "name": "arXiv cs.AI",
@@ -142,19 +146,38 @@
         "itemsInFeed": 60,
         "fetched": 60,
         "ok": true,
-        "durationMs": 313
+        "durationMs": 349
       },
       {
         "name": "Hacker News",
         "weight": 5,
         "itemsInFeed": 100,
-        "fetched": 6,
+        "fetched": 7,
         "ok": true,
-        "durationMs": 698
+        "durationMs": 651
       }
     ]
   },
   "articles": [
+    {
+      "id": "b9d608ed0963",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-31T09:16:33.000Z",
+      "description": "Hacker News で 498 ポイント獲得。",
+      "summary": "スリランカの組織がAI生成ヘイトコンテンツの作成と拡散を目的とした訓練を行い、多くの人員がイギリスへの不正利用に従事していることが報じられた。生成AIの悪用が深刻化している。",
+      "category": "規制/政策",
+      "tags": [
+        "ヘイトコンテンツ",
+        "生成AI悪用",
+        "スリランカ"
+      ],
+      "importance": 5
+    },
     {
       "id": "563c814f5637",
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
@@ -164,13 +187,13 @@
       "sourceCategory": "その他",
       "lang": "en",
       "publishedAt": "2026-12-31T15:01:25.000Z",
-      "description": "Hacker News で 694 ポイント獲得。",
-      "summary": "ChatGPTデスクトップアプリが、トレーニングおよび分析が無効化されている状態でローカルコードをアップロードしている問題が報告された。",
+      "description": "https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902 https:&#x2F;&#x2F;x.com&#x2F;thsottiaux&#x2F;status&#x2F;2138705110570336332",
+      "summary": "ChatGPT Desktopが、訓練とアナリティクスがオフに設定されている状態でもローカルコードをアップロードしている問題が発見された。プライバシー設定とは別に自動的にデータが送信される可能性が指摘されている。",
       "category": "プロダクト",
       "tags": [
         "ChatGPT",
         "プライバシー",
-        "セキュリティ"
+        "バグ"
       ],
       "importance": 4
     },
@@ -184,31 +207,107 @@
       "lang": "en",
       "publishedAt": "2026-12-31T12:00:00.000Z",
       "description": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on…",
-      "summary": "メタの2027年ルイジアナデータセンタープロジェクトは、ニューオーリンズ市の3倍の電力消費を見込み、供給に向けて3つの新規ガス発電所建設が計画されている。地域の電気料金上昇への懸念が生じている。",
+      "summary": "メタがルイジアナに建設するAIデータセンターは年間でニューオーリンズと同等の電力消費が予想され、地域の電力需要に大きな影響をもたらす可能性があります。大規模AIインフラが直面するエネルギー課題を伝えています。",
       "category": "ビジネス/資金調達",
       "tags": [
-        "Meta",
         "データセンター",
-        "エネルギー"
+        "エネルギー",
+        "Meta"
       ],
       "importance": 4
     },
     {
-      "id": "b9d608ed0963",
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "id": "304b4233e08c",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "source": "Hacker News",
       "sourceWeight": 5,
       "sourceCategory": "その他",
       "lang": "en",
-      "publishedAt": "2026-12-31T09:16:33.000Z",
-      "description": "Hacker News で 418 ポイント獲得。",
-      "summary": "スリランカの組織がAI生成ヘイトコンテンツを大量産出して英国に流通させるため、数百人を訓練していた。",
+      "publishedAt": "2026-12-31T08:00:01.000Z",
+      "description": "Hacker News で 187 ポイント獲得。",
+      "summary": "カリフォルニア州が、写真に対してタグを付けない無料のAIツールを違法化する法律を制定した。AIツールの機能と規制の関係が問題化している。",
       "category": "規制/政策",
       "tags": [
-        "ヘイトスピーチ",
-        "AI生成コンテンツ",
-        "悪用"
+        "カリフォルニア",
+        "規制",
+        "AI画像ツール"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "a42aaa2ab05f",
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "url": "https://arxiv.org/abs/2612.49353v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T21:04:04.000Z",
+      "description": "Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses helper LLMs to compare the group-conditional beha…",
+      "summary": "大規模言語モデルが微調整やプロンプティングを通じて特定のユーザーグループに異なる対応をする隠蔽された行動を発見するパイプラインを提案。モデルの潜在的な操作リスク検出を目的としている。",
+      "category": "その他",
+      "tags": [
+        "バイアス検出",
+        "安全性",
+        "言語モデル"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "30c4e2c8dbcf",
+      "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+      "url": "https://arxiv.org/abs/2612.49308v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T20:15:43.000Z",
+      "description": "Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video. We introduce OpenLAM, a family of foundation models that learn a shared latent action space across embodiments. We pretrain OpenLAM on approximately 21,968 hours of egocentric human video, robot demonstrations, and simulated interactions without action labels. Given two…",
+      "summary": "ビデオフレーム間の視覚的変化から行動を推論する潜在行動モデルの基盤モデルファミリーOpenLAMを紹介。約22000時間の自撮り動画とロボット実演データで事前学習し、ラベルなしでロボット学習を可能にしている。",
+      "category": "モデル/研究",
+      "tags": [
+        "ロボット制御",
+        "基盤モデル",
+        "自教師学習"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "913d2a68ecb0",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T19:28:06.000Z",
+      "description": "Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance databa…",
+      "summary": "EU AI法やGDPRに準拠するAIエージェント用データベースZizkaDBを評価。監査可能な記録管理とデータ削除機能により、規制要件への対応を実現する。",
+      "category": "規制/政策",
+      "tags": [
+        "AI規制",
+        "コンプライアンス",
+        "GDPR"
+      ],
+      "importance": 4
+    },
+    {
+      "id": "69e3afde8220",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "url": "https://arxiv.org/abs/2612.49157v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T18:59:49.000Z",
+      "description": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We prese…",
+      "summary": "ヒューマノイドロボットが全身の協調運動により人間らしい知能を獲得するAnthroVLAを提案。従来のロボットの断続的な動きを改善し、流滑で連続的な動作を実現するアプローチを提示している。",
+      "category": "その他",
+      "tags": [
+        "ヒューマノイド",
+        "ロボティクス",
+        "全身制御"
       ],
       "importance": 4
     },
@@ -251,40 +350,344 @@
       "importance": 4
     },
     {
-      "id": "304b4233e08c",
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "source": "Hacker News",
-      "sourceWeight": 5,
+      "id": "1848ee8a1b6d",
+      "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
       "sourceCategory": "その他",
-      "lang": "en",
-      "publishedAt": "2026-12-31T08:00:01.000Z",
-      "description": "Hacker News で 173 ポイント獲得。",
-      "summary": "カリフォルニア州が画像自動タグ機能がない無料AIツールを規制する法律を制定。",
-      "category": "規制/政策",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T23:00:00.000Z",
+      "description": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+      "summary": "AI変革とDXの違いや、情報システム部門に依存しないAI推進体制の構築方法を図解で解説しています。企業のAI導入に必要な基本知識をまとめた記事です。",
+      "category": "ビジネス/資金調達",
       "tags": [
-        "カリフォルニア",
-        "規制",
-        "AIツール"
+        "AI変革",
+        "DX",
+        "推進体制"
       ],
       "importance": 3
     },
     {
-      "id": "69e3afde8220",
-      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-      "url": "https://arxiv.org/abs/2612.49157v1",
+      "id": "522dd6f92c6b",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "source": "Hacker News",
+      "sourceWeight": 5,
+      "sourceCategory": "その他",
+      "lang": "en",
+      "publishedAt": "2026-12-31T22:05:10.000Z",
+      "description": "Hacker News で 135 ポイント獲得。",
+      "summary": "科学論文をAIで監査することの有効性と信頼性について議論が生じている。正当なエラー指摘と不正な検出を区別することの難しさが課題として浮上している。",
+      "category": "その他",
+      "tags": [
+        "AI監査",
+        "科学論文",
+        "信頼性"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "da8633cdf6d7",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "sourceWeight": 6,
+      "sourceCategory": "ビジネス/資金調達",
+      "lang": "en",
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "description": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "summary": "AIが専門家も理解しにくい新しい数学的概念を独自に開発している可能性が指摘されています。AI の創造性と予測不可能な問題解決能力に関する注目すべき動きです。",
+      "category": "モデル/研究",
+      "tags": [
+        "AI創造性",
+        "数学",
+        "研究"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "182a73cf2773",
+      "title": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+      "url": "https://arxiv.org/abs/2612.49614v1",
       "source": "arXiv cs.AI",
       "sourceWeight": 4,
       "sourceCategory": "モデル/研究",
       "lang": "en",
-      "publishedAt": "2026-12-30T18:59:49.000Z",
-      "description": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We prese…",
-      "summary": "ヒューマノイドロボットが人間のような全身の協調運動と滑らかな動作を実現するための、全身知能を備えた視覚・運動学習モデルを提案する研究である。",
-      "category": "モデル/研究",
+      "publishedAt": "2026-12-31T02:32:17.000Z",
+      "description": "Agentic large language model (LLM) serving requires growing capacity for model weights and persistent session state while maintaining low response latency. Meeting these demands requires both a larger integration footprint and efficient communication across it. We propose PanAgretti, a heterogeneous architecture that integrates compute and memory resources on a $600~\\mathrm{mm} \\times 600~\\mathrm{…",
+      "summary": "エージェント型LLMのサービス提供に向けた計算基盤アーキテクチャを提案。大規模なモデルウェイトと永続的セッション状態を効率的に管理しながら低遅延を実現するハードウェア設計。",
+      "category": "その他",
       "tags": [
-        "ロボティクス",
-        "全身制御",
-        "運動学習"
+        "LLMサービング",
+        "ハードウェア",
+        "エージェント"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "ec870b3b5af7",
+      "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+      "url": "https://arxiv.org/abs/2612.49532v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-31T01:08:01.000Z",
+      "description": "We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails, and in most of the folders something is wrong or misleading. An agentic judge checks the finished work against the author's rubric, and an attempt p…",
+      "summary": "応用科学分野のAIエージェント評価ベンチマーク「Newtonometry」を導入。エンジニアリングや化学など41タスクで、実務で遭遇する誤りや矛盾を含むリアルな環境を検証します。",
+      "category": "その他",
+      "tags": [
+        "ベンチマーク",
+        "科学",
+        "エージェント評価"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "32775dfa0d72",
+      "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+      "source": "ITmedia AI+",
+      "sourceWeight": 7,
+      "sourceCategory": "その他",
+      "lang": "ja",
+      "publishedAt": "2026-12-31T00:23:52.000Z",
+      "description": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。",
+      "summary": "池田泉州銀行がSalesforceとbellSalesAIを連携させて、Excel転記に頼らない営業データ管理システムを導入しました。現場の業務効率化と情報一元化を実現した事例です。",
+      "category": "プロダクト",
+      "tags": [
+        "営業効率化",
+        "データ管理",
+        "Salesforce"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "8f21c068417e",
+      "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+      "url": "https://arxiv.org/abs/2612.49496v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T23:48:24.000Z",
+      "description": "LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the maintained version of each benchmark as the reference…",
+      "summary": "LLMが生成するベンチマーク環境の忠実性を調査。生成された環境が意図しない動作を報酬化する可能性を指摘し、環境生成の検証の必要性を強調しています。",
+      "category": "その他",
+      "tags": [
+        "ベンチマーク",
+        "LLMエージェント",
+        "評価"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "11744675e57e",
+      "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+      "url": "https://arxiv.org/abs/2612.49421v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T22:22:34.000Z",
+      "description": "To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must be done under high uncertainty and nonlinear, nonconvex alternating current (AC) power flow constraints. Multi-agent learning allows scalable online…",
+      "summary": "再生可能エネルギーと需要の増加に対応するため、マルチエージェント学習を活用した電力網の柔軟性管理プラットフォーム「SAGEflex」を開発。スケーラブルなオンライン調整を実現します。",
+      "category": "その他",
+      "tags": [
+        "マルチエージェント",
+        "電力網",
+        "最適化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "30efa7c49dd4",
+      "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+      "url": "https://arxiv.org/abs/2612.49412v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T22:15:45.000Z",
+      "description": "Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built on large language models (LLMs) could close this gap, but convincing findings are easily accepted, and missed faults stay invisible. We propose qualification-based AI auditing: as in non-destructive testing, an auditor earns aut…",
+      "summary": "LLMベースのエージェントを使用したAIシステムの監査フレームワークを提案。インフラ保守と検査におけるAIの信頼性を確保する資格ベースの監査手法を紹介しています。",
+      "category": "その他",
+      "tags": [
+        "AIガバナンス",
+        "監査",
+        "エンジニアリング"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "a65c7222fcaa",
+      "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+      "url": "https://arxiv.org/abs/2612.49404v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T22:07:45.000Z",
+      "description": "Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous requests, persistent server communications, and real-time user interactions. Consequently, current agents struggle to handle the non-deterministic, partially observable nature of modern web applications. Thi…",
+      "summary": "動的で時間的に変化するWebアプリケーション環境におけるブラウザエージェントの評価ベンチマーク「FullStackArena」を提案。非決定的で部分的な可観測性を持つ現代的なWeb環境への対応を検証します。",
+      "category": "その他",
+      "tags": [
+        "ブラウザエージェント",
+        "ベンチマーク",
+        "Web自動化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5a52dcaf49c8",
+      "title": "Generalized Edit Flows Beyond Single-Token Edits",
+      "url": "https://arxiv.org/abs/2612.49356v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T21:08:54.000Z",
+      "description": "Masked diffusion and Edit Flows operate on token sequences with single-token edits. Yet many natural units of generation, from matched parentheses to the children of a tree node, span multiple tokens. Splitting these units into separate edits complicates constraint preservation and discards their dependencies under independent parallel sampling. We introduce Generalized Edit Flows, a framework for…",
+      "summary": "複数トークンにまたがる編集に対応した生成フレームワーク「Generalized Edit Flows」を提案。マスク拡散と編集フローの制限を克服し、括弧や木構造のような単一トークンを超える単位の生成に対応します。",
+      "category": "その他",
+      "tags": [
+        "拡散モデル",
+        "自然言語生成",
+        "フレームワーク"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "7a79e06b8de3",
+      "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+      "url": "https://arxiv.org/abs/2612.49345v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T20:54:09.000Z",
+      "description": "Post-training for large language models (LLMs) usually relies on external supervision signals from stronger teacher models, reward models, or output verifiers. In this paper, we ask if a single model $π_θ$ can drive its own improvement by judging the quality of its own output against a set of well-defined rubrics. We introduce Self-Critic Reinforcement Learning, an online framework that trains $π_…",
+      "summary": "大規模言語モデルの自己評価による改善フレームワークSelf-Critic Reinforcement Learningを提案。外部の教師モデルや報酬モデルに頼らず、モデル自身が定義されたルーブリックに基づいて出力品質を判断し改善できるようにしている。",
+      "category": "その他",
+      "tags": [
+        "強化学習",
+        "自己批判",
+        "言語モデル"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "d95b01e6f7c8",
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T20:43:02.000Z",
+      "description": "Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a …",
+      "summary": "エッジデバイス上でツール利用LLMエージェントをデプロイするためのコンパイラAssayerを提案。制御フローからモデル重みまで複数層での損失を考慮し、予期しない動作を防ぐ仕組みを実装している。",
+      "category": "開発ツール",
+      "tags": [
+        "エッジデバイス",
+        "LLMエージェント",
+        "コンパイル"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "bb4f6138711e",
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T20:11:44.000Z",
+      "description": "Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 e…",
+      "summary": "言語モデルが内部状態について報告できるが、それが実際の内部表現を反映しているか、プロンプトを通じた期待値を示しているかは不明である。本研究は対比的活性化加算と偽介入を比較することで、これらの報告の妥当性を評価している。",
+      "category": "その他",
+      "tags": [
+        "言語モデル",
+        "内部表現",
+        "検証"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "288458ad9855",
+      "title": "Verifiable State-Machine Plans for Small Language Model Agents",
+      "url": "https://arxiv.org/abs/2612.49260v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T19:40:54.000Z",
+      "description": "Language-model agents usually perform tool calls sequentially. Each call appends to the context, and each decision is a new chance to err, with no way to inspect the agent's reasoning before it acts. We study an alternative in which the model writes its tool calls as a state machine. The plan language has a finite set of states, with one tool call per state and no mutable variables. A deterministi…",
+      "summary": "小規模言語モデルエージェントが状態機械として計画を立案する手法を提案。ツール呼び出しを事前検査可能な形式化により、推論の透明性と安全性を向上させる。",
+      "category": "その他",
+      "tags": [
+        "LMエージェント",
+        "検証可能性",
+        "安全性"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "764d7719e17d",
+      "title": "XLoom: Weaving One Shared Transformer Through Encoder and Decoder for 0.1M-Parameter Crack Segmentation",
+      "url": "https://arxiv.org/abs/2612.49219v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T19:08:12.000Z",
+      "description": "Crack segmentation is essential for structural inspection and maintenance, and a classic application of efficient AI on resource-constrained edge devices. Recent methods use Mamba-based state space models (SSMs) to balance accuracy and efficiency, but still require millions of parameters. We take a different path and ask how far a transformer can be shrunk through parameter sharing. Sharing the tr…",
+      "summary": "パラメータシェアリングによりトランスフォーマーを極度に圧縮するXLoomを提案。10万パラメータで亀裂検出を実現し、リソース制約のあるデバイスでの活用を可能にする。",
+      "category": "その他",
+      "tags": [
+        "モデル圧縮",
+        "エッジAI",
+        "構造検査"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "88f8a66cb723",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T19:05:49.000Z",
+      "description": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typ…",
+      "summary": "小規模言語モデルの推論効率を向上させるSLMCoachを開発。キャッシング機構により言語モデルヘッドのボトルネックを削減し、エッジデバイスでの実行を最適化する。",
+      "category": "開発ツール",
+      "tags": [
+        "小規模LM",
+        "エッジ推論",
+        "効率化"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "016e26baadf5",
+      "title": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
+      "url": "https://arxiv.org/abs/2612.49213v1",
+      "source": "arXiv cs.AI",
+      "sourceWeight": 4,
+      "sourceCategory": "モデル/研究",
+      "lang": "en",
+      "publishedAt": "2026-12-30T19:05:30.000Z",
+      "description": "When two identical-looking objects cannot be told apart, the right action depends on the delegation, not on the image. If both may be moved, the agent may act without knowing which is which. If one belongs to someone else, it should not act before it knows. Existing evaluations miss this judgment: abstention methods treat both cases alike, and safety benchmarks count moving someone else's object a…",
+      "summary": "視覚情報だけでは判断できない場合のAIエージェント行動を評価するベンチマークAuthActBenchを提案。権限の有無に応じた正しい判断と行動抑制の必要性を検証する。",
+      "category": "その他",
+      "tags": [
+        "AIエージェント",
+        "安全性評価",
+        "ベンチマーク"
       ],
       "importance": 3
     },
@@ -298,432 +701,33 @@
       "lang": "en",
       "publishedAt": "2026-12-30T18:41:28.000Z",
       "description": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than produc…",
-      "summary": "オープンエンドな環境で動作するLLMエージェントが、タスク特有の評価器がない場合に効率的に適応するため、メタ学習によって展開時に評価基準を動的に獲得する手法を提案している。",
-      "category": "モデル/研究",
-      "tags": [
-        "LLMエージェント",
-        "強化学習",
-        "メタ学習"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "3056c215df0a",
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "source": "Hacker News",
-      "sourceWeight": 5,
-      "sourceCategory": "その他",
-      "lang": "en",
-      "publishedAt": "2026-12-30T18:09:34.000Z",
-      "description": "https:&#x2F;&#x2F;archive.ph&#x2F;G6gAj , https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;30&#x2F;technology&#x2F;ai-... https:&#x2F;&#x2F;www.reuters.com&#x2F;business&#x2F;media-telecom&#x2F;spacex-covert...",
-      "summary": "SpaceXがAnthropicのAIを利用してGrokのトレーニングに活用していたという報道。技術提携の存在が明らかになった。",
-      "category": "ビジネス/資金調達",
-      "tags": [
-        "SpaceX",
-        "Grok",
-        "Anthropic"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "b5f166bde194",
-      "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
-      "url": "https://arxiv.org/abs/2612.48936v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-30T17:33:06.000Z",
-      "description": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects stat…",
-      "summary": "複数のLLMエージェント間の相互作用を形式プロトコルで指定し、安全性とトークン効率を確保するフレームワーク「ProtoGuard」を提案。デッドロックや予期しない動作を防止。",
-      "category": "開発ツール",
-      "tags": [
-        "マルチエージェント",
-        "LLM",
-        "安全性"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "b74d39b1f589",
-      "title": "City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction",
-      "url": "https://arxiv.org/abs/2612.48892v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-30T17:12:33.000Z",
-      "description": "High-fidelity, simulation-ready city-scale 3D mesh reconstruction from multi-view RGB images remains an open challenge due to the scale and geometric complexity of recovering fine-grained urban surfaces solely from 2D image cues. Existing scalable approaches typically adopt hierarchical pipelines based on scene partitioning, per-partition Gaussian or mesh reconstruction, and subsequent global geom…",
-      "summary": "複数視点のRGB画像から都市規模の高精度3Dメッシュを効率的に復元する手法「City-Mesh3R-v2」を提案。複雑な都市地表の微細な形状まで正確に再構成できる。",
-      "category": "その他",
-      "tags": [
-        "3D復元",
-        "都市スケール",
-        "コンピュータビジョン"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "6e35321190e6",
-      "title": "Self-evolving AI agents acquire and transfer experimental know-how",
-      "url": "https://arxiv.org/abs/2612.48797v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-30T16:34:07.000Z",
-      "description": "Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run experiments and retain guidance or experience across sessions, but it has yet to be shown that know-how acquired through …",
-      "summary": "AIエージェントが実験を通じて得た知見を保持し、セッション間で転移可能な実験知識を獲得する能力を研究している。科学発見プロセスにおける暗黙的な専門知識の自動化と共有に関する取り組みである。",
-      "category": "その他",
-      "tags": [
-        "科学AI",
-        "知識転移",
-        "エージェント"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "9162d5a21303",
-      "title": "Scaling Laws for Evaluation Ambiguity in AI Control",
-      "url": "https://arxiv.org/abs/2612.48776v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-30T16:23:25.000Z",
-      "description": "AI control studies how to use AI agents safely when we cannot fully trust them. Typically, a monitor scores each proposed action for signs of harm, and a supervisor selects a few of them for a trusted reviewer to audit. With a limited audit budget and potentially many harmful actions, the supervisor must carefully decide when to invoke audits. We provide tight bounds on evaluation ambiguity, the w…",
-      "summary": "AIエージェントの安全な運用において、監視者が限定的な監査予算内で有害な行動を検出する際の評価の曖昧性に関する理論的境界を提供している。AIコントロールにおける検証メカニズムの最適化に関する研究である。",
-      "category": "その他",
-      "tags": [
-        "AI安全性",
-        "評価",
-        "スケーリング則"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "7093f2bf1de3",
-      "title": "TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System",
-      "url": "https://arxiv.org/abs/2612.48712v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-30T15:58:12.000Z",
-      "description": "The ability to explain Artificial Intelligence systems is increasingly important in healthcare, where predictive models support high-stakes decisions but can remain difficult for clinicians to interpret. Traditional explanation methods provide useful insights, but their outputs may still be difficult to understand. Large Language Models can address this limitation by generating natural-language ex…",
-      "summary": "医療用AI意思決定支援システムにおいて、検索ベースの説明可能性と自然言語生成を組み合わせることで、臨床医が理解しやすい説明を提供する手法を提案している。高ステークス医療分野でのAI信頼性向上を目指している。",
-      "category": "その他",
-      "tags": [
-        "医療AI",
-        "説明可能性",
-        "LLM"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "6c924b07e756",
-      "title": "Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System",
-      "url": "https://arxiv.org/abs/2612.48596v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-30T15:02:41.000Z",
-      "description": "Agents now run long tasks in turns, one LLM reply after another, and every turn adds frontier-model tokens to the cost of a task. The frontier model alone solves the most tasks at the highest cost, and a small model alone is cheap but solves fewer of them. Our insight is that the two models should scale in opposite directions within each turn, the frontier model down and the small model up. We pre…",
-      "summary": "エージェントシステムにおいて、フロンティアモデルと小規模モデルを各ターン内で逆方向にスケーリングすることで、推論コストを削減しながらタスク解決性能を維持する手法を提案している。トークン使用量の効率化に焦点を当てた設計アプローチである。",
-      "category": "その他",
-      "tags": [
-        "推論効率",
-        "エージェント",
-        "マルチモデル"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "198e98919bdd",
-      "title": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions",
-      "url": "https://arxiv.org/abs/2612.48528v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-30T14:26:05.000Z",
-      "description": "Chains of thought (CoTs) are widely used to monitor language models for undesirable behavior, yet they can omit critical behaviors the model executes latently. So far, such omissions have only been shown in settings detached from realistic deployment, with contrived rewards, simplistic tasks, or explicit instructions to hide misbehavior. We show that in settings free from these limitations, models…",
-      "summary": "強化学習後もモデルの思考の鎖が潜在的な行動を省略する問題を指摘しています。現実的な展開環境でも、監視用の説明文が重要な動作を隠す傾向があることを示しています。",
-      "category": "モデル/研究",
-      "tags": [
-        "解釈性",
-        "強化学習",
-        "安全性"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "07d225b19262",
-      "title": "Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games",
-      "url": "https://arxiv.org/abs/2612.48435v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-30T13:22:29.000Z",
-      "description": "Game theory underpins many high-stakes applications---security, defense, resource allocation, auctions, and negotiation---yet practical deployment is blocked by a fundamental tension: models faithful enough to capture reality are typically intractable, while models simple enough to solve discard the information that actually matters. In real deployments the game is also dynamic and open: its param…",
-      "summary": "ゲーム理論を現実世界に適用する際のギャップを、コンテキスト認識LLMエージェントで橋渡けする手法を提案しています。動的でオープンなゲーム環境での実用的な展開を目指しています。",
-      "category": "モデル/研究",
-      "tags": [
-        "ゲーム理論",
-        "LLMエージェント",
-        "意思決定"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "9afcb1823b70",
-      "title": "Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
-      "url": "https://arxiv.org/abs/2612.48416v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-30T13:13:58.000Z",
-      "description": "Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps using social engineering frames. For LingualSafety 1.0 (ICON 2026) under the Qwen/Qwen3-8B backbone constraint across English, Hindi, Bengali, Marathi, and Punjabi, we present SafetyFusion, a three-part defense architecture: (i) a Contrastive Safety Encoder (XLM-RoBERTa with Supervised Contrastive Loss over persuasion st…",
-      "summary": "インド系言語でのジェイルブレイク攻撃に対抗するため、SafetyFusionという3部構成の防御アーキテクチャを提案しています。多言語環境での安全性確保に焦点を当てた研究です。",
-      "category": "モデル/研究",
-      "tags": [
-        "セキュリティ",
-        "多言語",
-        "ジェイルブレイク防御"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "bcce5241f3bc",
-      "title": "From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency",
-      "url": "https://arxiv.org/abs/2612.48404v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-30T13:07:31.000Z",
-      "description": "Pretrained large language models (LLMs) offer new opportunities for industrial generative retrieval by generating semantic identifiers (SIDs) directly from user context. However, adapting them to production systems presents three challenges: acquiring domain knowledge and recommendation capabilities while preserving general-purpose abilities, effectively leveraging long textual user profiles under…",
-      "summary": "事前学習済み大規模言語モデルを産業用検索システムに適応させる際の課題を検討しています。ドメイン知識の取得と汎用性の維持、長いユーザープロファイルの活用といった3つの課題に対処する必要があります。",
-      "category": "モデル/研究",
-      "tags": [
-        "生成型検索",
-        "LLM適応",
-        "産業応用"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "d756933d0294",
-      "title": "General-purpose LLMs outperform protein foundation models in designing protein circular permutation",
-      "url": "https://arxiv.org/abs/2612.48402v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-30T13:06:23.000Z",
-      "description": "General-purpose large language models (LLMs) have shown emerging capabilities in protein design, yet their utility remains unclear for tasks where specialized protein models already excel. Here, we ask whether general-purpose LLMs can outperform specialized models on a protein design task that remains challenging for existing approaches. We examined a protein circular permutation task, which requi…",
-      "summary": "タンパク質設計において専門特化モデルと比較して汎用LLMが優れた性能を発揮することを示す。タンパク質円形置換タスクで既存手法が対応困難な課題に対応。",
-      "category": "その他",
-      "tags": [
-        "タンパク質設計",
-        "LLM",
-        "生物学"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "d8eddc8fe334",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "source": "The Verge AI",
-      "sourceWeight": 6,
-      "sourceCategory": "プロダクト",
-      "lang": "en",
-      "publishedAt": "2026-12-30T13:00:00.000Z",
-      "description": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvid…",
-      "summary": "NvidiaがGPU利用企業への投資を通じて支援していたneocloudサービス企業が、2027年に経営の不確実性に直面する可能性がある。Nvidiaの支援減少が業界に影響を及ぼす懸念。",
-      "category": "ビジネス/資金調達",
-      "tags": [
-        "Nvidia",
-        "AI企業",
-        "事業継続"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "3412c3b56099",
-      "title": "Shield-in-the-Loop Training of LLM Agents: Learning the Rules or Leaning on the Shield?",
-      "url": "https://arxiv.org/abs/2612.48328v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-30T12:12:37.000Z",
-      "description": "Tool-using LLM agents must follow procedures, such as verifying a customer before a refund. A runtime shield compiled from temporal-logic rules can block a rule-breaking call and tell the agent why. When it is active in training, no rule-breaking call runs. But do agents then learn the rules, which would add a second layer of defense, or lean on the shield? We train with GRPO under the shield, rem…",
-      "summary": "LLMエージェントの訓練時に規則ベースのシールドを適用し、エージェントが実際に規則を学習するか単にシールドに依存するかを調査。セーフティと自律性のバランスを検討する。",
+      "summary": "オープンエンドな環境に配置されたLLMエージェントが、デプロイ時にタスク固有の評価指標を自動発見する手法を提案。タスク適応を効率的に実現する。",
       "category": "その他",
       "tags": [
         "LLMエージェント",
-        "安全性",
-        "訓練"
+        "タスク適応",
+        "強化学習"
       ],
       "importance": 3
     },
     {
-      "id": "fbb529cec1f9",
-      "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
-      "url": "https://arxiv.org/abs/2612.48312v1",
+      "id": "0596d993335f",
+      "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+      "url": "https://arxiv.org/abs/2612.49047v1",
       "source": "arXiv cs.AI",
       "sourceWeight": 4,
       "sourceCategory": "モデル/研究",
       "lang": "en",
-      "publishedAt": "2026-12-30T12:00:15.000Z",
-      "description": "3D simulation environments are essential infrastructure for embodied AI, where rapid iteration demands generating environments at scale. Yet expanding coverage across diverse inputs, multi-room layouts, and long-tail domains often breaks prompt fidelity, functional organization, or task feasibility. We present AVeG, an agentic framework for verifiable and task-aware environment generation whose qu…",
-      "summary": "具現化AI向けの3Dシミュレーション環境を自動生成するAVeGというエージェントフレームワークを提案。多様な入力や複雑なレイアウト、タスク要件に対応した検証可能な環境生成を実現する。",
+      "publishedAt": "2026-12-30T18:29:12.000Z",
+      "description": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent writes, tests, and evolves a standalone rule policy through local practice and log ins…",
+      "summary": "深層強化学習の代わりに、AIエージェントが自動的にルールベースポリシーを記述・テスト・進化させることで、監査可能かつ性能の高いゲームプレイを実現する手法を提案している。",
       "category": "その他",
       "tags": [
-        "具現化AI",
-        "環境生成",
-        "シミュレーション"
+        "RL",
+        "ルール学習",
+        "プログラム合成"
       ],
       "importance": 3
-    },
-    {
-      "id": "7d3d6173d3a8",
-      "title": "ChemScientistBench: can AI agents work as computational chemists?",
-      "url": "https://arxiv.org/abs/2612.48285v1",
-      "source": "arXiv cs.AI",
-      "sourceWeight": 4,
-      "sourceCategory": "モデル/研究",
-      "lang": "en",
-      "publishedAt": "2026-12-30T11:40:10.000Z",
-      "description": "Artificial intelligence is moving from performing individual research tasks towards autonomous research. When scientists pose a question without specifying a research plan, to what extent can agents investigate it indepen?dently and draw reliable conclusions? Task success rates alone are insufficient to assess two key judgements in autonomous research, namely what evidence is needed to test a hypo…",
-      "summary": "AIエージェントが独立して研究を遂行し、信頼できる結論を導出できるか評価するChemScientistBenchベンチマークの開発。自律研究の可能性を検証している。",
-      "category": "その他",
-      "tags": [
-        "AI研究",
-        "化学",
-        "自律エージェント"
-      ],
-      "importance": 3
-    },
-    {
-      "id": "bd91fc4c483d",
-      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
-      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T03:00:00.000Z",
-      "description": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。",
-      "summary": "米国の複数大学による研究では、ChatGPTなどのAIチャットボットと検索エンジンのどちらが学習効果が高いかを実験検証している。8日間の調査期間で情報収集と学習への影響を分析した。",
-      "category": "その他",
-      "tags": [
-        "学習効果",
-        "ChatGPT",
-        "検索"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "ce91f467d5fd",
-      "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
-      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T01:00:00.000Z",
-      "description": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspark」のサービスごと試した。",
-      "summary": "GensparkのSecondBrain VoicePadは、ボタンと音声入力でPC上のAI操作を簡素化するデバイス。翻訳や議事録作成などの機能を搭載し、AI活用の手間を削減する。",
-      "category": "プロダクト",
-      "tags": [
-        "音声入力",
-        "デバイス",
-        "業務効率化"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "32775dfa0d72",
-      "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-31T00:23:52.000Z",
-      "description": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。",
-      "summary": "池田泉州銀行がSalesforceとbellSalesAIの連携により、Excelに依存した営業データ管理を改善した。現場の入力負担を軽減しながら営業情報を体系的に蓄積する仕組みを構築した。",
-      "category": "プロダクト",
-      "tags": [
-        "営業効率化",
-        "業務改善",
-        "銀行"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "6fcbec4ce777",
-      "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-30T23:00:00.000Z",
-      "description": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。",
-      "summary": "生成AIシステムはモデル、ハーネス、アプリの3つのレイヤーに分かれており、それぞれが異なる役割を果たしている。これらの構造を理解することでAIシステムの仕組みがより明確になる。",
-      "category": "モデル/研究",
-      "tags": [
-        "生成AI",
-        "システム構造",
-        "技術解説"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "b77c80f6bbea",
-      "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
-      "source": "ITmedia AI+",
-      "sourceWeight": 7,
-      "sourceCategory": "その他",
-      "lang": "ja",
-      "publishedAt": "2026-12-30T23:00:00.000Z",
-      "description": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。",
-      "summary": "生成AIが人間のように自然な文章を生成できる背景には、複数の技術的成果がある。ChatGPTの普及を機に、テキスト生成の技術的な仕組みが解説されている。",
-      "category": "モデル/研究",
-      "tags": [
-        "生成AI",
-        "技術原理",
-        "ChatGPT"
-      ],
-      "importance": 2
-    },
-    {
-      "id": "9c71a3455c21",
-      "title": "Claude 5.6 now bans genealogical research?",
-      "url": "https://imgur.com/a/3YQon9a",
-      "source": "Hacker News",
-      "sourceWeight": 5,
-      "sourceCategory": "その他",
-      "lang": "en",
-      "publishedAt": "2026-12-30T19:13:52.000Z",
-      "description": "One area where AI agents have showed huge promise is in genealogy - specifically for investigating parental lineage and health traits. I&#x27;ve been playing around with these to investigate my ancestors and learn more about my heritage. To no one&#x27;s surprise, the new \"safeguards\" have blocked this behavior too. Goodbye Claude.",
-      "summary": "Claude 5.6で系統学的調査が新しいセーフガード機能により制限されるようになった。ユーザーが遺産調査ツールとしての利用ができなくなったことに不満を表明している。",
-      "category": "モデル/研究",
-      "tags": [
-        "Claude",
-        "安全性",
-        "系統学"
-      ],
-      "importance": 2
     }
   ]
 }
